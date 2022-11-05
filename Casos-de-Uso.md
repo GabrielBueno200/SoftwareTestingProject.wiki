@@ -14,7 +14,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p>|
 |Prioridade|Alta|
 |Risco|Baixo|
-|Pre-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.</p><p>2. A taxa de filiação já foi paga;</p>|
+|Pre-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.
 |Trigger||
 |Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Cadastrar Aluno” do sistema;</p><p>2. O Sistema exibe a tela de cadastro de alunos;</p><p>3. O Secretário insere os dados do Aluno no sistema;</p><p>4. O Secretário seleciona a opção “Confirmar Cadastro”;</p><p>5. O Sistema confirma a filiação do Aluno e fornece o número de filiado;</p>|
 |Fluxo Alternativo|<p>4.a Dados inválidos foram fornecidos</p><p>4.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;</p><p>4.a.2 Retorna para o passo 2.</p><p>4.b Dados obrigatórios não foram fornecidos</p><p>4.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;</p><p>4.b.2 Retorna para o passo 2.</p>|
