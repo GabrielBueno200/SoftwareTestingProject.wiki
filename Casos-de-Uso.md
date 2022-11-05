@@ -34,7 +34,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pre-condições / Suposições|<p>1. Já existem alunos cadastrados no sistema;</p><p>2. O secretário já sabe qual aluno vai buscar e alguns dados sobre ele;</p><p>3. O secretário está com o sistema iniciado na tela principal.</p>|
-|Trigger|O Secretário necessecita dos dados de um aluno; Atualização de aluno;|
+|Trigger|O Secretário necessita dos dados de um aluno; Atualização de aluno;|
 |Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;</p><p>2. O Sistema exibe a tela de busca de alunos;</p><p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;</p><p>4. O Secretário seleciona a opção “Buscar”;</p><p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.</p>|
 |Fluxo Alternativo|<p>4.a O Sistema não encontrou nenhum Aluno com os dados informados</p><p>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;</p><p>4.a.2 Retorna para o passo 2.</p>|
 |Pós-condições||
@@ -91,7 +91,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pre-condições / Suposições|<p>1. Já existem professores cadastrados no sistema;</p><p>2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;</p><p>3. O secretário está com o sistema iniciado na tela principal.</p>|
-|Trigger|O Secretário necessecita dos dados de um professor; Atualização de professor;|
+|Trigger|O Secretário necessita dos dados de um professor; Atualização de professor;|
 |Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;</p><p>2. O Sistema exibe a tela de busca de professores;</p><p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;</p><p>4. O Secretário seleciona a opção “Buscar”;</p><p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.</p>|
 |Fluxo Alternativo|<p>4.a O Sistema não encontrou nenhum Professor com os dados informados</p><p>4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;</p><p>4.a.2 Retorna para o passo 2.</p>|
 |Pós-condições||
@@ -148,7 +148,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pre-condições / Suposições|<p>1. Já existem entidades cadastradas no sistema;</p><p>2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;</p><p>3. O secretário está com o sistema iniciado na tela principal.</p>|
-|Trigger|O Secretário necessecita dos dados de um entidade; Atualização de entidade;|
+|Trigger|O Secretário necessita dos dados de uma entidade; Atualização de entidade;|
 |Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;</p><p>2. O Sistema exibe a tela de busca de entidades;</p><p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;</p><p>4. O Secretário seleciona a opção “Buscar”;</p><p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</p>|
 |Fluxo Alternativo|<p>4.a O Sistema não encontrou nenhuma Entidade com os dados informados</p><p>4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;</p><p>4.a.2 Retorna para o passo 2.</p>|
 |Pós-condições||
