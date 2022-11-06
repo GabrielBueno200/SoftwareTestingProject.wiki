@@ -594,7 +594,7 @@ B)
 
 ### 2.6. E6 - Atualizar Professor
 
-#### 2.5.1. Tabela de Cenários
+#### 2.6.1. Tabela de Cenários
 
 <table>
 <thead>
@@ -627,7 +627,7 @@ B)
 </tbody>
 </table>
 
-#### 2.5.2. Tabela de Decisão
+#### 2.6.2. Tabela de Decisão
 
 <table>
 <thead>
@@ -667,9 +667,9 @@ B)
 </tbody>
 </table>
 
-#### 2.5.3. Roteiro de Teste
+#### 2.6.3. Roteiro de Teste
 
-##### 2.5.3.1. Cenário 01
+##### 2.6.3.1. Cenário 01
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos e número de registro do professor informado:
@@ -681,7 +681,7 @@ B)
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
-##### 2.5.3.2. Cenário 02
+##### 2.6.3.2. Cenário 02
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos e número de registro do professor faltando:
@@ -695,7 +695,7 @@ B)
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
-##### 2.5.3.3. Cenário 03
+##### 2.6.3.3. Cenário 03
 
 1. Assegurar que o professor esteja cadastrado.
 2. a)
@@ -719,7 +719,7 @@ B)
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
 
-##### 2.5.3.4. Cenário 04
+##### 2.6.3.4. Cenário 04
 
 1. Assegurar que o professor esteja cadastrado.
 2. a)
@@ -743,3 +743,5 @@ B)
     * Clicar em "Atualizar Dados"
 
 3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
+
+### 2.7. E7 - Adicionar Entidade
