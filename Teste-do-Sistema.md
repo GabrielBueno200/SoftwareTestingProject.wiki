@@ -1,6 +1,6 @@
 ## 1. Testes de Sistema
 
-<p align="justify">Nesta página serão especificados os testes que serão realizados no sistema.</p>
+<p align="justify">Nesta página serão especificados os testes de sistema a serem realizados, incluindo tabela de cenários, tabela de decisão e roteiro de teste.</p>
 
 ## 2. Testes de Casos de Uso
 
@@ -391,7 +391,7 @@
   <tr>
     <td>Professor possui registro prévio como aluno</td>
     <td>SIM</td>
-    <td>NÂO</td>
+    <td>NÃO</td>
     <td>SIM</td>
     <td>Qualquer</td>
     <td>Qualquer</td>
