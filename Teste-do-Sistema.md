@@ -401,7 +401,7 @@
     <td>SIM</td>
     <td>Qualquer</td>
     <td>Qualquer</td>
-    <td>NÂO</td>
+    <td>Qualquer</td>
     <td>Faltando</td>
   </tr>
   <tr>
@@ -483,8 +483,6 @@ B)
 
 ##### 2.4.3.5. Cenário 05
 
-A)
-
 1. Assegurar que o secretário está na tela inicial do sistema.
 2. Executar o teste não preenchendo campos obrigatórios e professor possui registro prévio como aluno:
     * Selecionar opção "Cadastrar Professor"
@@ -507,3 +505,83 @@ B)
     * Não preencher campos obrigatórios
     * Clicar no botão de "Confirmar Cadastro"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
+
+<br>
+
+---
+
+<br>
+
+### 2.5. E5 - Adicionar Professor
+
+#### 2.5.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.5.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>O sistema retorna uma lista de professores.</td>
+    <td>Erro: O Sistema informa que nenhum professor foi encontrado com os dados fornecidos.<br>O sistema retorna à tela de "Busca de professores".</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.5.3. Roteiro de Teste
+
+##### 2.5.3.1. Cenário 01
+
+1. Assegurar que o professor esteja cadastrado.
+2. Executar o teste com dados do professor válidos:
+    * Selecionar opção "Pesquisar Professor"
+    * Verificar se os campos estão vazios
+    * Inserir os dados do professor
+    * Clicar no botão de "Buscar"
+3. Verificar se foi retornado a lista dos possíveis professores.
+
+##### 2.6.3.2. Cenário 02
+
+1. Assegurar que o professor não esteja cadastrado.
+2. Executar o teste com dados do professor não cadastrado:
+    * Selecionar opção "Pesquisar Professor"
+    * Verificar se os campos estão vazios
+    * Inserir os dados inválidos
+    * Clicar no botão de "Buscar"
+3. Verificar se o sistema informa que nenhum professor foi encontrado com os dados fornecidos. <br> O sistema retorna para a tela de "Busca de professores"
