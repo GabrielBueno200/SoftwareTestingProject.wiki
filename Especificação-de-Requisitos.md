@@ -11,7 +11,7 @@
 
 ### 1.3 Stakeholders Principais
 
-Durante as entrevistas foram encontrados os seguites Stakeholders:
+Durante as entrevistas foram encontrados os seguintes Stakeholders:
 
 * Presidente da Federação Piauiense de Judô.
 * Secretário da Federação Piauiense de Judô.
@@ -87,7 +87,7 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 
 ### 4.3 Casos de Uso 
 
-| Nome do Caso de Uso | Prioridades| N°  | Descrição |
+| Nome do Caso de Uso | Prioridade| N°  | Descrição |
 | ------------------- | ------------ | --- | --------- |
 | Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema. |
 | Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno. |
