@@ -1,0 +1,509 @@
+## 1. Testes de Sistema
+
+<p align="justify">Nesta página serão especificados os testes que serão realizados no sistema.</p>
+
+## 2. Testes de Casos de Uso
+
+### 2.1. E1 - Adicionar Aluno
+
+#### 2.1.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.1.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados do Aluno</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.1.3. Roteiro de Teste
+
+##### 2.1.3.1. Cenário 01
+
+1. Assegurar que o aluno não esteja cadastrado.
+2. Executar o teste com dados do aluno válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+3. Verificar se foi confirmado a filiação do Aluno e se foi fornecido o número de filiado.
+
+##### 2.1.3.2. Cenário 02
+
+1. Executar o teste com dados do aluno válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados inválidos
+    * Clicar no botão de "Confirmar cadastro"
+2. Verificar se o sistema informa que foram inseridos dados inválidos.
+
+##### 2.1.3.3. Cenário 03
+
+1. Executar o teste com dados do aluno válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os quaisquer dados não preenchendo todos os campos obrigatórios
+    * Clicar no botão de "Confirmar cadastro"
+2. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
+
+### 2.2. E2 - Buscar Aluno
+
+#### 2.2.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.2.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de alunos.</td>
+    <td>Erro: O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos<br>O sistema retorna à tela de busca de alunos.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.2.3. Roteiro de Teste
+
+##### 2.2.3.1. Cenário 01
+
+1. Assegurar que o aluno esteja cadastrado.
+2. Executar o teste com dados do aluno válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+3. Verificar se foi retornado a lista dos possíveis alunos.
+
+##### 2.2.3.2. Cenário 02
+
+1. Assegurar que o aluno não esteja cadastrado.
+2. Executar o teste com dados do aluno não cadastrado:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+3. Verificar se foi retornado uma mensagem informando que o aluno não foi encontrado.
+
+<br>
+
+---
+
+<br>
+
+### 2.3. E3 - Atualizar Aluno
+
+#### 2.3.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.3.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>Número de Registro do Aluno</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do Aluno</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizado</td>
+    <td>O secretário busca pelo aluno.<br>Atualizado. <br></td>
+    <td>Erro: Dados inválidos foram inseridos, sistema solicita correção.</td>
+    <td>Erro: faltando dados do úsuario, solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.3.3. Roteiro de Teste
+
+##### 2.3.3.1. Cenário 01
+
+1. Assegurar que o aluno esteja cadastrado.
+
+2. Executar o teste com dados do aluno válidos e número de registro informado:
+    * Clicar no botão "Atualizar Aluno"
+    * Verificar se todos os campos estão vazios
+    * Inserir o número de registro do aluno
+    * Verificar se o sistema retornou os dados do aluno pesquisado
+    * Atualizar o aluno com os novos dados do aluno
+    * Clicar em "Atualizar Dados"
+
+3. Verificar confirmação do sistema da atualização dos dados do aluno.
+
+##### 2.3.3.2. Cenário 02
+
+1. Assegurar que o aluno esteja cadastrado.
+
+2. Executar o teste com dados do aluno válidos e número de registro não informado:
+    * Verificar se o campo de número de registro do aluno não está preenchido
+    * Clicar no botão "Procurar Aluno"
+    * Informar os dados conhecidos sobre o aluno
+    * Selecionar a opção "Buscar"
+    * Verificar se o sistema retornou um lista de usuarios
+    * Verificar se o aluno procurado está na lista retornada pelo sistema
+    * Clicar no aluno procurado
+    * Atualizar o aluno com os novos dados do aluno
+    * Clicar em "Atualizar Dados"
+
+3. Verificar confirmação do sistema da atualização dos dados do aluno.
+
+##### 2.3.3.3. Cenário 03
+
+1. Assegurar que o aluno esteja cadastrado.
+
+2. a) Executar o teste com dados do aluno inválidos e número de registro informado:
+    * Verificar se o campo de número de registro do aluno não está preenchido
+    * Inserir o número de registro
+    * Verificar se o aluno procurado está correto
+    * Atualizar o aluno com os novos dados do aluno
+    * Clicar em "Atualizar Dados"
+
+2. b) Executar o teste com dados do aluno inválidos e N° de registro não informado:
+    * Verificar se o campo de número de registro do aluno não está preenchido
+    * Clicar no botão "Procurar Aluno"
+    * Informar os dados conhecidos sobre o aluno
+    * Selecionar a opção "Buscar"
+    * Verificar se o sistema retornou um lista de usuarios
+    * Verificar se o aluno procurado está na lista retornada pelo sistema
+    * Clicar no aluno procurado
+    * Atualizar o aluno com os novos dados do aluno
+    * Clicar em "Atualizar Dados"
+
+3. Verificar se foi retornado um erro solicitando dados válidos.
+
+##### 2.3.3.4. Cenário 04
+
+1. Assegurar que o aluno esteja cadastrado.
+
+2. a) Executar o teste com dados obrigatórios do aluno incompletos e número de registro informado:
+    * Verificar se o campo de número de registro do aluno não está preenchido
+    * Inserir o número de registro
+    * Verificar se o aluno procurado está correto
+    * Atualizar o aluno com os novos dados do aluno
+    * Clicar em "Atualizar Dados"
+
+2. b) Executar o teste com dados obrigatórios do aluno incompletos e número de registro não informado:
+    * Verificar se o campo de número de registro do aluno não está preenchido
+    * Clicar no botão "Procurar Aluno"
+    * Informar os dados conhecidos sobre o aluno
+    * Selecionar a opção "Buscar"
+    * Verificar se o sistema retornou um lista de usuarios
+    * Verificar se o aluno procurado está na lista retornada pelo sistema
+    * Clicar no aluno procurado
+    * Atualizar o aluno com os novos dados do aluno
+    * Clicar em "Atualizar Dados"
+
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
+
+<br>
+
+---
+
+<br>
+
+### 2.4. E4 - Adicionar Professor
+
+#### 2.4.1. Tabela de Cenários
+
+<table>
+  <thead>
+    <tr>
+      <th>Cenários</th>
+      <th colspan="2">Sequência de Fluxos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cenário 01</td>
+      <td>Fluxo principal 4.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Cenário 02</td>
+      <td>Fluxo principal 5.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Cenário 03</td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 4.4.a</td>
+    </tr>
+    <tr>
+      <td>Cenário 04</td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 7.a</td>
+    </tr>
+    <tr>
+      <td>Cenário 05</td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 7.b</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 2.4.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+    <td>05</td>
+  </tr>
+  <tr>
+    <td>Professor possui registro prévio como aluno</td>
+    <td>SIM</td>
+    <td>NÂO</td>
+    <td>SIM</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do professor válidos</td>
+    <td>SIM</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>NÂO</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo</td>
+    <td>O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo</td>
+    <td>Erro: Não foi encontrado nenhum Professor<br>O sistema retorna à tela de busca de filiados.</td>
+    <td>Erro: Dados inválidos foram fornecidos<br>O sistema retorna à tela de cadastro de professores.</td>
+    <td>Erro: Dados obrigatórios não foram fornecidos<br>O sistema retorna à tela de cadastro de professores.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.4.3. Roteiro de Teste
+
+##### 2.4.3.1. Cenário 01
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Selecionar opção "Buscar Filiados"
+    * Verificar se os campos estão vazios
+    * Inserir dados conhecidos sobre professor
+    * Selecionar opção "Buscar"
+    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
+    * Selecionar professor pesquisado
+    * Inserir as Entidades em que o professor ministra aulas
+    * Clicar no botão de "Confirmar Cadastro"
+3. Verificar se o sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
+
+##### 2.4.3.2. Cenário 02
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste com dados do professor válidos e professor não possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Verificar se os campos estão vazios
+    * Inserir dados conhecidos sobre professor
+    * Clicar no botão de "Confirmar Cadastro"
+3. Verificar se o sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
+
+##### 2.4.3.3. Cenário 03
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Selecionar opção "Buscar Filiados"
+    * Verificar se os campos estão vazios
+    * Inserir dados conhecidos sobre professor
+    * Selecionar opção "Buscar"
+    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
+3. Verificar se o sistema informa que não encontrou nenhum resultado para aquela busca e retorna à tela de busca de filiados.
+
+##### 2.4.3.4. Cenário 04
+
+A)
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste com dados do professor inválidos e professor possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Selecionar opção "Buscar Filiados"
+    * Verificar se os campos estão vazios
+    * Inserir dados conhecidos sobre professor
+    * Selecionar opção "Buscar"
+    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
+    * Selecionar professor pesquisado
+    * Inserir dados inválidos
+    * Clicar no botão de "Confirmar Cadastro"
+3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
+
+B)
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste com dados do professor inválidos e professor não possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Verificar se os campos estão vazios
+    * Inserir dados inválidos sobre professor
+    * Clicar no botão de "Confirmar Cadastro"
+3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
+
+##### 2.4.3.5. Cenário 05
+
+A)
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste não preenchendo campos obrigatórios e professor possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Selecionar opção "Buscar Filiados"
+    * Verificar se os campos estão vazios
+    * Inserir dados conhecidos sobre professor
+    * Selecionar opção "Buscar"
+    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
+    * Selecionar professor pesquisado
+    * Não preencher campos obrigatórios
+    * Clicar no botão de "Confirmar Cadastro"
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos. <br> O sistema retorna à tela de cadastro de professores
+
+B)
+
+1. Assegurar que o secretário está na tela inicial do sistema.
+2. Executar o teste não preenchendo campos obrigatórios e professor não possui registro prévio como aluno:
+    * Selecionar opção "Cadastrar Professor"
+    * Verificar se os campos estão vazios
+    * Não preencher campos obrigatórios
+    * Clicar no botão de "Confirmar Cadastro"
+3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
