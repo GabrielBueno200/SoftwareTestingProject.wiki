@@ -585,3 +585,161 @@ B)
     * Inserir os dados inválidos
     * Clicar no botão de "Buscar"
 3. Verificar se o sistema informa que nenhum professor foi encontrado com os dados fornecidos. <br> O sistema retorna para a tela de "Busca de professores"
+
+<br>
+
+---
+
+<br>
+
+### 2.6. E6 - Atualizar Professor
+
+#### 2.5.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.5.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>Número de Registro do Professor</td>
+    <td>Informado</td>
+    <td>Não informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do Professor</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizado</td>
+    <td>O secretário busca pelo professor.<br>Atualizado. <br></td>
+    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos.</td>
+    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.5.3. Roteiro de Teste
+
+##### 2.5.3.1. Cenário 01
+
+1. Assegurar que o professor esteja cadastrado.
+2. Executar o teste com dados do professor válidos e número de registro do professor informado:
+    * Selecionar opção "Atualizar Professor"
+    * Verificar se o campo de número de registro está vazio
+    * Inserir o número de registro do professor
+    * Verificar se o professor procurado está correto
+    * Inserir os dados atualizados do professor
+    * Clicar em "Atualizar Dados"
+3. Verificar se o sistema confirma a atualização dos dados do Professor.
+
+##### 2.5.3.2. Cenário 02
+
+1. Assegurar que o professor esteja cadastrado.
+2. Executar o teste com dados do professor válidos e número de registro do professor faltando:
+    * Selecionar opção "Atualizar Professor"
+    * Clicar em "Procurar Professor"
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista retornada pelo sistema
+    * Clicar no professor procurado
+    * Inserir os dados atualizados do professor
+    * Clicar em "Atualizar Dados"
+3. Verificar se o sistema confirma a atualização dos dados do Professor.
+
+##### 2.5.3.3. Cenário 03
+
+1. Assegurar que o professor esteja cadastrado.
+2. a)
+    Executar o teste com dados do professor inválidos e N° de registro informado:
+    * Selecionar opção "Atualizar Professor"
+    * Verificar se o campo de número de registro está vazio
+    * Inserir o número de registro do professor
+    * Verificar se o professor procurado está correto
+    * Inserir os dados inválidos atualizando o professor
+    * Clicar em "Atualizar Dados"
+
+   b)
+   Executar o teste com dados do professor inválidos e N° de registro não informado:
+    * Selecionar opção "Atualizar Professor"
+    * Clicar em "Procurar Professor"
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista retornada pelo sistema
+    * Clicar no professor procurado
+    * Inserir os dados inválidos atualizando o professor
+    * Clicar em "Atualizar Dados"
+3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
+
+##### 2.5.3.4. Cenário 04
+
+1. Assegurar que o professor esteja cadastrado.
+2. a)
+    Executar o teste com dados obrigatórios do professor incompletos e número de registro informado:
+    * Selecionar opção "Atualizar Professor"
+    * Verificar se o campo de número de registro está vazio
+    * Inserir o número de registro do professor
+    * Verificar se o professor procurado está correto
+    * Não preencher campos obrigatórios
+    * Clicar em "Atualizar Dados"
+
+   b)
+    Executar o teste com dados obrigatórios do professor incompletos e número de registro não informado:
+    * Selecionar opção "Atualizar Professor"
+    * Clicar em "Procurar Professor"
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista retornada pelo sistema
+    * Clicar no professor procurado
+    * Não preencher campos obrigatórios
+    * Clicar em "Atualizar Dados"
+
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
