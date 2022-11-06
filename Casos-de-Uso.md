@@ -131,7 +131,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Pré-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.</p><p>2. O secretário possui as informações necessárias da entidade que o professor ministra aulas e ainda não está cadastrada no sistema|
 |Trigger|Uma nova entidade oferecer prática de Judô;|
 |Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Cadastrar Entidade” no sistema;</p><p>2. O Sistema exibe a tela de cadastro de entidades;</p><p>3. O Secretário insere os dados da Entidade no Sistema;</p><p>4. O Secretário seleciona a opção “Confirmar Cadastro”;</p><p>5. O Sistema confirma o cadastro da Entidade.</p>|
-|Fluxo Alternativo|<p>4.a Dados inválidos foram fornecidos</p><p>`  `4.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;</p><p>`  `4.a.2 Retorna para o passo 3.</p><p>4.b Dados obrigatórios não foram fornecidos</p><p>`  `4.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;</p><p>`  `4.b.2 Retorna para o passo 3.</p>|
+|Fluxo Alternativo|<p>4.a Dados inválidos foram fornecidos</p><p>`  `4.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;</p><p>`  `4.a.2 Retorna para o passo 2.</p><p>4.b Dados obrigatórios não foram fornecidos</p><p>`  `4.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;</p><p>`  `4.b.2 Retorna para o passo 2.</p>|
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
