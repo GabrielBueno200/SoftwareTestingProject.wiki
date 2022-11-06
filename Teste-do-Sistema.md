@@ -744,4 +744,100 @@ B)
 
 3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
 
+<br>
+
+---
+
+<br>
+
+
 ### 2.7. E7 - Adicionar Entidade
+
+#### 2.7.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.7.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.</td>
+    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.7.3. Roteiro de Teste
+
+##### 2.7.3.1. Cenário 01
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados da entidade válidos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Inserir os dados válidos de entidade
+    * Seleciona a opção “Confirmar Cadastro”
+3. Verificar se o sistema confirma o cadastro da Entidade.
+
+##### 2.7.3.2. Cenário 02
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados da entidade inválidos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Inserir os dados inválidos de entidade
+    * Clicar no botão de "Confirmar cadastro"
+3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+
+##### 2.7.3.3. Cenário 03
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados obrigatórios da entidade incompletos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Clicar no botão de "Confirmar cadastro"
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
