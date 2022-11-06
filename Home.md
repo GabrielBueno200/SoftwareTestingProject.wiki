@@ -9,6 +9,6 @@
 
 ---
 
-Este projeto é a implementação de um sistema para o gerenciamento dos dados da Federação Piauiense de Judô, no qual serão aplicados os conceitos da disciplina CC8550 - SIMULAÇÃO E TESTE DE SOFTWARE ministrada no [Centro Universitário FEI](https://portal.fei.edu.br/ciencia-da-computacao).
+Este projeto é a implementação de um [sistema](https://github.com/aecio/JitaKyoei) para o gerenciamento dos dados da Federação Piauiense de Judô, no qual serão aplicados os conceitos da disciplina CC8550 - SIMULAÇÃO E TESTE DE SOFTWARE ministrada no [Centro Universitário FEI](https://portal.fei.edu.br/ciencia-da-computacao).
 
 
