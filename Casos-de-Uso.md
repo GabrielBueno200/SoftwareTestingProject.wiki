@@ -11,7 +11,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E1 - Adicionar Aluno|
 | :- | :- |
 |Descrição|Registra dados do aluno no sistema|
-|<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p>|
+|<p>Ator(es)</p><p></p>|<p>Secretário</p>|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.
@@ -30,7 +30,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E2 – Atualizar Aluno|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.|
-|<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p>|
+|<p>Ator(es)</p><p></p>|<p>Secretário</p>|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema;</p><p>2. O secretário está com o sistema iniciado na tela principal.</p>|
@@ -49,7 +49,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E4 - Buscar Aluno|
 | :- | :- |
 |Descrição|Pesquisa por alunos cadastrados no sistema|
-|Ator(es)|Primário: Secretário|
+|Ator(es)|Secretário|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. Já existem alunos cadastrados no sistema;</p><p>2. O secretário já sabe qual aluno vai buscar e alguns dados sobre ele;</p><p>3. O secretário está com o sistema iniciado na tela principal.</p>|
@@ -68,7 +68,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E5 - Adicionar Professor|
 | :- | :- |
 |Descrição|Registra um professor no sistema|
-|<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p>|
+|<p>Ator(es)</p><p></p>|<p>Secretário</p>|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.</p>|
@@ -87,7 +87,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E6 – Atualizar Professor|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um professor previamente cadastrado no sistema.|
-|<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p>|
+|<p>Ator(es)</p><p></p>|<p>Secretário</p>|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. O Secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema;</p><p>2. O Secretário está com o sistema iniciado na tela principal.</p>|
@@ -106,7 +106,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E8 - Buscar Professor|
 | :- | :- |
 |Descrição|Pesquisa por professores cadastrados no sistema|
-|Ator(es)|Primário: Secretário|
+|Ator(es)|Secretário|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. Já existem professores cadastrados no sistema;</p><p>2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;</p><p>3. O secretário está com o sistema iniciado na tela principal.</p>|
@@ -125,7 +125,7 @@ Abaixa consta a imagem dos casos de uso do projeto.
 |Caso de Uso|E9 - Adicionar Entidade|
 | :- | :- |
 |Descrição|Registra uma Entidade no sistema|
-|Ator(es)|Primário: Secretário|
+|Ator(es)|Secretário|
 |Prioridade|Alta|
 |Risco|Baixo|
 |Pré-condições / Suposições|<p>1. O secretário está com o sistema iniciado na tela principal.</p><p>2. O secretário possui as informações necessárias da entidade que o professor ministra aulas e ainda não está cadastrada no sistema|
