@@ -6,7 +6,7 @@
 
 ### 1.2 Escopo
 
-<p align="justify">O Sistema prosposto irá ajudar na parte adminstrativa da Federação Piauiense de Judô (FPIJ), sendo responsável por manter dados cadastrais de alunos e professores filiados à mesma, bem como das entidades e outras entidades que oferecem prática de Judô no estado do Piauí. Será responsável também por gerenciar e emitir a carteira de filiado da Federação.</p>
+<p align="justify">O Sistema proposto irá ajudar na parte administrativa da Federação Piauiense de Judô (FPIJ), sendo responsável por manter dados cadastrais de alunos e professores filiados à mesma, bem como das entidades e outras entidades que oferecem prática de Judô no estado do Piauí. Será responsável também por gerenciar e emitir a carteira de filiado da Federação.</p>
 <p align="justify">Atualmente a FPIJ já utiliza um pequeno banco de dados desenvolvido com a tecnologia Microsoft Access que armazena do registro dos filiados da federação. Este projeto visa realizar uma remodelagem do sistema existente e a migração dos dados já existentes, minimizando a inconsistência e a redundância de dados do sistema atual.</p>
 
 ### 1.3 Stakeholders Principais
@@ -26,7 +26,7 @@ Durante as entrevistas foram encontrados os seguintes Stakeholders:
 | RF | Requisito Funcional |
 | RNF | Requisito Não Funcional |
 | Banco de Dados Embarcado | Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte |
-| GUI | Interface Gráfica de Usuário (Graphic User Interface) |
+| GUI | Interface Gráfica de Usuário (Graphical User Interface) |
 
 ---
 
