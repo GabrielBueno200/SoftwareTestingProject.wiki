@@ -91,7 +91,7 @@
     * Clicar no botão de "Confirmar cadastro"
 2. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
 
-### 2.2. E2 - Buscar Aluno
+### 2.2. E4 - Buscar Aluno
 
 #### 2.2.1. Tabela de Cenários
 
@@ -169,7 +169,7 @@
 
 <br>
 
-### 2.3. E3 - Atualizar Aluno
+### 2.3. E2 - Atualizar Aluno
 
 #### 2.3.1. Tabela de Cenários
 
@@ -331,7 +331,7 @@
 
 <br>
 
-### 2.4. E4 - Adicionar Professor
+### 2.4. E5 - Adicionar Professor
 
 #### 2.4.1. Tabela de Cenários
 
@@ -751,7 +751,7 @@ B)
 <br>
 
 
-### 2.7. E7 - Adicionar Entidade
+### 2.7. E9 - Adicionar Entidade
 
 #### 2.7.1. Tabela de Cenários
 
@@ -849,7 +849,7 @@ B)
 <br>
 
 
-### 2.8. E8 - Buscar Entidade
+### 2.8. E12 - Buscar Entidade
 
 #### 2.8.1. Tabela de Cenários
 
@@ -931,7 +931,7 @@ B)
 <br>
 
 
-### 2.9. E9 - Atualizar Entidade
+### 2.9. E10 - Atualizar Entidade
 
 #### 2.9.1. Tabela de Cenários
 
