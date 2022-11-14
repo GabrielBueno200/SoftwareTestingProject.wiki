@@ -512,7 +512,7 @@ B)
 
 <br>
 
-### 2.5. E5 - Adicionar Professor
+### 2.5. E5 - Buscar Professor
 
 #### 2.5.1. Tabela de Cenários
 
