@@ -7,4 +7,4 @@ A imagem abaixo representa o diagrama de colaboração do projeto Judocas.
 ## Observações
 
 1. Diagrama para o caso de uso “Cadastrar Aluno”.
-2. Os outros casos de uso são semelhantes, mudando a apenas as classes 
+2. Os outros casos de uso são semelhantes, mudando apenas as classes 
