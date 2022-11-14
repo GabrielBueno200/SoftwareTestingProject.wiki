@@ -661,7 +661,7 @@ B)
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca pelo professor.<br>Atualizado. <br></td>
-    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos.</td>
+    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.</td>
     <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
   </tr>
 </tbody>
@@ -717,7 +717,7 @@ B)
     * Clicar no professor procurado
     * Inserir os dados inválidos atualizando o professor
     * Clicar em "Atualizar Dados"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
+3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
 
 ##### 2.6.3.4. Cenário 04
 
