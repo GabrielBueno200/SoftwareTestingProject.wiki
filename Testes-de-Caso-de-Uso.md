@@ -70,16 +70,16 @@
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir dados do aluno
+    * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi confirmada a filiação do aluno e se o número de filiado foi fornecido.
+3. Verificar se foi confirmada a filiação do aluno e se o seu número de filiado foi fornecido.
 
 ##### 1.1.3.2 - Cenário 02
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno inválidos:
     * Verificar se os campos estão vazios
-    * Inserir dados do aluno
+    * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
 3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
@@ -138,7 +138,7 @@
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
-    <td>Recebe uma lista de alunos.</td>
+    <td>Retorna lista de possíveis alunos.</td>
     <td>Erro: Nenhum aluno foi encontrado com os dados informados<br>Retorna para a tela de busca de alunos.</td>
   </tr>
 </tbody>
@@ -268,7 +268,7 @@
     * Informar os dados já conhecidos do aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado está na lista retornada
+    * Verificar se o aluno procurado consta na lista retornada
     * Selecionar o aluno procurado
     * Atualizar o registro do aluno fornecendo os novos dados
     * Selecionar a opção "Atualizar Dados"
@@ -290,7 +290,7 @@
     * Informar os dados já conhecidos do aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado está na lista retornada
+    * Verificar se o aluno procurado consta na lista retornada
     * Selecionar o aluno procurado
     * Atualizar o registro do aluno fornecendo os novos dados
     * Selecionar a opção "Atualizar Dados"
@@ -312,7 +312,7 @@
     * Informar os dados já conhecidos do aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado está na lista retornada
+    * Verificar se o aluno procurado consta na lista retornada
     * Selecionar o aluno procurado
     * Atualizar o registro do aluno fornecendo os novos dados
     * Selecionar a opção "Atualizar Dados"
@@ -412,18 +412,19 @@
 
 ##### 1.4.3.1 - Cenário 01
 
-1. Assegurar que o secretário está na tela inicial do sistema.
+1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
     * Selecionar opção "Cadastrar Professor"
     * Selecionar opção "Buscar Filiados"
     * Verificar se os campos estão vazios
-    * Inserir dados conhecidos sobre professor
-    * Selecionar opção "Buscar"
-    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
+    * Inserir dados já conhecidos do professor
+    * Selecionar a opção "Buscar"
+    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
+    * Verificar se o professor pesquisado consta na lista retornada
     * Selecionar professor pesquisado
-    * Inserir as Entidades em que o professor ministra aulas
-    * Clicar no botão de "Confirmar Cadastro"
-3. Verificar se o sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
+    * Inserir as entidades em que o professor ministra aulas
+    * Selecionar a opção "Confirmar Cadastro"
+3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
 ##### 1.4.3.2 - Cenário 02
 
@@ -682,7 +683,7 @@ B)
     * Clicar em "Procurar Professor"
     * Informar os dados conhecidos do professor
     * Clicar no botão de "Buscar"
-    * Verificar se o professor procurado está na lista retornada pelo sistema
+    * Verificar se o professor procurado consta na lista retornada
     * Clicar no professor procurado
     * Inserir os dados atualizados do professor
     * Clicar em "Atualizar Dados"
@@ -706,7 +707,7 @@ B)
     * Clicar em "Procurar Professor"
     * Informar os dados conhecidos do professor
     * Clicar no botão de "Buscar"
-    * Verificar se o professor procurado está na lista retornada pelo sistema
+    * Verificar se o professor procurado consta na lista retornada
     * Clicar no professor procurado
     * Inserir os dados inválidos atualizando o professor
     * Clicar em "Atualizar Dados"
@@ -730,7 +731,7 @@ B)
     * Clicar em "Procurar Professor"
     * Informar os dados conhecidos do professor
     * Clicar no botão de "Buscar"
-    * Verificar se o professor procurado está na lista retornada pelo sistema
+    * Verificar se o professor procurado consta na lista retornada
     * Clicar no professor procurado
     * Não preencher campos obrigatórios
     * Clicar em "Atualizar Dados"
