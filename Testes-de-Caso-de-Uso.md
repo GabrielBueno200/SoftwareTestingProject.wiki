@@ -57,8 +57,8 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
-    <td>Erro: dados inválidos<br>O sistema solicita que os dados inválidos sejam corrigidos.</td>
-    <td>Erro: dados obrigatórios faltantes<br>O sistema solicita que os dados obrigatórios sejam preenchidos.</td>
+    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
 </tbody>
 </table>
@@ -238,9 +238,9 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
-    <td>O secretário busca pelo aluno.<br>Atualizado. <br></td>
-    <td>Erro: dados inválidos</br> O sistema solicita que os dados inválidos sejam corrigidos.</td>
-    <td>Erro: dados obrigatórios faltantes</br> O sistema solicita que os dados obrigatórios sejam preenchidos..</td>
+    <td>O secretário busca o aluno a partir de uma lista de possíveis alunos.<br>Atualizado. <br></td>
+    <td>Erro: dados inválidos</br> Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes</br> Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
 </tbody>
 </table>
@@ -278,14 +278,13 @@
 ##### 1.3.3.3 - Cenário 03
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
-
 2. a) Executar o teste com dados do aluno inválidos e número de registro informado:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Inserir o número de registro do aluno
-    * Verificar se o aluno procurado está correto
+    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
+    * Verificar se o aluno procurado está na lista retornada
     * Atualizar o aluno com os novos dados do aluno
-    * Clicar em "Atualizar Dados"
-
+    * Selecionar a opção "Atualizar Dados"
 2. b) Executar o teste com dados do aluno inválidos e N° de registro não informado:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Clicar no botão "Procurar Aluno"
