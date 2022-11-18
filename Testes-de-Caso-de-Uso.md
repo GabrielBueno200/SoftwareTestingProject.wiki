@@ -70,7 +70,7 @@
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir dados válidos do aluno
+    * Inserir dados do aluno
     * Selecionar a opção "Confirmar cadastro"
 3. Verificar se foi confirmada a filiação do aluno e se o número de filiado foi fornecido.
 
@@ -79,7 +79,7 @@
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir dados do aluno inválidos
+    * Inserir dados do aluno
     * Selecionar a opção "Confirmar cadastro"
 3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser fornecidos.
 
@@ -87,8 +87,8 @@
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
-    * Verificar se os campos estão vazios
-    * Inserir os dados do aluno não preenchendo campos obrigatórios
+    * Verificar se dados não estão preenchidos
+    * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
 3. Verificar se foi informado que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
@@ -162,7 +162,7 @@
     * Verificar se os campos estão vazios
     * Inserir os dados do aluno
     * Selecionar a opção "Buscar"
-3. Verificar se foi retornado que não foi encontrado nenhum aluno com os dados informados.
+3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser fornecidos.
 
 <br>
 
@@ -287,15 +287,15 @@
     * Selecionar a opção "Atualizar Dados"
 2. b) Executar o teste com dados do aluno inválidos e N° de registro não informado:
     * Verificar se o campo de número de registro do aluno não está preenchido
-    * Clicar no botão "Procurar Aluno"
+    * Selecionar a opção "Procurar Aluno"
     * Informar os dados conhecidos sobre o aluno
     * Selecionar a opção "Buscar"
-    * Verificar se o sistema retornou um lista de usuarios
+    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
+    * Verificar se o aluno procurado está na lista retornada
     * Verificar se o aluno procurado está na lista retornada pelo sistema
     * Clicar no aluno procurado
     * Atualizar o aluno com os novos dados do aluno
     * Clicar em "Atualizar Dados"
-
 3. Verificar se foi retornado um erro solicitando dados válidos.
 
 ##### 1.3.3.4 - Cenário 04
