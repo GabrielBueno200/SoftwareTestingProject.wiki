@@ -414,8 +414,8 @@
 
 1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
-    * Selecionar opção "Cadastrar Professor"
-    * Selecionar opção "Buscar Filiados"
+    * Selecionar a opção "Cadastrar Professor"
+    * Selecionar a opção "Buscar Filiados"
     * Verificar se os campos estão vazios
     * Inserir dados já conhecidos do professor
     * Selecionar a opção "Buscar"
@@ -428,17 +428,17 @@
 
 ##### 1.4.3.2 - Cenário 02
 
-1. Assegurar que o secretário está na tela inicial do sistema.
+1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com dados do professor válidos e professor não possui registro prévio como aluno:
     * Selecionar opção "Cadastrar Professor"
     * Verificar se os campos estão vazios
-    * Inserir dados conhecidos sobre professor
-    * Clicar no botão de "Confirmar Cadastro"
-3. Verificar se o sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
+    * Inserir dados já conhecidos do professor
+    * Selecionar a opção "Confirmar Cadastro"
+3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
 ##### 1.4.3.3 - Cenário 03
 
-1. Assegurar que o secretário está na tela inicial do sistema.
+1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
     * Selecionar opção "Cadastrar Professor"
     * Selecionar opção "Buscar Filiados"
