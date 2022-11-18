@@ -117,7 +117,7 @@
 </tbody>
 </table>
 
-#### 2.2.2 - Tabela de Decisão
+#### 1.2.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -144,9 +144,9 @@
 </tbody>
 </table>
 
-#### 2.2.3 - Roteiro de Teste
+#### 1.2.3 - Roteiro de Teste
 
-##### 2.2.3.1 - Cenário 01
+##### 1.2.3.1 - Cenário 01
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
@@ -155,7 +155,7 @@
     * Selecionar a opção "Buscar"
 3. Verificar se foi retornada a lista com possíveis alunos.
 
-##### 2.2.3.2 - Cenário 02
+##### 1.2.3.2 - Cenário 02
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno não cadastrado:
@@ -170,9 +170,9 @@
 
 <br>
 
-### 2.3 - E2: Atualizar Aluno
+### 1.3 - E2: Atualizar Aluno
 
-#### 2.3.1 - Tabela de Cenários
+#### 1.3.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -205,7 +205,7 @@
 </tbody>
 </table>
 
-#### 2.3.2 - Tabela de Decisão
+#### 1.3.2 - Tabela de Decisão
 
 <table>
 <thead>
