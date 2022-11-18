@@ -33,7 +33,7 @@
 </tbody>
 </table>
 
-#### 1.1.2 Tabela de Decisão
+#### 1.1.2 - Tabela de Decisão
 
 <table>
 <thead>
