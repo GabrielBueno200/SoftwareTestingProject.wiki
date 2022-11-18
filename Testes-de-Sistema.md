@@ -1,6 +1,6 @@
 ## 1. Testes de Sistema
 
-<p align="justify">Nesta página serão especificados os testes de sistema a serem realizados, incluindo tabela de cenários, tabela de decisão e roteiro de teste.</p>
+<p align="justify">Nesta página serão especificados os testes de caso de uso a serem realizados, incluindo tabela de cenários, tabela de decisão e roteiro de teste.</p>
 
 ## 2. Testes de Casos de Uso
 
