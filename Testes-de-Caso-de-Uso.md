@@ -18,7 +18,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td>Fluxo principal</td>
+    <td></td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -77,7 +77,7 @@
 ##### 1.1.3.2 - Cenário 02
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno válidos:
+2. Executar o teste com dados do aluno inválidos:
     * Verificar se os campos estão vazios
     * Inserir dados do aluno
     * Selecionar a opção "Confirmar cadastro"
@@ -86,7 +86,7 @@
 ##### 1.1.3.3 - Cenário 03
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno válidos:
+2. Executar o teste com dados obrigatórios do aluno vazios:
     * Verificar se dados não estão preenchidos
     * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
@@ -107,7 +107,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td>Fluxo principal</td>
+    <td></td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -139,7 +139,7 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Recebe uma lista de alunos.</td>
-    <td>Erro: Nenhum aluno foi encontrado com os dados informados<br>O sistema retorna à tela de busca de alunos.</td>
+    <td>Erro: Nenhum aluno foi encontrado com os dados informados<br>Retorna para a tela de busca de alunos.</td>
   </tr>
 </tbody>
 </table>
@@ -265,7 +265,7 @@
 2. Executar o teste com número de registro vazio e dados do aluno válidos
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
-    * Informar os dados conhecidos sobre o aluno
+    * Informar os dados já conhecidos do aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
     * Verificar se o aluno procurado está na lista retornada
@@ -287,7 +287,7 @@
 2. b) Executar o teste com número de registro vazio e dados do aluno inválidos:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
-    * Informar os dados conhecidos sobre o aluno
+    * Informar os dados já conhecidos do aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
     * Verificar se o aluno procurado está na lista retornada
@@ -309,7 +309,7 @@
 2. b) Executar o teste com número de registro vazio e dados obrigatórios do aluno vazios:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
-    * Informar os dados conhecidos sobre o aluno
+    * Informar os dados já conhecidos do aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
     * Verificar se o aluno procurado está na lista retornada
@@ -399,11 +399,11 @@
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
-    <td>O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo</td>
-    <td>O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo</td>
-    <td>Erro: Não foi encontrado nenhum Professor<br>O sistema retorna à tela de busca de filiados.</td>
-    <td>Erro: Dados inválidos foram fornecidos<br>O sistema retorna à tela de cadastro de professores.</td>
-    <td>Erro: Dados obrigatórios não foram fornecidos<br>O sistema retorna à tela de cadastro de professores.</td>
+    <td>Cadastrado</td>
+    <td>Cadastrado</td>
+    <td>Erro: Não foi encontrado nenhum professor<br>Retorna para a tela de busca de filiados.</td>
+    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
 </tbody>
 </table>
