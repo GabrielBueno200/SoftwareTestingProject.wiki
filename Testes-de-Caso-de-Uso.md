@@ -18,7 +18,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td></td>
+    <td>Fluxo Principal</td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -52,13 +52,13 @@
     <td>Dados do Aluno</td>
     <td>Válidos</td>
     <td>Inválidos</td>
-    <td>Faltando</td>
+    <td>Faltando campos obrigatórios</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
-    <td>Erro: dados inválidos<br>Solicita correção.</td>
-    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+    <td>Erro: dados inválidos<br>O sistema solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>O sistema solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
 </tbody>
 </table>
@@ -67,28 +67,30 @@
 
 ##### 1.1.3.1 - Cenário 01
 
-1. Assegurar que o aluno não esteja cadastrado.
+1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir os dados
-    * Clicar no botão de "Confirmar cadastro"
-3. Verificar se foi confirmado a filiação do Aluno e se foi fornecido o número de filiado.
+    * Inserir dados válidos do aluno
+    * Selecionar a opção "Confirmar cadastro"
+3. Verificar se foi confirmada a filiação do aluno e se o número de filiado foi fornecido.
 
 ##### 1.1.3.2 - Cenário 02
 
-1. Executar o teste com dados do aluno válidos:
+1. Assegurar que o aluno não tenha sido cadastrado previamente.
+2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir os dados inválidos
-    * Clicar no botão de "Confirmar cadastro"
-2. Verificar se o sistema informa que foram inseridos dados inválidos.
+    * Inserir dados do aluno inválidos
+    * Selecionar a opção "Confirmar cadastro"
+3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser fornecidos.
 
 ##### 1.1.3.3 - Cenário 03
 
-1. Executar o teste com dados do aluno válidos:
+1. Assegurar que o aluno não tenha sido cadastrado previamente.
+2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir os quaisquer dados não preenchendo todos os campos obrigatórios
-    * Clicar no botão de "Confirmar cadastro"
-2. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
+    * Inserir os dados do aluno não preenchendo campos obrigatórios
+    * Selecionar a opção "Confirmar cadastro"
+3. Verificar se foi informado que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 ### 1.2 - E4: Buscar Aluno
 
@@ -105,7 +107,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td></td>
+    <td>Fluxo principal</td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -137,7 +139,7 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Recebe uma lista de alunos.</td>
-    <td>Erro: O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos<br>O sistema retorna à tela de busca de alunos.</td>
+    <td>Erro: Nenhum aluno foi encontrado com os dados informados<br>O sistema retorna à tela de busca de alunos.</td>
   </tr>
 </tbody>
 </table>
@@ -146,21 +148,21 @@
 
 ##### 2.2.3.1 - Cenário 01
 
-1. Assegurar que o aluno esteja cadastrado.
+1. Assegurar que o aluno tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir os dados
-    * Clicar no botão de "Buscar"
-3. Verificar se foi retornado a lista dos possíveis alunos.
+    * Inserir os dados do aluno
+    * Selecionar a opção "Buscar"
+3. Verificar se foi retornada a lista com possíveis alunos.
 
 ##### 2.2.3.2 - Cenário 02
 
-1. Assegurar que o aluno não esteja cadastrado.
+1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno não cadastrado:
     * Verificar se os campos estão vazios
-    * Inserir os dados
-    * Clicar no botão de "Buscar"
-3. Verificar se foi retornado uma mensagem informando que o aluno não foi encontrado.
+    * Inserir os dados do aluno
+    * Selecionar a opção "Buscar"
+3. Verificar se foi retornado que não foi encontrado nenhum aluno com os dados informados.
 
 <br>
 
@@ -183,7 +185,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td></td>
+    <td>Fluxo principal</td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -237,8 +239,8 @@
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca pelo aluno.<br>Atualizado. <br></td>
-    <td>Erro: Dados inválidos foram inseridos, sistema solicita correção.</td>
-    <td>Erro: faltando dados do úsuario, solicita preenchimento dos campos obrigatórios.</td>
+    <td>Erro: dados inválidos foram inseridos, sistema solicita correção.</td>
+    <td>Erro: dados faltantes, solicita preenchimento dos campos obrigatórios.</td>
   </tr>
 </tbody>
 </table>
@@ -247,42 +249,39 @@
 
 ##### 2.3.3.1 - Cenário 01
 
-1. Assegurar que o aluno esteja cadastrado.
-
+1. Assegurar que o aluno tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos e número de registro informado:
-    * Clicar no botão "Atualizar Aluno"
+    * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
     * Inserir o número de registro do aluno
-    * Verificar se o sistema retornou os dados do aluno pesquisado
-    * Atualizar o aluno com os novos dados do aluno
+    * Verificar se foi retornado os dados do aluno a ser atualizado
+    * Atualizar o registro do aluno fornecendo os novos dados
     * Clicar em "Atualizar Dados"
 
-3. Verificar confirmação do sistema da atualização dos dados do aluno.
+3. Verificar se foi confirmada a atualização dos dados do aluno.
 
 ##### 2.3.3.2 - Cenário 02
 
-1. Assegurar que o aluno esteja cadastrado.
-
-2. Executar o teste com dados do aluno válidos e número de registro não informado:
+1. Assegurar que o aluno tenha sido cadastrado previamente.
+2. Executar o teste com dados do aluno válidos e com número de registro não informado:
     * Verificar se o campo de número de registro do aluno não está preenchido
-    * Clicar no botão "Procurar Aluno"
+    * Selecionar a opção "Procurar Aluno"
     * Informar os dados conhecidos sobre o aluno
     * Selecionar a opção "Buscar"
-    * Verificar se o sistema retornou um lista de usuarios
-    * Verificar se o aluno procurado está na lista retornada pelo sistema
-    * Clicar no aluno procurado
-    * Atualizar o aluno com os novos dados do aluno
-    * Clicar em "Atualizar Dados"
-
-3. Verificar confirmação do sistema da atualização dos dados do aluno.
+    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
+    * Verificar se o aluno procurado está na lista retornada
+    * Selecionar o aluno procurado
+    * Atualizar o registro do aluno fornecendo os novos dados
+    * Selecionar a opção "Atualizar Dados"
+3. Verificar se foi confirmada a atualização dos dados do aluno.
 
 ##### 2.3.3.3 - Cenário 03
 
-1. Assegurar que o aluno esteja cadastrado.
+1. Assegurar que o aluno tenha sido cadastrado previamente.
 
 2. a) Executar o teste com dados do aluno inválidos e número de registro informado:
     * Verificar se o campo de número de registro do aluno não está preenchido
-    * Inserir o número de registro
+    * Inserir o número de registro do aluno
     * Verificar se o aluno procurado está correto
     * Atualizar o aluno com os novos dados do aluno
     * Clicar em "Atualizar Dados"
