@@ -81,7 +81,7 @@
     * Verificar se os campos estão vazios
     * Inserir dados do aluno
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser fornecidos.
+3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
 ##### 1.1.3.3 - Cenário 03
 
@@ -162,7 +162,7 @@
     * Verificar se os campos estão vazios
     * Inserir os dados do aluno
     * Selecionar a opção "Buscar"
-3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser fornecidos.
+3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
 <br>
 
@@ -250,20 +250,19 @@
 ##### 1.3.3.1 - Cenário 01
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno válidos e número de registro informado:
+2. Executar o teste com número de registro preenchido e dados do aluno válidos
     * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
     * Inserir o número de registro do aluno
     * Verificar se foi retornado os dados do aluno a ser atualizado
     * Atualizar o registro do aluno fornecendo os novos dados
-    * Clicar em "Atualizar Dados"
-
+    * Selecionar em "Atualizar Dados"
 3. Verificar se foi confirmada a atualização dos dados do aluno.
 
 ##### 1.3.3.2 - Cenário 02
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno válidos e com número de registro não informado:
+2. Executar o teste com número de registro vazio e dados do aluno válidos
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Informar os dados conhecidos sobre o aluno
@@ -278,49 +277,46 @@
 ##### 1.3.3.3 - Cenário 03
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. a) Executar o teste com dados do aluno inválidos e número de registro informado:
-    * Verificar se o campo de número de registro do aluno não está preenchido
+2. a) Executar o teste com número de registro preenchido e dados do aluno inválidos:
+    * Selecionar a opção "Atualizar Aluno"
+    * Verificar se todos os campos estão vazios
     * Inserir o número de registro do aluno
-    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado está na lista retornada
-    * Atualizar o aluno com os novos dados do aluno
-    * Selecionar a opção "Atualizar Dados"
-2. b) Executar o teste com dados do aluno inválidos e N° de registro não informado:
+    * Verificar se foi retornado os dados do aluno a ser atualizado
+    * Atualizar o registro do aluno fornecendo os novos dados
+    * Selecionar em "Atualizar Dados"
+2. b) Executar o teste com número de registro vazio e dados do aluno inválidos:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Informar os dados conhecidos sobre o aluno
     * Selecionar a opção "Buscar"
     * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
     * Verificar se o aluno procurado está na lista retornada
-    * Verificar se o aluno procurado está na lista retornada pelo sistema
-    * Clicar no aluno procurado
-    * Atualizar o aluno com os novos dados do aluno
-    * Clicar em "Atualizar Dados"
-3. Verificar se foi retornado um erro solicitando dados válidos.
+    * Selecionar o aluno procurado
+    * Atualizar o registro do aluno fornecendo os novos dados
+    * Selecionar a opção "Atualizar Dados"
+3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
 ##### 1.3.3.4 - Cenário 04
 
 1. Assegurar que o aluno esteja cadastrado.
-
-2. a) Executar o teste com dados obrigatórios do aluno incompletos e número de registro informado:
+2. a) Executar o teste com número de registro preenchido e dados obrigatórios do aluno vazios:
+    * Selecionar a opção "Atualizar Aluno"
+    * Verificar se todos os campos estão vazios
+    * Inserir o número de registro do aluno
+    * Verificar se foi retornado os dados do aluno a ser atualizado
+    * Atualizar o registro do aluno fornecendo os novos dados
+    * Selecionar em "Atualizar Dados"
+2. b) Executar o teste com número de registro vazio e dados obrigatórios do aluno vazios:
     * Verificar se o campo de número de registro do aluno não está preenchido
-    * Inserir o número de registro
-    * Verificar se o aluno procurado está correto
-    * Atualizar o aluno com os novos dados do aluno
-    * Clicar em "Atualizar Dados"
-
-2. b) Executar o teste com dados obrigatórios do aluno incompletos e número de registro não informado:
-    * Verificar se o campo de número de registro do aluno não está preenchido
-    * Clicar no botão "Procurar Aluno"
+    * Selecionar a opção "Procurar Aluno"
     * Informar os dados conhecidos sobre o aluno
     * Selecionar a opção "Buscar"
-    * Verificar se o sistema retornou um lista de usuarios
-    * Verificar se o aluno procurado está na lista retornada pelo sistema
-    * Clicar no aluno procurado
-    * Atualizar o aluno com os novos dados do aluno
-    * Clicar em "Atualizar Dados"
-
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
+    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
+    * Verificar se o aluno procurado está na lista retornada
+    * Selecionar o aluno procurado
+    * Atualizar o registro do aluno fornecendo os novos dados
+    * Selecionar a opção "Atualizar Dados"
+3. Verificar se foi informado que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 <br>
 
