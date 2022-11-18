@@ -224,7 +224,7 @@
   <tr>
     <td>Número de Registro do Aluno</td>
     <td>Informado</td>
-    <td>Não-informado</td>
+    <td>Não informado</td>
     <td>Qualquer</td>
     <td>Qualquer</td>
   </tr>
