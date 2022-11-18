@@ -18,7 +18,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td>Fluxo Principal</td>
+    <td>Fluxo principal</td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -239,15 +239,15 @@
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca pelo aluno.<br>Atualizado. <br></td>
-    <td>Erro: dados inválidos foram inseridos, sistema solicita correção.</td>
-    <td>Erro: dados faltantes, solicita preenchimento dos campos obrigatórios.</td>
+    <td>Erro: dados inválidos</br> O sistema solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes</br> O sistema solicita que os dados obrigatórios sejam preenchidos..</td>
   </tr>
 </tbody>
 </table>
 
-#### 2.3.3 - Roteiro de Teste
+#### 1.3.3 - Roteiro de Teste
 
-##### 2.3.3.1 - Cenário 01
+##### 1.3.3.1 - Cenário 01
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos e número de registro informado:
@@ -260,7 +260,7 @@
 
 3. Verificar se foi confirmada a atualização dos dados do aluno.
 
-##### 2.3.3.2 - Cenário 02
+##### 1.3.3.2 - Cenário 02
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno válidos e com número de registro não informado:
@@ -275,7 +275,7 @@
     * Selecionar a opção "Atualizar Dados"
 3. Verificar se foi confirmada a atualização dos dados do aluno.
 
-##### 2.3.3.3 - Cenário 03
+##### 1.3.3.3 - Cenário 03
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
 
@@ -299,7 +299,7 @@
 
 3. Verificar se foi retornado um erro solicitando dados válidos.
 
-##### 2.3.3.4 - Cenário 04
+##### 1.3.3.4 - Cenário 04
 
 1. Assegurar que o aluno esteja cadastrado.
 
@@ -329,9 +329,9 @@
 
 <br>
 
-### 2.4 - E5: Adicionar Professor
+### 1.4 - E5: Adicionar Professor
 
-#### 2.4.1 - Tabela de Cenários
+#### 1.4.1 - Tabela de Cenários
 
 <table>
   <thead>
@@ -369,7 +369,7 @@
   </tbody>
 </table>
 
-#### 2.4.2 - Tabela de Decisão
+#### 1.4.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -413,9 +413,9 @@
 </tbody>
 </table>
 
-#### 2.4.3 - Roteiro de Teste
+#### 1.4.3 - Roteiro de Teste
 
-##### 2.4.3.1 - Cenário 01
+##### 1.4.3.1 - Cenário 01
 
 1. Assegurar que o secretário está na tela inicial do sistema.
 2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
@@ -430,7 +430,7 @@
     * Clicar no botão de "Confirmar Cadastro"
 3. Verificar se o sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
 
-##### 2.4.3.2 - Cenário 02
+##### 1.4.3.2 - Cenário 02
 
 1. Assegurar que o secretário está na tela inicial do sistema.
 2. Executar o teste com dados do professor válidos e professor não possui registro prévio como aluno:
@@ -440,7 +440,7 @@
     * Clicar no botão de "Confirmar Cadastro"
 3. Verificar se o sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
 
-##### 2.4.3.3 - Cenário 03
+##### 1.4.3.3 - Cenário 03
 
 1. Assegurar que o secretário está na tela inicial do sistema.
 2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
@@ -452,7 +452,7 @@
     * Verificar se o professor pesquisado consta na lista retornada pelo sistema
 3. Verificar se o sistema informa que não encontrou nenhum resultado para aquela busca e retorna à tela de busca de filiados.
 
-##### 2.4.3.4 - Cenário 04
+##### 1.4.3.4 - Cenário 04
 
 A)
 
@@ -479,7 +479,7 @@ B)
     * Clicar no botão de "Confirmar Cadastro"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
 
-##### 2.4.3.5 - Cenário 05
+##### 1.4.3.5 - Cenário 05
 
 1. Assegurar que o secretário está na tela inicial do sistema.
 2. Executar o teste não preenchendo campos obrigatórios e professor possui registro prévio como aluno:
@@ -510,9 +510,9 @@ B)
 
 <br>
 
-### 2.5 - E5: Buscar Professor
+### 1.5 - E5: Buscar Professor
 
-#### 2.5.1 - Tabela de Cenários
+#### 1.5.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -535,7 +535,7 @@ B)
 </tbody>
 </table>
 
-#### 2.5.2 - Tabela de Decisão
+#### 1.5.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -562,9 +562,9 @@ B)
 </tbody>
 </table>
 
-#### 2.5.3 - Roteiro de Teste
+#### 1.5.3 - Roteiro de Teste
 
-##### 2.5.3.1 - Cenário 01
+##### 1.5.3.1 - Cenário 01
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos:
@@ -574,7 +574,7 @@ B)
     * Clicar no botão de "Buscar"
 3. Verificar se foi retornado a lista dos possíveis professores.
 
-##### 2.6.3.2 - Cenário 02
+##### 1.6.3.2 - Cenário 02
 
 1. Assegurar que o professor não esteja cadastrado.
 2. Executar o teste com dados do professor não cadastrado:
@@ -590,9 +590,9 @@ B)
 
 <br>
 
-### 2.6 - E6: Atualizar Professor
+### 1.6 - E6: Atualizar Professor
 
-#### 2.6.1 - Tabela de Cenários
+#### 1.6.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -625,7 +625,7 @@ B)
 </tbody>
 </table>
 
-#### 2.6.2 - Tabela de Decisão
+#### 1.6.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -665,9 +665,9 @@ B)
 </tbody>
 </table>
 
-#### 2.6.3 - Roteiro de Teste
+#### 1.6.3 - Roteiro de Teste
 
-##### 2.6.3.1 - Cenário 01
+##### 1.6.3.1 - Cenário 01
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos e número de registro do professor informado:
@@ -679,7 +679,7 @@ B)
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
-##### 2.6.3.2 - Cenário 02
+##### 1.6.3.2 - Cenário 02
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos e número de registro do professor faltando:
@@ -693,7 +693,7 @@ B)
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
-##### 2.6.3.3 - Cenário 03
+##### 1.6.3.3 - Cenário 03
 
 1. Assegurar que o professor esteja cadastrado.
 2. a)
@@ -717,7 +717,7 @@ B)
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
 
-##### 2.6.3.4 - Cenário 04
+##### 1.6.3.4 - Cenário 04
 
 1. Assegurar que o professor esteja cadastrado.
 2. a)
@@ -749,9 +749,9 @@ B)
 <br>
 
 
-### 2.7 - E9: Adicionar Entidade
+### 1.7 - E9: Adicionar Entidade
 
-#### 2.7.1 - Tabela de Cenários
+#### 1.7.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -779,7 +779,7 @@ B)
 </tbody>
 </table>
 
-#### 2.7.2 - Tabela de Decisão
+#### 1.7.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -809,9 +809,9 @@ B)
 </tbody>
 </table>
 
-#### 2.7.3 - Roteiro de Teste
+#### 1.7.3 - Roteiro de Teste
 
-##### 2.7.3.1 - Cenário 01
+##### 1.7.3.1 - Cenário 01
 
 1. Assegurar que a entidade não esteja cadastrada.
 2. Executar o teste com dados da entidade válidos:
@@ -821,7 +821,7 @@ B)
     * Seleciona a opção “Confirmar Cadastro”
 3. Verificar se o sistema confirma o cadastro da Entidade.
 
-##### 2.7.3.2 - Cenário 02
+##### 1.7.3.2 - Cenário 02
 
 1. Assegurar que a entidade não esteja cadastrada.
 2. Executar o teste com dados da entidade inválidos:
@@ -831,7 +831,7 @@ B)
     * Clicar no botão de "Confirmar cadastro"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
 
-##### 2.7.3.3 - Cenário 03
+##### 1.7.3.3 - Cenário 03
 
 1. Assegurar que a entidade não esteja cadastrada.
 2. Executar o teste com dados obrigatórios da entidade incompletos:
@@ -847,9 +847,9 @@ B)
 <br>
 
 
-### 2.8 - E12: Buscar Entidade
+### 1.8 - E12: Buscar Entidade
 
-#### 2.8.1 - Tabela de Cenários
+#### 1.8.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -872,7 +872,7 @@ B)
 </tbody>
 </table>
 
-#### 2.8.2 - Tabela de Decisão
+#### 1.8.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -899,9 +899,9 @@ B)
 </tbody>
 </table>
 
-#### 2.8.3 - Roteiro de Teste
+#### 1.8.3 - Roteiro de Teste
 
-##### 2.8.3.1 - Cenário 01
+##### 1.8.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrado.
 2. Executar o teste com dados da entidade válidos:
@@ -911,7 +911,7 @@ B)
     * Clicar no botão de "Buscar"
 3. Verificar se o sistema retorna uma lista de entidades.
 
-##### 2.8.3.2 - Cenário 02
+##### 1.8.3.2 - Cenário 02
 
 1. Assegurar que a entidade não esteja cadastrado.
 2. Executar o teste com dados de uma entidade não cadastrada no sistema:
@@ -929,9 +929,9 @@ B)
 <br>
 
 
-### 2.9 - E10: Atualizar Entidade
+### 1.9 - E10: Atualizar Entidade
 
-#### 2.9.1 - Tabela de Cenários
+#### 1.9.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -964,7 +964,7 @@ B)
 </tbody>
 </table>
 
-#### 2.9.2 - Tabela de Decisão
+#### 1.9.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -1004,9 +1004,9 @@ B)
 </tbody>
 </table>
 
-#### 2.9.3 - Roteiro de Teste
+#### 1.9.3 - Roteiro de Teste
 
-##### 2.9.3.1 - Cenário 01
+##### 1.9.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com dados da entidade válidos e Número de registro da Entidade válido:
@@ -1017,7 +1017,7 @@ B)
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
 
-##### 2.9.3.2 - Cenário 02
+##### 1.9.3.2 - Cenário 02
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com dados da entidade válidos e Número de registro da Entidade faltante:
@@ -1033,7 +1033,7 @@ B)
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
 
-##### 2.9.3.3 - Cenário 03
+##### 1.9.3.3 - Cenário 03
 
 A)
 
@@ -1062,7 +1062,7 @@ B)
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna a tela de "Atualizar Entidade"
 
-##### 2.9.3.4 - Cenário 04
+##### 1.9.3.4 - Cenário 04
 
 A)
 
