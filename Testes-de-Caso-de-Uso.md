@@ -90,7 +90,7 @@
     * Verificar se dados não estão preenchidos
     * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi informado que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
+3. Verificar se foi informado que nenhum aluno foi encontrado com os dados informados.
 
 ### 1.2 - E4: Buscar Aluno
 
@@ -561,23 +561,23 @@ B)
 
 ##### 1.5.3.1 - Cenário 01
 
-1. Assegurar que o professor esteja cadastrado.
+1. Assegurar que o professor tenha sido cadastrado previamente.
 2. Executar o teste com dados do professor válidos:
     * Selecionar opção "Pesquisar Professor"
     * Verificar se os campos estão vazios
     * Inserir os dados do professor
     * Clicar no botão de "Buscar"
-3. Verificar se foi retornado a lista dos possíveis professores.
+3. Verificar se foi retornada a lista com possíveis professores.
 
 ##### 1.6.3.2 - Cenário 02
 
-1. Assegurar que o professor não esteja cadastrado.
+1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com dados do professor não cadastrado:
-    * Selecionar opção "Pesquisar Professor"
+    * Selecionar a opção "Pesquisar Professor"
     * Verificar se os campos estão vazios
-    * Inserir os dados inválidos
-    * Clicar no botão de "Buscar"
-3. Verificar se o sistema informa que nenhum professor foi encontrado com os dados fornecidos. <br> O sistema retorna para a tela de "Busca de professores"
+    * Inserir os dados do professor 
+    * Selecionar a opção "Buscar"
+3. Verificar se o sistema informa que nenhum professor foi encontrado com os dados fornecidos.
 
 <br>
 
