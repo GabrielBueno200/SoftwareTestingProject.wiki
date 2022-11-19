@@ -405,6 +405,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Após exibir a tela de busca de aluno:
+        * Verificar se os campos estão vazios
         * Preencher o campo "Nome" = José da Silva
         * Selecionar a opção "Buscar"
         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
@@ -454,6 +455,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Verificar se o campo de número de registro do aluno não está preenchido
      * Selecionar a opção "Procurar Aluno"
      * Após exibir a tela de busca de aluno:
+         * Verificar se os campos estão vazios
          * Preencher o campo "Nome" = José da Silva
          * Selecionar a opção "Buscar"
          * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
@@ -474,6 +476,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Após exibir a tela de busca de aluno:
+        * Verificar se os campos estão vazios
         * Preencher o campo "Nome" = José da Silva
         * Selecionar a opção "Buscar"
         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
@@ -684,15 +687,15 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 Considerar nos roteiros de teste desse caso de uso que:
 1. Apenas o aluno abaixo está cadastrado:
-   * Nome: José da Silva
-   * Registro Cbj: 1123
-   * CPF: 421.400.500-70
-   * E-mail: jose.silva@hotmail.com
-   * RG: 38.573.379-3
+   * Nome: Reginaldo Borba
+   * Registro Cbj: 1532
+   * CPF: 373.229.570-24
+   * E-mail: reginaldo.borba@gmail.com
+   * RG: 34.497.982-9
    * Órgão Expedidor: SSP
-   * Data de Nascimento: 15/01/1992
-   * Telefone 1: (11) 2784-1150
-   * Telefone 2: (11) 2785-1130
+   * Data de Nascimento: 20/05/1976
+   * Telefone 1: (95) 2249-1294
+   * Telefone 2: (98) 3422-5862
 2. Apenas a entidade abaixo está cadastrada
    * Nome: Escola de Judô de SP
    * CNPJ: 53.557.364/0001-33
@@ -703,39 +706,84 @@ Considerar nos roteiros de teste desse caso de uso que:
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor não tenha sido cadastrado previamente.
 3. Selecionar a opção "Cadastrar Professor"
-2. Após exibir a tela de cadastro de aluno:
+2. Após exibir a tela de cadastro de professor:
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Confirmar a mensagem retornada selecionando a opção "Sim"
     * Selecionar a opção "Buscar Aluno"
     * Após exibir a tela de busca de aluno:
-        * Preencher o campo "Nome" = José da Silva
+        * Verificar se os campos estão vazios
+        * Preencher o campo "Nome" = Reginaldo Borba
         * Selecionar a opção "Buscar"
-        * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
-        * Selecionar o aluno José da Silva
+        * Verificar se o aluno Reginaldo Borba consta na lista de possíveis alunos retornada
+        * Selecionar o aluno Reginaldo Borba
     * Após exibir a tela de cadastro de professor:
         * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
         * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
         * Selecionar a opção "Confirmar Cadastro"
 3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
-##### 1.4.3.1 - Cenário 02
+##### 1.4.3.2 - Cenário 02
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor não tenha sido cadastrado previamente.
 3. Selecionar a opção "Cadastrar Professor"
-2. Após exibir a tela de cadastro de aluno:
+2. Após exibir a tela de cadastro de professor:
+    * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
-    * Confirmar a mensagem retornada selecionando a opção "Sim"
-    * Selecionar a opção "Buscar Aluno"
-    * Após exibir a tela de busca de aluno:
-        * Preencher o campo "Nome" = José da Silva
-        * Selecionar a opção "Buscar"
-        * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
-        * Selecionar o aluno José da Silva
-    * Após exibir a tela de cadastro de professor:
-        * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
-        * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
-        * Selecionar a opção "Confirmar Cadastro"
+    * Negar a mensagem retornada selecionando a opção "Não"
+    * Preencher o campo "Registro CBJ" = 1583
+    * Preencher o campo "Nome" = Leandro Souza
+    * Preencher o campo "CPF" = 869.559.830-67
+    * Preencher o campo "RG" = 12.405.733-0
+    * Preencher o campo "Órgão Emissor" = SSP
+    * Preencher o campo "E-mail" = leandro.souza@gmail.com
+    * Preencher o campo "Data de nascimento" = 20/05/2002
+    * Preencher o campo "Telefone 1" = (65) 2736-1335
+    * Preencher o campo "Telefone 2" = (99) 3566-8584
+    * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+    * Selecionar a opção "Confirmar cadastro"
 3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+
+##### 1.4.3.3 - Cenário 03
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor não tenha sido cadastrado previamente.
+3. Selecionar a opção "Cadastrar Professor"
+2. Após exibir a tela de cadastro de professor:
+    * Verificar se os campos estão vazios
+    * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
+    * Negar a mensagem retornada selecionando a opção "Não"
+    * Preencher o campo "Registro CBJ" = 1583
+    * Preencher o campo "Nome" = @L3andro S0uza
+    * Preencher o campo "CPF" = 869559.830-67a
+    * Preencher o campo "RG" = 12405.7330
+    * Preencher o campo "Órgão Emissor" = SSP
+    * Preencher o campo "E-mail" = leandro.souza@gmail.com
+    * Preencher o campo "Data de nascimento" = 20/05/2002
+    * Preencher o campo "Telefone 1" = (65) 2736-1335
+    * Preencher o campo "Telefone 2" = (99) 3566-8584
+    * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+    * Selecionar a opção "Confirmar cadastro"
+3. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
+
+##### 1.4.3.4 - Cenário 04
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor não tenha sido cadastrado previamente.
+3. Selecionar a opção "Cadastrar Professor"
+2. Após exibir a tela de cadastro de professor:
+    * Verificar se os campos estão vazios
+    * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
+    * Negar a mensagem retornada selecionando a opção "Não"
+    * Manter vazio o campo "Registro CBJ" = ""
+    * Preencher o campo "Nome" = @L3andro S0uza
+    * Preencher o campo "CPF" = ""
+    * Preencher o campo "RG" = 12.405.733-0
+    * Preencher o campo "Órgão Emissor" = SSP
+    * Preencher o campo "E-mail" = leandro.souza@gmail.com
+    * Preencher o campo "Data de nascimento" = 20/05/2002
+    * Preencher o campo "Telefone 1" = (65) 2736-1335
+    * Preencher o campo "Telefone 2" = (99) 3566-8584
+    * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+    * Selecionar a opção "Confirmar cadastro"
+3. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 <!--
 #############################################################################################################
