@@ -2,7 +2,7 @@
 
 ## 1. DIAGRAMA DE CASOS DE USO
 
-Abaixo consta o diagrama de casos de uso do projeto.
+A imagem abaixo representa o diagrama de casos de uso Judocas.
 
 <img src="https://github.com/GabrielBueno200/SoftwareTestingProject/blob/doc/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG">
 
