@@ -451,33 +451,33 @@
 
 A)
 
-1. Assegurar que o secretário está na tela inicial do sistema.
-2. Executar o teste com dados do professor inválidos e professor possui registro prévio como aluno:
+1. Assegurar que o professor não tenha sido cadastrado previamente.
+2. Executar o teste com professor possuindo registro prévio como aluno e dados inválidos:
     * Selecionar opção "Cadastrar Professor"
     * Selecionar opção "Buscar Filiados"
     * Verificar se os campos estão vazios
-    * Inserir dados conhecidos sobre professor
+    * Inserir dados já conhecidos do professor
     * Selecionar opção "Buscar"
-    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
+    * Verificar se foi retornada uma lista de possíveis professores de acordo com os dados fornecidos
+    * Verificar se o professor pesquisado consta na lista retornada
     * Selecionar professor pesquisado
-    * Inserir dados inválidos
     * Clicar no botão de "Confirmar Cadastro"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
 
 B)
 
-1. Assegurar que o secretário está na tela inicial do sistema.
-2. Executar o teste com dados do professor inválidos e professor não possui registro prévio como aluno:
+1. Assegurar que o professor não tenha sido cadastrado previamente.
+2. Executar o teste com professor não possuindo registro prévio como aluno e dados inválidos:
     * Selecionar opção "Cadastrar Professor"
     * Verificar se os campos estão vazios
-    * Inserir dados inválidos sobre professor
-    * Clicar no botão de "Confirmar Cadastro"
+    * Inserir dados do professor
+    * Selecionar opção "Confirmar Cadastro"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
 
 ##### 1.4.3.5 - Cenário 05
 
 1. Assegurar que o secretário está na tela inicial do sistema.
-2. Executar o teste não preenchendo campos obrigatórios e professor possui registro prévio como aluno:
+2. Executar o teste com professor possuindo registro prévio como aluno e com dados obrigatórios faltantes:
     * Selecionar opção "Cadastrar Professor"
     * Selecionar opção "Buscar Filiados"
     * Verificar se os campos estão vazios
@@ -486,17 +486,17 @@ B)
     * Verificar se o professor pesquisado consta na lista retornada pelo sistema
     * Selecionar professor pesquisado
     * Não preencher campos obrigatórios
-    * Clicar no botão de "Confirmar Cadastro"
+    * Selecionar op~]a "Confirmar Cadastro"
 3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos. <br> O sistema retorna à tela de cadastro de professores
 
 B)
 
 1. Assegurar que o secretário está na tela inicial do sistema.
-2. Executar o teste não preenchendo campos obrigatórios e professor não possui registro prévio como aluno:
+2. Executar o teste com professor não possuindo registro prévio como aluno e com dados obrigatórios faltantes:
     * Selecionar opção "Cadastrar Professor"
     * Verificar se os campos estão vazios
-    * Não preencher campos obrigatórios
-    * Clicar no botão de "Confirmar Cadastro"
+    * Inserir dados do professor
+    * Selecionar opção "Confirmar Cadastro"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
 
 <br>
