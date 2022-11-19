@@ -85,6 +85,12 @@
     <td>Válido</td>
   </tr>
   <tr>
+    <td>Data de nascimento</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
     <td>Telefone 1</td>
     <td>Válido</td>
     <td>Válido</td>
@@ -98,7 +104,7 @@
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
-    <td>Cadastrado</td>
+    <td>Cadastrado<br>Emite carteira de filiado.</td>
     <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
     <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
@@ -111,40 +117,60 @@
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
-3. Executar o teste com dados do aluno válidos:
-    * Selecionar a opção "Cadastrar Aluno"
+3. Selecionar a opção "Cadastrar Aluno"
+4. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Registro CBJ" do aluno = 1123
-    * Preencher o campo "Nome" do aluno = Gabriel Bueno
-    * Preencher o campo "CPF" do aluno = 421.400.500-70
+    * Preencher o campo "Registro CBJ" = 1123
+    * Preencher o campo "Nome" = Carlos Araújo
+    * Preencher o campo "CPF" = 421.400.500-70
+    * Preencher o campo "RG" = 50.057.060-7
+    * Preencher o campo "Órgão Emissor" = SSP
+    * Preencher o campo "E-mail" = carlos.araujo@hotmail.com
+    * Preencher o campo "Data de nascimento" = 05/03/1986
+    * Preencher o campo "Telefone 1" = (94) 2576-4833
+    * Preencher o campo "Telefone 2" = (79) 2717-5668
     * Selecionar a opção "Confirmar cadastro"
-4. Verificar se foi confirmada a filiação do aluno e se o seu número de filiado foi fornecido.
+4. Verificar se foi retornada uma mensagem confirmando a filiação do aluno e fornecendo o seu número de filiado.
 
 ##### 1.1.3.2 - Cenário 02
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
-3. Executar o teste com dados do aluno inválidos:
-    * Selecionar a opção "Cadastrar Aluno"
+3. Selecionar a opção "Cadastrar Aluno"
+4. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Registro CBJ" do aluno = 1123abc
-    * Preencher o campo "Nome" do aluno = Gabriel Bueno 123
-    * Preencher o campo "CPF" do aluno = 421.400.500-70
+    * Preencher o campo "Registro CBJ" = 1123
+    * Preencher o campo "Nome" = Carlos Araújo
+    * Preencher o campo "CPF" = 42040.500-70
+    * Preencher o campo "RG" = 50057.060-7
+    * Preencher o campo "Órgão Emissor" = SSP
+    * Preencher o campo "E-mail" = 123carlos.araujo@hotmail
+    * Preencher o campo "Data de nascimento" = 05/03/1986
+    * Preencher o campo "Telefone 1" = (94) 2576-4833
+    * Preencher o campo "Telefone 2" = (79) 2717-5668
     * Selecionar a opção "Confirmar cadastro"
-4. Verificar se informado que dados inválidos foram inseridos e que é preciso corrigi-los.
+4. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
+
 
 ##### 1.1.3.3 - Cenário 03
 
+
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
-3. Executar o teste com dados obrigatórios do aluno vazios:
-    * Selecionar a opção "Cadastrar Aluno"
-    * Verificar se dados não estão preenchidos
-    * Preencher o campo "Registro CBJ" do aluno = 1134
-    * Preencher o campo "Nome" do aluno = "Henrique Vital"
-    * Manter o campo "CPF" do aluno vazio = ""
+3. Selecionar a opção "Cadastrar Aluno"
+4. Após exibir a tela de cadastro de aluno:
+    * Verificar se os campos estão vazios
+    * Manter vazio o campo "Registro CBJ" = ""
+    * Preencher o campo "Nome" = Carlos Araújo
+    * Manter vazio o campo "CPF" = ""
+    * Preencher o campo "RG" = 50057.060-7
+    * Preencher o campo "Órgão Emissor" = SSP
+    * Preencher o campo "E-mail" = 123carlos.araujo@hotmail
+    * Preencher o campo "Data de nascimento" = 05/03/1986
+    * Preencher o campo "Telefone 1" = (94) 2576-4833
+    * Preencher o campo "Telefone 2" = (79) 2717-5668
     * Selecionar a opção "Confirmar cadastro"
-4. Verificar se informado que dados obrigatórios não foram informado e que é preciso preenchê-los.
+4. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ### 1.2 - E4: Buscar Aluno
 
