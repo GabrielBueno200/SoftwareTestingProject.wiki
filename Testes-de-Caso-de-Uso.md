@@ -391,7 +391,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Verificar se o campo de número de registro do aluno não está preenchido
      * Selecionar a opção "Procurar Aluno"
      * Após exibir a tela de busca de aluno:
-         * Preencher o campo "Nome" do aluno = José da Silva
+         * Preencher o campo "Nome" = José da Silva
          * Selecionar a opção "Buscar"
          * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
          * Selecionar o aluno José da Silva
@@ -411,7 +411,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
  * Verificar se o campo de número de registro do aluno não está preenchido
      * Selecionar a opção "Procurar Aluno"
      * Após exibir a tela de busca de aluno:
-         * Preencher o campo "Nome" do aluno = José da Silva
+         * Preencher o campo "Nome" = José da Silva
          * Selecionar a opção "Buscar"
          * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
          * Selecionar o aluno José da Silva
@@ -432,7 +432,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Preencher o campo "Registro Cbj" = 1123
      * Verificar se foram retornados os dados do aluno José da Silva
      * Atualizar o registro do aluno fornecendo os novos dados:
-     * Preencher o campo "Nome" do aluno = "$Joao 123"
+     * Preencher o campo "Nome" = "$Joao 123"
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
@@ -446,7 +446,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Preencher o campo "Registro Cbj" = 1123
      * Verificar se foram retornados os dados do aluno José da Silva
      * Atualizar o registro do aluno fornecendo os novos dados:
-     * Deixar vazio o campo "Nome" do aluno = ""
+         * Deixar vazio o campo "Nome" = ""
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
@@ -459,7 +459,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Verificar se o campo de número de registro do aluno não está preenchido
      * Selecionar a opção "Procurar Aluno"
      * Após exibir a tela de busca de aluno:
-         * Preencher o campo "Nome" do aluno = José da Silva
+         * Preencher o campo "Nome" = José da Silva
          * Selecionar a opção "Buscar"
          * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
          * Selecionar o aluno José da Silva
@@ -479,7 +479,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Após exibir a tela de busca de aluno:
-        * Preencher o campo "Nome" do aluno = José da Silva
+        * Preencher o campo "Nome" = José da Silva
         * Selecionar a opção "Buscar"
         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
         * Selecionar o aluno José da Silva
