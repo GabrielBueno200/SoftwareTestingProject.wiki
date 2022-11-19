@@ -70,8 +70,8 @@
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
 3. Executar o teste com dados do aluno válidos:
+    * Selecionar a opção "Cadastrar Aluno"
     * Verificar se os campos estão vazios
-    * Inserir os dados do aluno
     * Preencher o campo "Registro CBJ" do aluno = 1123
     * Preencher o campo "Nome" do aluno = Gabriel Bueno
     * Preencher o campo "CPF" do aluno = 421.400.500-70
@@ -83,6 +83,7 @@
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
 3. Executar o teste com dados do aluno inválidos:
+    * Selecionar a opção "Cadastrar Aluno"
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro CBJ" do aluno = 1123abc
     * Preencher o campo "Nome" do aluno = Gabriel Bueno 123
@@ -95,6 +96,7 @@
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
 3. Executar o teste com dados obrigatórios do aluno vazios:
+    * Selecionar a opção "Cadastrar Aluno"
     * Verificar se dados não estão preenchidos
     * Preencher o campo "Registro CBJ" do aluno = 1134
     * Preencher o campo "Nome" do aluno = "Henrique Vital"
