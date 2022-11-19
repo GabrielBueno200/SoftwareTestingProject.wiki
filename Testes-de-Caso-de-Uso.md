@@ -397,6 +397,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
          * Selecionar o aluno José da Silva
          * Verificar se foi redirecionado para a tela de atualização de aluno
      * Após exibir a tela de atualização do aluno:
+         * Verificar se os campos estão preenchidos com os dados do aluno selecionado
          * Atualizar o registro do aluno fornecendo os dados atualizados:
              * Preencher o campo "Nome" = Joao da Silva Oliveira
      * Selecionar a opção "Atualizar Dados"
@@ -417,6 +418,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
          * Selecionar o aluno José da Silva
          * Verificar se foi redirecionado para a tela de atualização de aluno
      * Após exibir a tela de atualização do aluno:
+         * Verificar se os campos estão preenchidos com os dados do aluno selecionado
          * Atualizar o registro do aluno fornecendo os dados atualizados:
              * Preencher o campo "Nome" = Jose da Silva Oliveira
      * Selecionar a opção "Atualizar Dados"
@@ -465,6 +467,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
          * Selecionar o aluno José da Silva
          * Verificar se foi redirecionado para a tela de atualização de aluno
      * Após exibir a tela de atualização do aluno:
+         * Verificar se os campos estão preenchidos com os dados do aluno selecionado
          * Atualizar o registro do aluno fornecendo os dados atualizados:
              * Preencher o campo "Nome" = $Joao 123
      * Selecionar a opção "Atualizar Dados"
@@ -485,6 +488,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
         * Selecionar o aluno José da Silva
         * Verificar se foi redirecionado para a tela de atualização de aluno
     * Após exibir a tela de atualização do aluno:
+        * Verificar se os campos estão preenchidos com os dados do aluno selecionado
         * Atualizar o registro do aluno fornecendo os novos dados:
             * Deixar vazio o campo "Nome" = ""
         * Selecionar a opção "Atualizar Dados"
