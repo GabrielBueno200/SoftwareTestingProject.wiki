@@ -409,7 +409,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
         * Selecionar a opção "Buscar"
         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
         * Selecionar o aluno José da Silva
-        * Verificar se foi redirecionado para a tela de atualização de aluno
     * Após exibir a tela de atualização do aluno:
         * Verificar se foram retornados os dados do aluno José da Silva
         * Atualizar o registro do aluno fornecendo os dados atualizados:
@@ -459,7 +458,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
          * Selecionar a opção "Buscar"
          * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
          * Selecionar o aluno José da Silva
-         * Verificar se foi redirecionado para a tela de atualização de aluno
      * Após exibir a tela de atualização do aluno:
          * Verificar se foram retornados os dados do aluno José da Silva
          * Atualizar o registro do aluno fornecendo os dados atualizados:
@@ -480,7 +478,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
         * Selecionar a opção "Buscar"
         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
         * Selecionar o aluno José da Silva
-        * Verificar se foi redirecionado para a tela de atualização de aluno
     * Após exibir a tela de atualização do aluno:
         * Verificar se foram retornados os dados do aluno José da Silva
         * Atualizar o registro do aluno fornecendo os novos dados:
@@ -510,25 +507,25 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td>Cenário 01</td>
       <td>Fluxo principal</td>
       <td></td>
-      <td></td>
+      <!--<td></td>-->
     </tr>
     <tr>
       <td>Cenário 02</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 3.a</td>
-      <td></td>
+      <!--<td></td>-->
     </tr>
     <tr>
       <td>Cenário 03</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 6.a</td>
-      <td></td>
+      <!--<td></td>-->
     </tr>
     <tr>
       <td>Cenário 04</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 6.b</td>
-      <td></td>
+      <!--<td></td>-->
     </tr>
     <!--<tr>
       <td>Cenário 05</td>
@@ -550,7 +547,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 <table>
 <thead>
   <tr>
-    <th colspan="3">Tabela de Decisão</th>
+    <th colspan="2">Tabela de Decisão</th>
   </tr>
 </thead>
 <tbody>
@@ -564,7 +561,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>06</td>-->
   </tr>
   <tr>
-    <td>Professor possui registro prévio como aluno</td>
+    <td>Professor já possui registro como aluno</td>
     <td>Sim</td>
     <td>Não</td>
     <td>Sim</td>
@@ -661,7 +658,16 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <!--<td>Válido</td>
     <td>Válido</td>-->
-   </tr>
+  </tr>
+  <tr>
+    <td>Entidades</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
+  </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
@@ -676,26 +682,63 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 #### 1.4.3 - Roteiro de Teste
 
+Considerar nos roteiros de teste desse caso de uso que:
+1. Apenas o aluno abaixo está cadastrado:
+   * Nome: José da Silva
+   * Registro Cbj: 1123
+   * CPF: 421.400.500-70
+   * E-mail: jose.silva@hotmail.com
+   * RG: 38.573.379-3
+   * Órgão Expedidor: SSP
+   * Data de Nascimento: 15/01/1992
+   * Telefone 1: (11) 2784-1150
+   * Telefone 2: (11) 2785-1130
+2. Apenas a entidade abaixo está cadastrada
+   * Nome: Escola de Judô de SP
+   * CNPJ: 53.557.364/0001-33
+   * Fone 1: (88) 2236-7495
+   * Fone 2: (62) 2873-3737
+
 ##### 1.4.3.1 - Cenário 01
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor não tenha sido cadastrado previamente.
 3. Selecionar a opção "Cadastrar Professor"
 2. Após exibir a tela de cadastro de aluno:
-    * Selecionar a opção "Cadastrar Professor"
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
-    * Confirmar a mensagem
-    * Selecionar a opção "Buscar Filiados"
-    * Verificar se os campos estão vazios
-    * Inserir dados já conhecidos do professor
-    * Selecionar a opção "Buscar"
-    * Verificar se foi retornada uma lista de possíveis professores de acordo com os dados fornecidos
-    * Verificar se o professor pesquisado consta na lista retornada
-    * Selecionar professor pesquisado
-    * Inserir as entidades em que o professor ministra aulas
-    * Selecionar a opção "Confirmar Cadastro"
+    * Confirmar a mensagem retornada selecionando a opção "Sim"
+    * Selecionar a opção "Buscar Aluno"
+    * Após exibir a tela de busca de aluno:
+        * Preencher o campo "Nome" = José da Silva
+        * Selecionar a opção "Buscar"
+        * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+        * Selecionar o aluno José da Silva
+    * Após exibir a tela de cadastro de professor:
+        * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
+        * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+        * Selecionar a opção "Confirmar Cadastro"
+3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+
+##### 1.4.3.1 - Cenário 02
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor não tenha sido cadastrado previamente.
+3. Selecionar a opção "Cadastrar Professor"
+2. Após exibir a tela de cadastro de aluno:
+    * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
+    * Confirmar a mensagem retornada selecionando a opção "Sim"
+    * Selecionar a opção "Buscar Aluno"
+    * Após exibir a tela de busca de aluno:
+        * Preencher o campo "Nome" = José da Silva
+        * Selecionar a opção "Buscar"
+        * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+        * Selecionar o aluno José da Silva
+    * Após exibir a tela de cadastro de professor:
+        * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
+        * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+        * Selecionar a opção "Confirmar Cadastro"
 3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
 <!--
+#############################################################################################################
 1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com professor possuindo registro prévio como aluno e dados válidos:
     * Selecionar a opção "Cadastrar Professor"
@@ -786,7 +829,7 @@ B)
 <br>
 
 ---
-
+#############################################################################################################
 -->
 
 <br>
