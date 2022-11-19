@@ -81,7 +81,7 @@
     * Verificar se os campos estão vazios
     * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi informado que não foi encontrado nenhum aluno com os dados fornecidos.
+3. Verificar se informado que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ##### 1.1.3.3 - Cenário 03
 
@@ -90,7 +90,7 @@
     * Verificar se dados não estão preenchidos
     * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi informado que nenhum aluno foi encontrado com os dados informados.
+3. Verificar se informado que dados obrigatórios não foram informado e que é preciso preenchê-los.
 
 ### 1.2 - E4: Buscar Aluno
 
