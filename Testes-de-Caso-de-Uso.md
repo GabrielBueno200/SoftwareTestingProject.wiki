@@ -372,7 +372,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Atualizar o registro do aluno fornecendo os novos dados:
         * Preencher o campo "Nome" = José da Silva Oliveira
     * Selecionar a opção "Atualizar Dados"
-5. Verificar se foi retornada uma mensagem informando confirmando a atualização dos dados do aluno.
+5. Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
 
 ##### 1.3.3.2 - Cenário 02
 
