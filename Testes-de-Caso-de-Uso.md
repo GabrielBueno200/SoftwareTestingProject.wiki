@@ -515,30 +515,31 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td>Cenário 02</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 3.a</td>
+      <td></td>
     </tr>
     <tr>
       <td>Cenário 03</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 3.a</td>
       <td>Fluxo alternativo 6.a</td>
+      <td></td>
     </tr>
     <tr>
       <td>Cenário 04</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 3.a</td>
       <td>Fluxo alternativo 6.b</td>
+      <td></td>
     </tr>
     <tr>
       <td>Cenário 05</td>
       <td>Fluxo principal</td>
+      <td>Fluxo alternativo 3.a</td>
       <td>Fluxo alternativo 6.a</td>
-      <td></td>
     </tr>
     <tr>
       <td>Cenário 06</td>
       <td>Fluxo principal</td>
+      <td>Fluxo alternativo 3.a</td>
       <td>Fluxo alternativo 6.b</td>
-      <td></td>
     </tr>
   </tbody>
 </table>
@@ -559,14 +560,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>03</td>
     <td>04</td>
     <td>05</td>
+    <td>06</td>
   </tr>
   <tr>
     <td>Professor possui registro prévio como aluno</td>
     <td>Sim</td>
-    <td>Sim</td>
-    <td>Sim</td>
-    <td>Sim</td>
     <td>Não</td>
+    <td>Sim</td>
+    <td>Sim</td>
     <td>Não</td>
     <td>Não</td>
   </tr>
@@ -574,81 +575,98 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Registro Cbj</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
     <td>Não preenchido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Qualquer</td>
     <td>Não preenchido</td>
   </tr>
   <tr>
     <td>Nome</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>CPF</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Não preenchido</td>
+    <td>Inválido</td>
     <td>Não preenchido</td>
   </tr>
   <tr>
     <td>RG</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>Órgão Emissor</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>E-mail</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>Data de nascimento</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>Telefone 1</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
-    <td>Não preenchido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
   </tr>
   <tr>
     <td>Telefone 2</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
-    <td>Não preenchido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
   </tr>
   <tr>
     <td>Telefone 2</td>
     <td>Válido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
-    <td>Não preenchido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
    </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
     <td>Cadastrado</td>
-    <td>Erro: Não foi encontrado nenhum professor<br>Retorna para a tela de busca de filiados.</td>
+    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
     <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
     <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
@@ -659,6 +677,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 ##### 1.4.3.1 - Cenário 01
 
+<!--
 1. Assegurar que o professor não tenha sido cadastrado previamente.
 2. Executar o teste com professor possuindo registro prévio como aluno e dados válidos:
     * Selecionar a opção "Cadastrar Professor"
@@ -749,6 +768,8 @@ B)
 <br>
 
 ---
+
+-->
 
 <br>
 
