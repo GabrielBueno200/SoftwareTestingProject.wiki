@@ -81,7 +81,7 @@
     * Verificar se os campos estão vazios
     * Inserir os dados do aluno
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
+3. Verificar se foi informado que não foi encontrado nenhum aluno com os dados fornecidos.
 
 ##### 1.1.3.3 - Cenário 03
 
@@ -185,7 +185,7 @@
   <tr>
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
-    <td>Fluxo principal</td>
+    <td></td>
   </tr>
   <tr>
     <td>Cenário 02</td>
@@ -349,17 +349,17 @@
     <tr>
       <td>Cenário 03</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 4.4.a</td>
+      <td>Fluxo alternativo 3.4.a</td>
     </tr>
     <tr>
       <td>Cenário 04</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 7.a</td>
+      <td>Fluxo alternativo 6.a</td>
     </tr>
     <tr>
       <td>Cenário 05</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 7.b</td>
+      <td>Fluxo alternativo 6.b</td>
     </tr>
   </tbody>
 </table>
@@ -413,13 +413,13 @@
 ##### 1.4.3.1 - Cenário 01
 
 1. Assegurar que o professor não tenha sido cadastrado previamente.
-2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
+2. Executar o teste com professor possuindo registro prévio como aluno e dados válidos:
     * Selecionar a opção "Cadastrar Professor"
     * Selecionar a opção "Buscar Filiados"
     * Verificar se os campos estão vazios
     * Inserir dados já conhecidos do professor
     * Selecionar a opção "Buscar"
-    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
+    * Verificar se foi retornada uma lista de possíveis professores de acordo com os dados fornecidos
     * Verificar se o professor pesquisado consta na lista retornada
     * Selecionar professor pesquisado
     * Inserir as entidades em que o professor ministra aulas
@@ -429,7 +429,7 @@
 ##### 1.4.3.2 - Cenário 02
 
 1. Assegurar que o professor não tenha sido cadastrado previamente.
-2. Executar o teste com dados do professor válidos e professor não possui registro prévio como aluno:
+2. Executar o teste com professor não possuindo registro prévio como aluno e dados válidos:
     * Selecionar opção "Cadastrar Professor"
     * Verificar se os campos estão vazios
     * Inserir dados já conhecidos do professor
@@ -439,14 +439,13 @@
 ##### 1.4.3.3 - Cenário 03
 
 1. Assegurar que o professor não tenha sido cadastrado previamente.
-2. Executar o teste com dados do professor válidos e professor possui registro prévio como aluno:
+2. Executar o teste com professor possuindo registro prévio como aluno e dados válidos:
     * Selecionar opção "Cadastrar Professor"
     * Selecionar opção "Buscar Filiados"
     * Verificar se os campos estão vazios
     * Inserir dados conhecidos sobre professor
     * Selecionar opção "Buscar"
-    * Verificar se o professor pesquisado consta na lista retornada pelo sistema
-3. Verificar se o sistema informa que não encontrou nenhum resultado para aquela busca e retorna à tela de busca de filiados.
+3. Verificar se foi informado que não foi encontrado nenhum aluno com os dados fornecidos
 
 ##### 1.4.3.4 - Cenário 04
 
