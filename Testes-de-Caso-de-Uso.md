@@ -135,9 +135,8 @@
 ##### 1.1.3.2 - Cenário 02
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o aluno não tenha sido cadastrado previamente.
-3. Selecionar a opção "Cadastrar Aluno"
-4. Após exibir a tela de cadastro de aluno:
+2. Selecionar a opção "Cadastrar Aluno"
+3. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro CBJ" = 1123
     * Preencher o campo "Nome" = Carlos Araújo
@@ -156,9 +155,8 @@
 
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o aluno não tenha sido cadastrado previamente.
-3. Selecionar a opção "Cadastrar Aluno"
-4. Após exibir a tela de cadastro de aluno:
+2. Selecionar a opção "Cadastrar Aluno"
+3. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
     * Manter vazio o campo "Registro CBJ" = ""
     * Preencher o campo "Nome" = Carlos Araújo
@@ -170,7 +168,7 @@
     * Preencher o campo "Telefone 1" = (94) 2576-4833
     * Preencher o campo "Telefone 2" = (79) 2717-5668
     * Selecionar a opção "Confirmar cadastro"
-4. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
+4. Verificar se foi retornada uma mensagem informando que dados obrigatórios foram preenchidos e que é preciso fornecê-los.
 
 ### 1.2 - E4: Buscar Aluno
 
@@ -224,7 +222,7 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Retorna lista de possíveis alunos procurados.</td>
-    <td>Erro: Nenhum aluno foi encontrado com os dados informados<br>Retorna para a tela de busca de alunos.</td>
+    <td>Erro: Nenhum aluno foi encontrado com os dados informados
   </tr>
 </tbody>
 </table>
@@ -246,24 +244,25 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Selecionar a opção "Buscar Aluno"
-3. Após exibir a tela de busca de aluno:
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Buscar Aluno"
+4. Após exibir a tela de busca de aluno:
     * Verificar se os campos estão vazios
     * Manter vazio o campo "Registro Cbj" = ""
     * Preencher o campo "Nome" = José da Silva
     * Selecionar a opção "Buscar"
-4. Verificar se foi retornada uma lista de possíveis alunos procurados.
+5. Verificar se foi retornada uma lista de possíveis alunos procurados.
 
 ##### 1.2.3.2 - Cenário 02
 
-1. Assegurar que o aluno não tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno não cadastrado:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Selecionar a opção "Buscar Aluno"
+3. Após exibir a tela de busca de aluno:
     * Verificar se os campos estão vazios
     * Manter vazio o campo "Registro CBJ" = ""
     * Preencher o campo "Nome" = Joaquim Mendes
     * Selecionar a opção "Buscar"
-3. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
-4. Verificar se foi redirecionado para a tela de busca de alunos.
+4. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
 
 <br>
 
