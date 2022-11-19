@@ -116,9 +116,8 @@
 ##### 1.1.3.1 - Cenário 01
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o aluno não tenha sido cadastrado previamente.
-3. Selecionar a opção "Cadastrar Aluno"
-4. Após exibir a tela de cadastro de aluno:
+2. Selecionar a opção "Cadastrar Aluno"
+3. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro CBJ" = 1123
     * Preencher o campo "Nome" = Carlos Araújo
@@ -152,7 +151,6 @@
 
 
 ##### 1.1.3.3 - Cenário 03
-
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Selecionar a opção "Cadastrar Aluno"
@@ -222,7 +220,7 @@
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Retorna lista de possíveis alunos procurados.</td>
-    <td>Erro: Nenhum aluno foi encontrado com os dados informados
+    <td>Erro: Nenhum aluno foi encontrado com os dados fornecidos
   </tr>
 </tbody>
 </table>
@@ -244,7 +242,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
-3. Selecionar a opção "Buscar Aluno"
+3. Selecionar a opção "Pesquisar Aluno"
 4. Após exibir a tela de busca de aluno:
     * Verificar se os campos estão vazios
     * Manter vazio o campo "Registro Cbj" = ""
@@ -255,13 +253,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 ##### 1.2.3.2 - Cenário 02
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Selecionar a opção "Buscar Aluno"
-3. Após exibir a tela de busca de aluno:
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Aluno"
+4. Após exibir a tela de busca de aluno:
     * Verificar se os campos estão vazios
     * Manter vazio o campo "Registro CBJ" = ""
     * Preencher o campo "Nome" = Joaquim Mendes
     * Selecionar a opção "Buscar"
-4. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
+5. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
 
 <br>
 
@@ -703,12 +702,11 @@ Considerar nos roteiros de teste desse caso de uso que:
 
 ##### 1.4.3.1 - Cenário 01
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o professor não tenha sido cadastrado previamente.
-3. Selecionar a opção "Cadastrar Professor"
-2. Após exibir a tela de cadastro de professor:
+2. Selecionar a opção "Cadastrar Professor"
+3. Após exibir a tela de cadastro de professor:
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Confirmar a mensagem retornada selecionando a opção "Sim"
-    * Selecionar a opção "Buscar Aluno"
+    * Selecionar a opção "Pesquisar Aluno"
     * Após exibir a tela de busca de aluno:
         * Verificar se os campos estão vazios
         * Preencher o campo "Nome" = Reginaldo Borba
@@ -719,13 +717,12 @@ Considerar nos roteiros de teste desse caso de uso que:
         * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
         * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
         * Selecionar a opção "Confirmar Cadastro"
-3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+4. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
 ##### 1.4.3.2 - Cenário 02
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o professor não tenha sido cadastrado previamente.
-3. Selecionar a opção "Cadastrar Professor"
-2. Após exibir a tela de cadastro de professor:
+2. Selecionar a opção "Cadastrar Professor"
+3. Após exibir a tela de cadastro de professor:
     * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
@@ -740,13 +737,12 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Preencher o campo "Telefone 2" = (99) 3566-8584
     * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+4. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
 ##### 1.4.3.3 - Cenário 03
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o professor não tenha sido cadastrado previamente.
-3. Selecionar a opção "Cadastrar Professor"
-2. Após exibir a tela de cadastro de professor:
+2. Selecionar a opção "Cadastrar Professor"
+3. Após exibir a tela de cadastro de professor:
     * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
@@ -761,7 +757,7 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Preencher o campo "Telefone 2" = (99) 3566-8584
     * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
+4. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ##### 1.4.3.4 - Cenário 04
 1. Assegurar que o sistema esteja iniciado na tela principal.
@@ -842,7 +838,7 @@ Considerar nos roteiros de teste desse caso de uso que:
   <tr>
     <td><b>Pós-condição</b></td>
     <td>O sistema retorna uma lista de professores.</td>
-    <td>Erro: O Sistema informa que nenhum professor foi encontrado com os dados fornecidos.</td>
+    <td>Erro: Nenhum professor foi encontrado com os dados fornecidos.</td>
   </tr>
 </tbody>
 </table>
@@ -875,7 +871,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 ##### 1.6.3.2 - Cenário 02
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o professor não tenha sido cadastrado previamente.
+2. Assegurar que o professor tenha sido cadastrado previamente.
 3. Selecionar a opção "Pesquisar Professor"
 4. Após exibir a tela de busca de professor:
     * Verificar se os campos estão vazios
@@ -1111,35 +1107,33 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 #### 1.7.3 - Roteiro de Teste
 
+<!--
 ##### 1.7.3.1 - Cenário 01
 
-1. Assegurar que a entidade não esteja cadastrada.
-2. Executar o teste com dados da entidade válidos:
+1. Executar o teste com dados da entidade válidos:
     * Selecionar botão "Cadastrar Entidade"
     * Verificar se os campos estão vazios
     * Inserir os dados válidos de entidade
     * Seleciona a opção “Confirmar Cadastro”
-3. Verificar se o sistema confirma o cadastro da Entidade.
+2. Verificar se o sistema confirma o cadastro da Entidade.
 
 ##### 1.7.3.2 - Cenário 02
 
-1. Assegurar que a entidade não esteja cadastrada.
-2. Executar o teste com dados da entidade inválidos:
+1. Executar o teste com dados da entidade inválidos:
     * Selecionar botão "Cadastrar Entidade"
     * Verificar se os campos estão vazios
     * Inserir os dados inválidos de entidade
     * Clicar no botão de "Confirmar cadastro"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+2. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
 
 ##### 1.7.3.3 - Cenário 03
 
-1. Assegurar que a entidade não esteja cadastrada.
-2. Executar o teste com dados obrigatórios da entidade incompletos:
+1. Executar o teste com dados obrigatórios da entidade incompletos:
     * Selecionar botão "Cadastrar Entidade"
     * Verificar se os campos estão vazios
     * Clicar no botão de "Confirmar cadastro"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
-
+2. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+-->
 <br>
 
 ---
@@ -1187,39 +1181,47 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
   </tr>
   <tr>
-    <td>Dados informados</td>
-    <td>Encontrados</td>
-    <td>Não encontrados</td>
+    <td>Nome</td>
+    <td>Preenchido</td>
+    <td>Preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
-    <td>Recebe uma lista de entidades.</td>
-    <td>Erro: O sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos. <br> O sistema retorna a tela de "Buscar entidades"</td>
+    <td>Retorna lista de possíveis entidades procuradas.</td>
+    <td>Erro: Nenhuma entidade foi encontrada com os dados fornecidos.</td>
   </tr>
 </tbody>
 </table>
 
 #### 1.8.3 - Roteiro de Teste
 
+Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo está cadastrada
+   * Nome: Escola de Judô de SP
+   * CNPJ: 53.557.364/0001-33
+   * Fone 1: (88) 2236-7495
+   * Fone 2: (62) 2873-3737
+
 ##### 1.8.3.1 - Cenário 01
 
-1. Assegurar que a entidade esteja cadastrado.
-2. Executar o teste com dados da entidade válidos:
-    * Selecionar a opção "Pesquisar Entidades"
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que a entidade tenha sido cadastrada previamente.
+3. Selecionar a opção "Pesquisar Entidades"
+4. Após exibir a tela de busca de entidades:
     * Verificar se os campos estão vazios
-    * Inserir os dados conhecidos sobre entidade
-    * Clicar no botão de "Buscar"
-3. Verificar se o sistema retorna uma lista de entidades.
+    * Preencher o campo "Nome" = Escola de Judô de SP
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma lista de possíveis entidades procurados.
 
 ##### 1.8.3.2 - Cenário 02
 
-1. Assegurar que a entidade não esteja cadastrado.
-2. Executar o teste com dados de uma entidade não cadastrada no sistema:
-    * Selecionar a opção "Pesquisar Entidades"
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que a entidade tenha sido cadastrada previamente.
+3. Selecionar a opção "Pesquisar Entidades"
+4. Após exibir a tela de busca de entidades:
     * Verificar se os campos estão vazios
-    * Inserir os dados inválidos
-    * Clicar no botão de "Buscar"
-3. Verificar se o sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos. <br> O sistema retorna a tela de "Buscar entidades".
+    * Preencher o campo "Nome" = Academia de São Paulo
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma mensagem informando que não foram encontradas entidades com os dados fornecidos.
 
 
 <br>
@@ -1306,6 +1308,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 #### 1.9.3 - Roteiro de Teste
 
+<!--
 ##### 1.9.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
@@ -1389,4 +1392,4 @@ B)
     * Selecionar entidade procurada
     * Inserir novos dados da entidade válidos
     * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna a tela de "Atualizar Entidade"
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna a tela de "Atualizar Entidade" -->
