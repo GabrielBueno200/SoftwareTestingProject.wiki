@@ -306,7 +306,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Fluxo alternativo 6.b</td>
     <td></td>
   </tr>
-  <tr>
+  <!--<tr>
     <td>Cenário 05</td>
     <td>Fluxo principal</td>
     <td>Fluxo alternativo 3.a</td>
@@ -317,7 +317,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Fluxo principal</td>
     <td>Fluxo alternativo 3.a</td>
     <td>Fluxo alternativo 6.b</td>
-  </tr>
+  </tr>-->
 </tbody>
 </table>
 
@@ -336,8 +336,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
     <td>03</td>
     <td>04</td>
-    <td>05</td>
-    <td>06</td>
+    <!--<td>05</td>
+    <td>06</td>-->
   </tr>
   <tr>
     <td>Registro Cbj</td>
@@ -345,8 +345,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Não preenchido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Não preenchido</td>
-    <td>Não preenchido</td>
+    <!--<td>Não preenchido</td>
+    <td>Não preenchido</td>-->
   </tr>
   <tr>
     <td>Nome</td>
@@ -354,8 +354,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Inválido</td>
     <td>Não preenchido</td>
-    <td>Inválido</td>
-    <td>Não preenchido</td>
+    <!--<td>Inválido</td>
+    <td>Não preenchido</td>-->
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
@@ -363,8 +363,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Atualizado</td>
     <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
     <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
-    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
-    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
+    <!--<td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>-->
   </tr>
 </tbody>
 </table>
@@ -445,6 +445,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
+<!--
 ##### 1.3.3.5 - Cenário 05
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
@@ -486,7 +487,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
             * Deixar vazio o campo "Nome" = ""
         * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
-
+-->
 <br>
 
 ---
@@ -501,7 +502,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <thead>
     <tr>
       <th>Cenários</th>
-      <th colspan="3">Sequência de Fluxos</th>
+      <th colspan="2">Sequência de Fluxos</th>
     </tr>
   </thead>
   <tbody>
@@ -511,7 +512,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td></td>
       <td></td>
     </tr>
-     <tr>
+    <tr>
       <td>Cenário 02</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 3.a</td>
@@ -529,7 +530,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td>Fluxo alternativo 6.b</td>
       <td></td>
     </tr>
-    <tr>
+    <!--<tr>
       <td>Cenário 05</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 3.a</td>
@@ -540,7 +541,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 3.a</td>
       <td>Fluxo alternativo 6.b</td>
-    </tr>
+    </tr>-->
   </tbody>
 </table>
 
@@ -559,8 +560,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
     <td>03</td>
     <td>04</td>
-    <td>05</td>
-    <td>06</td>
+    <!--<td>05</td>
+    <td>06</td>-->
   </tr>
   <tr>
     <td>Professor possui registro prévio como aluno</td>
@@ -568,8 +569,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Não</td>
     <td>Sim</td>
     <td>Sim</td>
-    <td>Não</td>
-    <td>Não</td>
+    <!--<td>Não</td>
+    <td>Não</td>-->
   </tr>
  <tr>
     <td>Registro Cbj</td>
@@ -577,8 +578,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Não preenchido</td>
-    <td>Válido</td>
-    <td>Não preenchido</td>
+    <!--<td>Válido</td>
+    <td>Não preenchido</td>-->
   </tr>
   <tr>
     <td>Nome</td>
@@ -586,8 +587,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Inválido</td>
     <td>Válido</td>
-    <td>Inválido</td>
-    <td>Válido</td>
+    <!--<td>Inválido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>CPF</td>
@@ -595,8 +596,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Inválido</td>
     <td>Não preenchido</td>
-    <td>Inválido</td>
-    <td>Não preenchido</td>
+    <!--<td>Inválido</td>
+    <td>Não preenchido</td>-->
   </tr>
   <tr>
     <td>RG</td>
@@ -604,8 +605,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Inválido</td>
     <td>Válido</td>
-    <td>Inválido</td>
-    <td>Válido</td>
+    <!--<td>Inválido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>Órgão Emissor</td>
@@ -613,8 +614,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>E-mail</td>
@@ -622,8 +623,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>Data de nascimento</td>
@@ -631,8 +632,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>Telefone 1</td>
@@ -640,8 +641,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>Telefone 2</td>
@@ -649,8 +650,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
   </tr>
   <tr>
     <td>Telefone 2</td>
@@ -658,8 +659,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <!--<td>Válido</td>
+    <td>Válido</td>-->
    </tr>
   <tr>
     <td><b>Pós-condição</b></td>
@@ -667,8 +668,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Cadastrado</td>
     <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
     <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
-    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
-    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
+    <!--<td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>-->
   </tr>
 </tbody>
 </table>
@@ -676,6 +677,23 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 #### 1.4.3 - Roteiro de Teste
 
 ##### 1.4.3.1 - Cenário 01
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor não tenha sido cadastrado previamente.
+3. Selecionar a opção "Cadastrar Professor"
+2. Após exibir a tela de cadastro de aluno:
+    * Selecionar a opção "Cadastrar Professor"
+    * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
+    * Confirmar a mensagem
+    * Selecionar a opção "Buscar Filiados"
+    * Verificar se os campos estão vazios
+    * Inserir dados já conhecidos do professor
+    * Selecionar a opção "Buscar"
+    * Verificar se foi retornada uma lista de possíveis professores de acordo com os dados fornecidos
+    * Verificar se o professor pesquisado consta na lista retornada
+    * Selecionar professor pesquisado
+    * Inserir as entidades em que o professor ministra aulas
+    * Selecionar a opção "Confirmar Cadastro"
+3. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
 
 <!--
 1. Assegurar que o professor não tenha sido cadastrado previamente.
