@@ -567,8 +567,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Professor já possui registro como aluno</td>
     <td>Sim</td>
     <td>Não</td>
-    <td>Sim</td>
-    <td>Sim</td>
+    <td>Não</td>
+    <td>Não</td>
     <!--<td>Não</td>
     <td>Não</td>-->
   </tr>
