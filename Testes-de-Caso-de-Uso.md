@@ -49,10 +49,52 @@
     <td>03</td>
   </tr>
   <tr>
-    <td>Dados do Aluno</td>
-    <td>Válidos</td>
-    <td>Inválidos</td>
-    <td>Faltando campos obrigatórios</td>
+    <td>Registro Cbj</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>CPF</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>RG</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>Órgão Emissor</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>E-mail</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>Telefone 1</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>Telefone 2</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
