@@ -550,7 +550,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 <table>
 <thead>
   <tr>
-    <th colspan="2">Tabela de Decisão</th>
+    <th colspan="5">Tabela de Decisão</th>
   </tr>
 </thead>
 <tbody>
