@@ -212,13 +212,18 @@
     <td>02</td>
   </tr>
   <tr>
-    <td>Dados informados</td>
-    <td>Encontrados</td>
-    <td>Não encontrados</td>
+    <td>Registro Cbj</td>
+    <td>Não preenchido</td>
+    <td>Preenchido</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Não preenchido</td>
+    <td>Preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
-    <td>Retorna lista de possíveis alunos.</td>
+    <td>Retorna lista de possíveis alunos procurados.</td>
     <td>Erro: Nenhum aluno foi encontrado com os dados informados<br>Retorna para a tela de busca de alunos.</td>
   </tr>
 </tbody>
@@ -239,22 +244,23 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 ##### 1.2.3.1 - Cenário 01
 
+
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o aluno tenha sido cadastrado previamente.
-3. Executar o teste com dados do aluno válidos:
+2. Selecionar a opção "Buscar Aluno"
+3. Após exibir a tela de busca de aluno:
     * Verificar se os campos estão vazios
-    * Manter o campo "Registro Cbj" vazio = ""
-    * Preencher o campo "Nome" do aluno = José da Silva
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = José da Silva
     * Selecionar a opção "Buscar"
-4. Verificar se foi retornada uma lista de possíveis alunos com nome José da Silva.
+4. Verificar se foi retornada uma lista de possíveis alunos procurados.
 
 ##### 1.2.3.2 - Cenário 02
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno não cadastrado:
     * Verificar se os campos estão vazios
-    * Manter o campo "Registro CBJ" do aluno vazio = ""
-    * Preencher campo "Nome" do aluno = Joaquim Mendes
+    * Manter vazio o campo "Registro CBJ" = ""
+    * Preencher o campo "Nome" = Joaquim Mendes
     * Selecionar a opção "Buscar"
 3. Verificar se foi informado que não foram encontrados alunos com os dados fornecidos.
 
