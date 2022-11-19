@@ -487,7 +487,7 @@ B)
     * Selecionar professor pesquisado
     * Não preencher campos obrigatórios
     * Selecionar op~]a "Confirmar Cadastro"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos. <br> O sistema retorna à tela de cadastro de professores
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos.
 
 B)
 
@@ -497,7 +497,7 @@ B)
     * Verificar se os campos estão vazios
     * Inserir dados do professor
     * Selecionar opção "Confirmar Cadastro"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos. <br> O sistema retorna à tela de cadastro de professores.
+3. Verificar se o sistema informa que dados inválidos foram fornecidos.
 
 <br>
 
@@ -566,7 +566,7 @@ B)
     * Selecionar opção "Pesquisar Professor"
     * Verificar se os campos estão vazios
     * Inserir os dados do professor
-    * Clicar no botão de "Buscar"
+    * Selecionar a opção "Buscar"
 3. Verificar se foi retornada a lista com possíveis professores.
 
 ##### 1.6.3.2 - Cenário 02
@@ -671,7 +671,7 @@ B)
     * Inserir o número de registro do professor
     * Verificar se o professor procurado está correto
     * Inserir os dados atualizados do professor
-    * Clicar em "Atualizar Dados"
+    * Selecionar a opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
 ##### 1.6.3.2 - Cenário 02
