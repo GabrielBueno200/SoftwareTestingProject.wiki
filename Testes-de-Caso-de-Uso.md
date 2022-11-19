@@ -370,7 +370,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Preencher o campo "Registro Cbj" do aluno = 1123
     * Verificar se foi retornado os dados do aluno José da Silva
     * Atualizar o registro do aluno fornecendo os novos dados:
-        * Preencher o novo valor do campo "Nome" = José da Silva Oliveira
+        * Preencher o campo "Nome" = José da Silva Oliveira
     * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando confirmando a atualização dos dados do aluno.
 
