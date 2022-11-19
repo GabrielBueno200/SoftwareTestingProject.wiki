@@ -156,7 +156,7 @@
 
 #### 1.2.3 - Roteiro de Teste
 
-Uma das pré-condições para esse caso de uso é ter um aluno cadastrado. Considerar o aluno abaixo:
+Uma das pré-condições para esse caso de uso é ter alunos previamente cadastrados. Considerar que apenas o aluno abaixo está cadastrado nos roteiros de teste:
    * Nome: José da Silva
    * Registro Cbj: 1123
    * CPF: 421.400.500-70
@@ -173,18 +173,20 @@ Uma das pré-condições para esse caso de uso é ter um aluno cadastrado. Consi
 2. Assegurar que o aluno tenha sido cadastrado previamente.
 3. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
-    * Inserir os dados do aluno
+    * Manter o campo "Registro Cbj" vazio = ""
+    * Preencher o campo "Nome" do aluno = José da Silva
     * Selecionar a opção "Buscar"
-4. Verificar se foi retornada a lista com possíveis alunos.
+4. Verificar se foi retornada uma lista de possíveis alunos com nome José da Silva.
 
 ##### 1.2.3.2 - Cenário 02
 
 1. Assegurar que o aluno não tenha sido cadastrado previamente.
 2. Executar o teste com dados do aluno não cadastrado:
     * Verificar se os campos estão vazios
-    * Inserir os dados do aluno
+    * Manter o campo "Registro CBJ" do aluno vazio = ""
+    * Preencher campo "Nome" do aluno = Joaquim Mendes
     * Selecionar a opção "Buscar"
-3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
+3. Verificar se foi informado que não foram encontrados alunos com os dados fornecidos.
 
 <br>
 
