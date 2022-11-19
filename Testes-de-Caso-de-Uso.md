@@ -214,11 +214,11 @@
   <tr>
     <td>Registro Cbj</td>
     <td>Não preenchido</td>
-    <td>Preenchido</td>
+    <td>Não Preenchido</td>
   </tr>
   <tr>
     <td>Nome</td>
-    <td>Não preenchido</td>
+    <td>Preenchido</td>
     <td>Preenchido</td>
   </tr>
   <tr>
@@ -262,7 +262,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Manter vazio o campo "Registro CBJ" = ""
     * Preencher o campo "Nome" = Joaquim Mendes
     * Selecionar a opção "Buscar"
-3. Verificar se foi informado que não foram encontrados alunos com os dados fornecidos.
+3. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
+4. Verificar se foi redirecionado para a tela de busca de alunos.
 
 <br>
 
@@ -322,25 +323,25 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>04</td>
   </tr>
   <tr>
-    <td>Número de Registro do Aluno</td>
-    <td>Informado</td>
-    <td>Não informado</td>
+    <td>Registro Cbj</td>
+    <td>Válido</td>
+    <td>Não preenchido</td>
     <td>Qualquer</td>
     <td>Qualquer</td>
   </tr>
   <tr>
-    <td>Dados do Aluno</td>
+    <td>Nome</td>
     <td>Válido</td>
     <td>Válido</td>
     <td>Inválido</td>
-    <td>Faltando</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca o aluno a partir de uma lista de possíveis alunos.<br>Atualizado. <br></td>
-    <td>Erro: dados inválidos</br> Solicita que os dados inválidos sejam corrigidos.</td>
-    <td>Erro: dados obrigatórios faltantes</br> Solicita que os dados obrigatórios sejam preenchidos.</td>
+    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
 </tbody>
 </table>
@@ -360,37 +361,45 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 ##### 1.3.3.1 - Cenário 01
 
-1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. Executar o teste com número de registro preenchido e dados do aluno válidos:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Aluno"
+4. Após exibir a tela de atualização de aluno:
     * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
     * Preencher o campo "Registro Cbj" do aluno = 1123
-    * Verificar se foi retornado os dados do aluno a ser atualizado, José da Silva
+    * Verificar se foi retornado os dados do aluno José da Silva
     * Atualizar o registro do aluno fornecendo os novos dados:
-        * Preencher o campo "Data de Nascimento" do aluno = 16/01/1992
+        * Preencher o novo valor do campo "Nome" = José da Silva Oliveira
     * Selecionar a opção "Atualizar Dados"
-3. Verificar se foi confirmada a atualização dos dados do aluno.
+5. Verificar se foi retornada uma mensagem informando confirmando a atualização dos dados do aluno.
 
 ##### 1.3.3.2 - Cenário 02
 
-1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. Executar o teste com número de registro vazio e dados do aluno válidos
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Aluno"
+4. Após exibir a tela de atualização de aluno:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Manter o campo "Registro Cbj" do aluno vazio = ""
-    * Preencher o campo "Nome" do aluno = José da Silva
+    * Preencher o campo "Nome" = José da Silva
     * Selecionar a opção "Buscar"
     * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
     * Selecionar o aluno José da Silva
     * Atualizar o registro do aluno fornecendo os novos dados:
-      * Preencher o campo "Telefone 2" do aluno = (11) 99546-8765
+      * Preencher o campo "Nome" = José da Silva Oliveira
     * Selecionar a opção "Atualizar Dados"
-3. Verificar se foi confirmada a atualização dos dados do aluno.
+5. Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
 
 ##### 1.3.3.3 - Cenário 03
 
-1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. a) Executar o teste com número de registro preenchido e dados do aluno inválidos:
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Aluno"
+4. Após exibir a tela de atualização de aluno:
+   4.1) Executar o teste com número de registro preenchido:
     * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
     * Preencher o campo "Registro Cbj" do aluno = 1123
@@ -398,7 +407,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Atualizar o registro do aluno fornecendo os novos dados:
         * Preencher o campo "Nome" do aluno = $Joao 123
     * Selecionar a opção "Atualizar Dados"
-2. b) Executar o teste com número de registro vazio e dados do aluno inválidos:
+   4.2) Executar o teste com número de registro vazio:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
     * Informar os dados já conhecidos do aluno:
@@ -407,31 +416,36 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
     * Selecionar o aluno José da Silva
     * Atualizar o registro do aluno fornecendo os novos dados:
-        * Preencher o campo "Nome" do aluno = $Joao 123
+        * Preencher o campo "Nome" = $Joao 123
     * Selecionar a opção "Atualizar Dados"
-3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
+5. Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
 ##### 1.3.3.4 - Cenário 04
 
-1. Assegurar que o aluno esteja cadastrado.
-2. a) Executar o teste com número de registro preenchido e dados obrigatórios do aluno vazios:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Aluno"
+4. Após exibir a tela de atualização de aluno:
+   4.1) Executar o teste com número de registro preenchido:
     * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
-    * Inserir o número de registro do aluno
-    * Verificar se foi retornado os dados do aluno a ser atualizado
-    * Atualizar o registro do aluno fornecendo os novos dados
-    * Selecionar em "Atualizar Dados"
-2. b) Executar o teste com número de registro vazio e dados obrigatórios do aluno vazios:
+    * Preencher o campo "Registro Cbj" do aluno = 1123
+    * Verificar se o aluno José da Silva retornado os dados do aluno a ser atualizado, José da Silva
+    * Atualizar o registro do aluno fornecendo os novos dados:
+        * Deixar vazio o campo "Nome" do aluno = ""
+    * Selecionar a opção "Atualizar Dados"
+   4.2) Executar o teste com número de registro vazio:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
-    * Informar os dados já conhecidos do aluno
+    * Informar os dados já conhecidos do aluno:
+        * Preencher o campo "Nome" do aluno = José da Silva
     * Selecionar a opção "Buscar"
-    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado consta na lista retornada
-    * Selecionar o aluno procurado
-    * Atualizar o registro do aluno fornecendo os novos dados
+    * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+    * Selecionar o aluno José da Silva
+    * Atualizar o registro do aluno fornecendo os novos dados:
+        * Deixar vazio o  valor do campo "Nome" = ""
     * Selecionar a opção "Atualizar Dados"
-3. Verificar se foi informado que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
+5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 <br>
 
