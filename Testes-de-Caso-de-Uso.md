@@ -408,16 +408,18 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 2. Assegurar que o aluno tenha sido cadastrado previamente.
 3. Selecionar a opção "Atualizar Aluno"
 4. Após exibir a tela de atualização de aluno:
-    * Verificar se o campo de número de registro do aluno não está preenchido
-    * Selecionar a opção "Procurar Aluno"
-    * Manter o campo "Registro Cbj" vazio = ""
-    * Preencher o campo "Nome" = José da Silva
-    * Selecionar a opção "Buscar"
-    * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
-    * Selecionar o aluno José da Silva
-    * Atualizar o registro do aluno fornecendo os dados atualizados:
-      * Preencher o campo "Nome" = José da Silva Oliveira
-    * Selecionar a opção "Atualizar Dados"
+ * Verificar se o campo de número de registro do aluno não está preenchido
+     * Selecionar a opção "Procurar Aluno"
+     * Após exibir a tela de busca de aluno:
+         * Preencher o campo "Nome" do aluno = José da Silva
+         * Selecionar a opção "Buscar"
+         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+         * Selecionar o aluno José da Silva
+         * Verificar se foi redirecionado para a tela de atualização de aluno
+     * Após exibir a tela de atualização do aluno:
+         * Atualizar o registro do aluno fornecendo os dados atualizados:
+             * Preencher o campo "Nome" = Jose da Silva Oliveira
+     * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
 
 ##### 1.3.3.3 - Cenário 03
