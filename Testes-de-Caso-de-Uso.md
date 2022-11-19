@@ -67,30 +67,38 @@
 
 ##### 1.1.3.1 - Cenário 01
 
-1. Assegurar que o aluno não tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno válidos:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno não tenha sido cadastrado previamente.
+3. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados do aluno
+    * Preencher o campo "Registro CBJ" do aluno = 1123
+    * Preencher o campo "Nome" do aluno = Gabriel Bueno
+    * Preencher o campo "CPF" do aluno = 421.400.500-70
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se foi confirmada a filiação do aluno e se o seu número de filiado foi fornecido.
+4. Verificar se foi confirmada a filiação do aluno e se o seu número de filiado foi fornecido.
 
 ##### 1.1.3.2 - Cenário 02
 
-1. Assegurar que o aluno não tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno inválidos:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno não tenha sido cadastrado previamente.
+3. Executar o teste com dados do aluno inválidos:
     * Verificar se os campos estão vazios
-    * Inserir os dados do aluno
+    * Preencher o campo "Registro CBJ" do aluno = 1123abc
+    * Preencher o campo "Nome" do aluno = Gabriel Bueno 123
+    * Preencher o campo "CPF" do aluno = 421.400.500-70
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se informado que dados inválidos foram inseridos e que é preciso corrigi-los.
+4. Verificar se informado que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ##### 1.1.3.3 - Cenário 03
 
-1. Assegurar que o aluno não tenha sido cadastrado previamente.
-2. Executar o teste com dados obrigatórios do aluno vazios:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno não tenha sido cadastrado previamente.
+3. Executar o teste com dados obrigatórios do aluno vazios:
     * Verificar se dados não estão preenchidos
-    * Inserir os dados do aluno
+    * Preencher o campo "Nome" do aluno = Henrique Vital
     * Selecionar a opção "Confirmar cadastro"
-3. Verificar se informado que dados obrigatórios não foram informado e que é preciso preenchê-los.
+4. Verificar se informado que dados obrigatórios não foram informado e que é preciso preenchê-los.
 
 ### 1.2 - E4: Buscar Aluno
 
@@ -148,12 +156,13 @@
 
 ##### 1.2.3.1 - Cenário 01
 
-1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. Executar o teste com dados do aluno válidos:
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Executar o teste com dados do aluno válidos:
     * Verificar se os campos estão vazios
     * Inserir os dados do aluno
     * Selecionar a opção "Buscar"
-3. Verificar se foi retornada a lista com possíveis alunos.
+4. Verificar se foi retornada a lista com possíveis alunos.
 
 ##### 1.2.3.2 - Cenário 02
 
