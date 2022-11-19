@@ -156,14 +156,14 @@
 
 #### 1.2.3 - Roteiro de Teste
 
-Uma das pré-condições para esse caso de uso é ter alunos previamente cadastrados. Considerar que apenas o aluno abaixo está cadastrado nos roteiros de teste:
+Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
    * Nome: José da Silva
    * Registro Cbj: 1123
    * CPF: 421.400.500-70
    * E-mail: jose.silva@hotmail.com
    * RG: 38.573.379-3
    * Órgão Expedidor: SSP
-   * Data de Nascimento: 15 de janeiro de 1992
+   * Data de Nascimento: 15/01/1992
    * Telefone 1: (11) 2784-1150
    * Telefone 2: (11) 2785-1130
 
@@ -271,16 +271,28 @@ Uma das pré-condições para esse caso de uso é ter alunos previamente cadastr
 
 #### 1.3.3 - Roteiro de Teste
 
+Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
+   * Nome: José da Silva
+   * Registro Cbj: 1123
+   * CPF: 421.400.500-70
+   * E-mail: jose.silva@hotmail.com
+   * RG: 38.573.379-3
+   * Órgão Expedidor: SSP
+   * Data de Nascimento: 15/01/1992
+   * Telefone 1: (11) 2784-1150
+   * Telefone 2: (11) 2785-1130
+
 ##### 1.3.3.1 - Cenário 01
 
 1. Assegurar que o aluno tenha sido cadastrado previamente.
-2. Executar o teste com número de registro preenchido e dados do aluno válidos
+2. Executar o teste com número de registro preenchido e dados do aluno válidos:
     * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
-    * Inserir o número de registro do aluno
-    * Verificar se foi retornado os dados do aluno a ser atualizado
-    * Atualizar o registro do aluno fornecendo os novos dados
-    * Selecionar em "Atualizar Dados"
+    * Preencher o campo "Registro Cbj" do aluno = 1123
+    * Verificar se foi retornado os dados do aluno a ser atualizado, José da Silva
+    * Atualizar o registro do aluno fornecendo os novos dados:
+        * Preencher o campo "Data de Nascimento" do aluno = 16/01/1992
+    * Selecionar a opção "Atualizar Dados"
 3. Verificar se foi confirmada a atualização dos dados do aluno.
 
 ##### 1.3.3.2 - Cenário 02
@@ -289,12 +301,13 @@ Uma das pré-condições para esse caso de uso é ter alunos previamente cadastr
 2. Executar o teste com número de registro vazio e dados do aluno válidos
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
-    * Informar os dados já conhecidos do aluno
+    * Manter o campo "Registro Cbj" do aluno vazio = ""
+    * Preencher o campo "Nome" do aluno = José da Silva
     * Selecionar a opção "Buscar"
-    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado consta na lista retornada
-    * Selecionar o aluno procurado
-    * Atualizar o registro do aluno fornecendo os novos dados
+    * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+    * Selecionar o aluno José da Silva
+    * Atualizar o registro do aluno fornecendo os novos dados:
+      * Preencher o campo "Telefone 2" do aluno = (11) 99546-8765
     * Selecionar a opção "Atualizar Dados"
 3. Verificar se foi confirmada a atualização dos dados do aluno.
 
@@ -304,19 +317,21 @@ Uma das pré-condições para esse caso de uso é ter alunos previamente cadastr
 2. a) Executar o teste com número de registro preenchido e dados do aluno inválidos:
     * Selecionar a opção "Atualizar Aluno"
     * Verificar se todos os campos estão vazios
-    * Inserir o número de registro do aluno
-    * Verificar se foi retornado os dados do aluno a ser atualizado
-    * Atualizar o registro do aluno fornecendo os novos dados
-    * Selecionar em "Atualizar Dados"
+    * Preencher o campo "Registro Cbj" do aluno = 1123
+    * Verificar se o aluno José da Silva retornado os dados do aluno a ser atualizado, José da Silva
+    * Atualizar o registro do aluno fornecendo os novos dados:
+        * Preencher o campo "Nome" do aluno = $Joao 123
+    * Selecionar a opção "Atualizar Dados"
 2. b) Executar o teste com número de registro vazio e dados do aluno inválidos:
     * Verificar se o campo de número de registro do aluno não está preenchido
     * Selecionar a opção "Procurar Aluno"
-    * Informar os dados já conhecidos do aluno
+    * Informar os dados já conhecidos do aluno:
+        * Preencher o campo "Nome" do aluno = José da Silva
     * Selecionar a opção "Buscar"
-    * Verificar se foi retornada uma lista de possíveis alunos de acordo com os dados fornecidos
-    * Verificar se o aluno procurado consta na lista retornada
-    * Selecionar o aluno procurado
-    * Atualizar o registro do aluno fornecendo os novos dados
+    * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+    * Selecionar o aluno José da Silva
+    * Atualizar o registro do aluno fornecendo os novos dados:
+        * Preencher o campo "Nome" do aluno = $Joao 123
     * Selecionar a opção "Atualizar Dados"
 3. Verificar se foi informado que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
