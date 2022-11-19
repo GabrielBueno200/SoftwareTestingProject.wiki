@@ -414,9 +414,11 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
         * Selecionar a opção "Buscar"
         * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
         * Selecionar o aluno José da Silva
-        * Atualizar o registro do aluno fornecendo os novos dados:
-            * Preencher o campo "Nome" = $Joao 123
-        * Selecionar a opção "Atualizar Dados"
+        * Verificar se foi redirecionado para a tela de atualização de aluno
+        * Após exibir a tela de atualização do aluno:
+            * Atualizar o registro do aluno fornecendo os novos dados:
+                * Preencher o campo "Nome" = $Joao 123
+            * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
 ##### 1.3.3.4 - Cenário 04
