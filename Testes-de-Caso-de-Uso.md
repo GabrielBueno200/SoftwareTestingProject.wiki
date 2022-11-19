@@ -168,7 +168,7 @@
     * Preencher o campo "Telefone 1" = (94) 2576-4833
     * Preencher o campo "Telefone 2" = (79) 2717-5668
     * Selecionar a opção "Confirmar cadastro"
-4. Verificar se foi retornada uma mensagem informando que dados obrigatórios foram preenchidos e que é preciso fornecê-los.
+4. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 ### 1.2 - E4: Buscar Aluno
 
@@ -408,12 +408,12 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
    * 4.2) Executar o teste com número de registro vazio:
         * Verificar se o campo de número de registro do aluno não está preenchido
         * Selecionar a opção "Procurar Aluno"
-        * Informar os dados já conhecidos do aluno:
+        * Após exibir a tela de busca de aluno:
             * Preencher o campo "Nome" do aluno = José da Silva
-        * Selecionar a opção "Buscar"
-        * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
-        * Selecionar o aluno José da Silva
-        * Verificar se foi redirecionado para a tela de atualização de aluno
+            * Selecionar a opção "Buscar"
+            * Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
+            * Selecionar o aluno José da Silva
+            * Verificar se foi redirecionado para a tela de atualização de aluno
         * Após exibir a tela de atualização do aluno:
             * Atualizar o registro do aluno fornecendo os novos dados:
                 * Preencher o campo "Nome" = $Joao 123
@@ -468,18 +468,20 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <tbody>
     <tr>
       <td>Cenário 01</td>
-      <td>Fluxo principal 4.</td>
+      <td>Fluxo principal</td>
       <td></td>
     </tr>
     <tr>
       <td>Cenário 02</td>
-      <td>Fluxo principal 5.</td>
-      <td></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 3.4.a</td>
+      <td>Fluxo alternativo 6.a</td>
     </tr>
     <tr>
       <td>Cenário 03</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 3.4.a</td>
+      <td>Fluxo alternativo 6.b</td>
     </tr>
     <tr>
       <td>Cenário 04</td>
@@ -513,20 +515,88 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   </tr>
   <tr>
     <td>Professor possui registro prévio como aluno</td>
-    <td>SIM</td>
-    <td>NÃO</td>
-    <td>SIM</td>
+    <td>Sim</td>
+    <td>Sim</td>
+    <td>Sim</td>
+    <td>Sim</td>
+    <td>Não</td>
+    <td>Não</td>
+    <td>Não</td>
+  </tr>
+ <tr>
+    <td>Registro Cbj</td>
+    <td>Válido</td>
+    <td>Válido</td>
     <td>Qualquer</td>
+    <td>Não preenchido</td>
+    <td>Válido</td>
+    <td>Válido</td>
     <td>Qualquer</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
-    <td>Dados do professor válidos</td>
-    <td>SIM</td>
+    <td>Nome</td>
+    <td>Válido</td>
     <td>Qualquer</td>
     <td>Qualquer</td>
-    <td>Qualquer</td>
-    <td>Faltando</td>
+    <td>Válido</td>
   </tr>
+  <tr>
+    <td>CPF</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>RG</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>Órgão Emissor</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>E-mail</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>Data de nascimento</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Válido</td>
+  </tr>
+  <tr>
+    <td>Telefone 1</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>Telefone 2</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>Telefone 2</td>
+    <td>Válido</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+    <td>Não preenchido</td>
+   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Cadastrado</td>
