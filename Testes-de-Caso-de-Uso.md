@@ -278,7 +278,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 <thead>
   <tr>
     <th>Cenários</th>
-    <th colspan="2">Sequência de Fluxos</th>
+    <th colspan="4">Sequência de Fluxos</th>
   </tr>
 </thead>
 <tbody>
@@ -286,20 +286,36 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Cenário 01</td>
     <td>Fluxo principal</td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Cenário 02</td>
     <td>Fluxo principal</td>
     <td>Fluxo alternativo 3.a</td>
+    <td></td>
   </tr>
   <tr>
     <td>Cenário 03</td>
     <td>Fluxo principal</td>
     <td>Fluxo alternativo 6.a</td>
+    <td></td>
   </tr>
   <tr>
     <td>Cenário 04</td>
     <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 05</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 06</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
     <td>Fluxo alternativo 6.b</td>
   </tr>
 </tbody>
@@ -310,7 +326,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 <table>
 <thead>
   <tr>
-    <th colspan="5">Tabela de Decisão</th>
+    <th colspan="7">Tabela de Decisão</th>
   </tr>
 </thead>
 <tbody>
@@ -320,13 +336,17 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
     <td>03</td>
     <td>04</td>
+    <td>05</td>
+    <td>06</td>
   </tr>
   <tr>
     <td>Registro Cbj</td>
     <td>Válido</td>
     <td>Não preenchido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Não preenchido</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
     <td>Nome</td>
@@ -334,11 +354,15 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Inválido</td>
     <td>Não preenchido</td>
+    <td>Inválido</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>Atualizado</td>
+    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
     <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
     <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
@@ -358,6 +382,9 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
    * Telefone 1: (11) 2784-1150
    * Telefone 2: (11) 2785-1130
 
+
+
+<!---
 ##### 1.3.3.1 - Cenário 01
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
@@ -449,7 +476,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 <br>
-
+-->
 ---
 
 <br>
@@ -462,13 +489,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <thead>
     <tr>
       <th>Cenários</th>
-      <th colspan="2">Sequência de Fluxos</th>
+      <th colspan="3">Sequência de Fluxos</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Cenário 01</td>
       <td>Fluxo principal</td>
+      <td></td>
       <td></td>
     </tr>
     <tr>
@@ -487,11 +515,13 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td>Cenário 04</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 6.a</td>
+      <td></td>
     </tr>
     <tr>
       <td>Cenário 05</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 6.b</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
