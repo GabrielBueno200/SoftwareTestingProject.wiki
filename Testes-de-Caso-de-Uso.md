@@ -339,7 +339,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
-    <td>O secretário busca o aluno a partir de uma lista de possíveis alunos.<br>Atualizado. <br></td>
+    <td>Atualizado</td>
     <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos.</td>
     <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
