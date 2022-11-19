@@ -242,7 +242,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 ##### 1.2.3.1 - Cenário 01
 
-
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
 3. Selecionar a opção "Buscar Aluno"
@@ -831,39 +830,59 @@ Considerar nos roteiros de teste desse caso de uso que:
     <td>02</td>
   </tr>
   <tr>
-    <td>Dados informados</td>
-    <td>Encontrados</td>
-    <td>Não encontrados</td>
+    <td>Registro Cbj</td>
+    <td>Não preenchido</td>
+    <td>Não Preenchido</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Preenchido</td>
+    <td>Preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>O sistema retorna uma lista de professores.</td>
-    <td>Erro: O Sistema informa que nenhum professor foi encontrado com os dados fornecidos.<br>O sistema retorna à tela de "Busca de professores".</td>
+    <td>Erro: O Sistema informa que nenhum professor foi encontrado com os dados fornecidos.</td>
   </tr>
 </tbody>
 </table>
 
 #### 1.5.3 - Roteiro de Teste
 
+Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
+   * Nome: Reginaldo Borba
+   * Registro Cbj: 1532
+   * CPF: 373.229.570-24
+   * E-mail: reginaldo.borba@gmail.com
+   * RG: 34.497.982-9
+   * Órgão Expedidor: SSP
+   * Data de Nascimento: 20/05/1976
+   * Telefone 1: (95) 2249-1294
+   * Telefone 2: (98) 3422-5862
+
 ##### 1.5.3.1 - Cenário 01
 
-1. Assegurar que o professor tenha sido cadastrado previamente.
-2. Executar o teste com dados do professor válidos:
-    * Selecionar opção "Pesquisar Professor"
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Professor"
+4. Após exibir a tela de busca de professor:
     * Verificar se os campos estão vazios
-    * Inserir os dados do professor
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = Reginaldo Borba
     * Selecionar a opção "Buscar"
-3. Verificar se foi retornada a lista com possíveis professores.
+5. Verificar se foi retornada uma lista de possíveis professores procurados.
 
 ##### 1.6.3.2 - Cenário 02
 
-1. Assegurar que o professor não tenha sido cadastrado previamente.
-2. Executar o teste com dados do professor não cadastrado:
-    * Selecionar a opção "Pesquisar Professor"
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor não tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Professor"
+4. Após exibir a tela de busca de professor:
     * Verificar se os campos estão vazios
-    * Inserir os dados do professor 
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = Edevaldo Borda
     * Selecionar a opção "Buscar"
-3. Verificar se o sistema informa que nenhum professor foi encontrado com os dados fornecidos.
+5. Verificar se foi retornada uma mensagem informando que não foram encontrados professores com os dados fornecidos.
 
 <br>
 
