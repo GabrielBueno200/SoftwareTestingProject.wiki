@@ -2,7 +2,7 @@
 
 ## 1. DIAGRAMA DE CASOS DE USO
 
-Abaixa consta a imagem dos casos de uso do projeto.
+Abaixo consta o diagrama de casos de uso do projeto.
 
 <img src="https://github.com/GabrielBueno200/SoftwareTestingProject/blob/doc/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG">
 
