@@ -511,26 +511,31 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
       <td></td>
       <td></td>
     </tr>
-    <tr>
+     <tr>
       <td>Cenário 02</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 3.4.a</td>
-      <td>Fluxo alternativo 6.a</td>
+      <td>Fluxo alternativo 3.a</td>
     </tr>
     <tr>
       <td>Cenário 03</td>
       <td>Fluxo principal</td>
-      <td>Fluxo alternativo 3.4.a</td>
-      <td>Fluxo alternativo 6.b</td>
+      <td>Fluxo alternativo 3.a</td>
+      <td>Fluxo alternativo 6.a</td>
     </tr>
     <tr>
       <td>Cenário 04</td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 3.a</td>
+      <td>Fluxo alternativo 6.b</td>
+    </tr>
+    <tr>
+      <td>Cenário 05</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 6.a</td>
       <td></td>
     </tr>
     <tr>
-      <td>Cenário 05</td>
+      <td>Cenário 06</td>
       <td>Fluxo principal</td>
       <td>Fluxo alternativo 6.b</td>
       <td></td>
