@@ -96,7 +96,9 @@
 2. Assegurar que o aluno não tenha sido cadastrado previamente.
 3. Executar o teste com dados obrigatórios do aluno vazios:
     * Verificar se dados não estão preenchidos
-    * Preencher o campo "Nome" do aluno = Henrique Vital
+    * Preencher o campo "Registro CBJ" do aluno = 1134
+    * Preencher o campo "Nome" do aluno = "Henrique Vital"
+    * Manter o campo "CPF" do aluno vazio = ""
     * Selecionar a opção "Confirmar cadastro"
 4. Verificar se informado que dados obrigatórios não foram informado e que é preciso preenchê-los.
 
@@ -153,6 +155,17 @@
 </table>
 
 #### 1.2.3 - Roteiro de Teste
+
+Uma das pré-condições para esse caso de uso é ter um aluno cadastrado. Considerar o aluno abaixo:
+   * Nome: José da Silva
+   * Registro Cbj: 1123
+   * CPF: 421.400.500-70
+   * E-mail: jose.silva@hotmail.com
+   * RG: 38.573.379-3
+   * Órgão Expedidor: SSP
+   * Data de Nascimento: 15 de janeiro de 1992
+   * Telefone 1: (11) 2784-1150
+   * Telefone 2: (11) 2785-1130
 
 ##### 1.2.3.1 - Cenário 01
 
