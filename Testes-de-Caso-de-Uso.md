@@ -403,7 +403,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
         * Selecionar a opção "Atualizar Aluno"
         * Verificar se todos os campos estão vazios
         * Preencher o campo "Registro Cbj" do aluno = 1123
-        * Verificar se o aluno José da Silva retornado os dados do aluno a ser atualizado, José da Silva
+        * Verificar se foram retornados os dados do aluno José da Silva
         * Atualizar o registro do aluno fornecendo os novos dados:
             * Preencher o campo "Nome" do aluno = $Joao 123
         * Selecionar a opção "Atualizar Dados"
@@ -430,7 +430,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
         * Selecionar a opção "Atualizar Aluno"
         * Verificar se todos os campos estão vazios
         * Preencher o campo "Registro Cbj" do aluno = 1123
-        * Verificar se o aluno José da Silva retornado os dados do aluno a ser atualizado, José da Silva
+        * Verificar se foram retornados os dados do aluno José da Silva
         * Atualizar o registro do aluno fornecendo os novos dados:
             * Deixar vazio o campo "Nome" do aluno = ""
         * Selecionar a opção "Atualizar Dados"
