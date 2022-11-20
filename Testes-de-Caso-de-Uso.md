@@ -1042,11 +1042,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 #### 1.7.3 - Roteiro de Teste
 
-Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
-
-   * Nome: judo sp
-   * CNPJ: 13347016000117
-
 ##### 1.7.3.1 - Cenário 01
 
 1. Assegurar que a entidade não esteja cadastrada.
