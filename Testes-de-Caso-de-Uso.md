@@ -1188,6 +1188,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Atualiza Entidade.</td>
     <td>Atualiza Entidade.</td>
     <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
+    <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
+    <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
     <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
   </tr>
 </tbody>
