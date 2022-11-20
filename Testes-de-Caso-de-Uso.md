@@ -1020,9 +1020,15 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>03</td>
   </tr>
   <tr>
-    <td>Dados da Entidade</td>
-    <td>Válidos</td>
-    <td>Inválidos</td>
+    <td>Nome</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td>CNPJ</td>
+    <td>Válido</td>
+    <td>Inválido</td>
     <td>Faltando</td>
   </tr>
   <tr>
@@ -1035,6 +1041,43 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 </table>
 
 #### 1.7.3 - Roteiro de Teste
+
+Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
+
+   * Nome: judo sp
+   * CNPJ: 13347016000117
+
+##### 1.7.3.1 - Cenário 01
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados da entidade válidos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Nome" da entidade = "judo sp"
+    * Preencher o campo "CNPJ" da entidade = 13347016000117
+    * Seleciona a opção “Confirmar Cadastro”
+3. Verificar se o sistema confirma o cadastro da Entidade.
+
+##### 1.7.3.2 - Cenário 02
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados da entidade inválidos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Nome" da entidade = "@#judo sp"
+    * Preencher o campo "CNPJ" da entidade = 13347016000117-+/
+    * Clicar no botão de "Confirmar cadastro"
+3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+
+##### 1.7.3.3 - Cenário 03
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Executar o teste com dados obrigatórios da entidade incompletos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Clicar no botão de "Confirmar cadastro"
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+
 
 
 <br>
