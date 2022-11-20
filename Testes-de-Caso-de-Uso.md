@@ -168,109 +168,9 @@
     * Selecionar a opção "Confirmar cadastro"
 4. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
-### 1.2 - E4: Buscar Aluno
+### 1.2 - E2: Atualizar Aluno
 
 #### 1.2.1 - Tabela de Cenários
-
-<table>
-<thead>
-  <tr>
-    <th>Cenários</th>
-    <th colspan="2">Sequência de Fluxos</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Cenário 01</td>
-    <td>Fluxo principal</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Cenário 02</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 4.a</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.2.2 - Tabela de Decisão
-
-<table>
-<thead>
-  <tr>
-    <th colspan="3">Tabela de Decisão</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><b>Cenário</b></td>
-    <td>01</td>
-    <td>02</td>
-  </tr>
-  <tr>
-    <td>Registro Cbj</td>
-    <td>Não preenchido</td>
-    <td>Não Preenchido</td>
-  </tr>
-  <tr>
-    <td>Nome</td>
-    <td>Preenchido</td>
-    <td>Preenchido</td>
-  </tr>
-  <tr>
-    <td><b>Pós-condição</b></td>
-    <td>Retorna lista de possíveis alunos procurados.</td>
-    <td>Erro: Nenhum aluno foi encontrado com os dados fornecidos
-  </tr>
-</tbody>
-</table>
-
-#### 1.2.3 - Roteiro de Teste
-
-Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
-   * Nome: José da Silva
-   * Registro Cbj: 1123
-   * CPF: 421.400.500-70
-   * E-mail: jose.silva@hotmail.com
-   * RG: 38.573.379-3
-   * Órgão Expedidor: SSP
-   * Data de Nascimento: 15/01/1992
-   * Telefone 1: (11) 2784-1150
-   * Telefone 2: (11) 2785-1130
-
-##### 1.2.3.1 - Cenário 01
-
-1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o aluno tenha sido cadastrado previamente.
-3. Selecionar a opção "Pesquisar Aluno"
-4. Após exibir a tela de busca de aluno:
-    * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro Cbj" = ""
-    * Preencher o campo "Nome" = José da Silva
-    * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma lista de possíveis alunos procurados.
-
-##### 1.2.3.2 - Cenário 02
-
-1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o aluno tenha sido cadastrado previamente.
-3. Selecionar a opção "Pesquisar Aluno"
-4. Após exibir a tela de busca de aluno:
-    * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro CBJ" = ""
-    * Preencher o campo "Nome" = Joaquim Mendes
-    * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
-
-<br>
-
----
-
-<br>
-
-### 1.3 - E2: Atualizar Aluno
-
-#### 1.3.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -319,7 +219,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 </tbody>
 </table>
 
-#### 1.3.2 - Tabela de Decisão
+#### 1.2.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -367,7 +267,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 </tbody>
 </table>
 
-#### 1.3.3 - Roteiro de Teste
+#### 1.2.3 - Roteiro de Teste
 
 Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
    * Nome: José da Silva
@@ -380,7 +280,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
    * Telefone 1: (11) 2784-1150
    * Telefone 2: (11) 2785-1130
 
-##### 1.3.3.1 - Cenário 01
+##### 1.2.3.1 - Cenário 01
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
@@ -394,7 +294,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
 
-##### 1.3.3.2 - Cenário 02
+##### 1.2.3.2 - Cenário 02
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
@@ -415,7 +315,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
 
-##### 1.3.3.3 - Cenário 03
+##### 1.2.3.3 - Cenário 03
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
@@ -429,7 +329,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
-##### 1.3.3.4 - Cenário 04
+##### 1.2.3.4 - Cenário 04
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
@@ -444,7 +344,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 <!--
-##### 1.3.3.5 - Cenário 05
+##### 1.2.3.5 - Cenário 05
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
@@ -465,7 +365,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
-##### 1.3.3.6 - Cenário 06
+##### 1.2.3.6 - Cenário 06
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o aluno tenha sido cadastrado previamente.
@@ -491,6 +391,108 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 ---
 
 <br>
+
+### 1.3 - E4: Buscar Aluno
+
+#### 1.3.1 - Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.3.2 - Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Registro Cbj</td>
+    <td>Não preenchido</td>
+    <td>Não Preenchido</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Preenchido</td>
+    <td>Preenchido</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Retorna lista de possíveis alunos procurados.</td>
+    <td>Erro: Nenhum aluno foi encontrado com os dados fornecidos
+  </tr>
+</tbody>
+</table>
+
+#### 1.3.3 - Roteiro de Teste
+
+Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
+   * Nome: José da Silva
+   * Registro Cbj: 1123
+   * CPF: 421.400.500-70
+   * E-mail: jose.silva@hotmail.com
+   * RG: 38.573.379-3
+   * Órgão Expedidor: SSP
+   * Data de Nascimento: 15/01/1992
+   * Telefone 1: (11) 2784-1150
+   * Telefone 2: (11) 2785-1130
+
+##### 1.3.3.1 - Cenário 01
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Aluno"
+4. Após exibir a tela de busca de aluno:
+    * Verificar se os campos estão vazios
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = José da Silva
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma lista de possíveis alunos procurados.
+
+##### 1.3.3.2 - Cenário 02
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o aluno tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Aluno"
+4. Após exibir a tela de busca de aluno:
+    * Verificar se os campos estão vazios
+    * Manter vazio o campo "Registro CBJ" = ""
+    * Preencher o campo "Nome" = Joaquim Mendes
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
+
+<br>
+
+---
+
+<br>
+
+
 
 ### 1.4 - E5: Adicionar Professor
 
@@ -786,109 +788,9 @@ Considerar nos roteiros de teste desse caso de uso que:
 
 <br>
 
-### 1.5 - E5: Buscar Professor
+### 1.5 - E6: Atualizar Professor
 
 #### 1.5.1 - Tabela de Cenários
-
-<table>
-<thead>
-  <tr>
-    <th>Cenários</th>
-    <th colspan="2">Sequência de Fluxos</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Cenário 01</td>
-    <td>Fluxo principal</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Cenário 02</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 4.a</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.5.2 - Tabela de Decisão
-
-<table>
-<thead>
-  <tr>
-    <th colspan="3">Tabela de Decisão</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><b>Cenário</b></td>
-    <td>01</td>
-    <td>02</td>
-  </tr>
-  <tr>
-    <td>Registro Cbj</td>
-    <td>Não preenchido</td>
-    <td>Não Preenchido</td>
-  </tr>
-  <tr>
-    <td>Nome</td>
-    <td>Preenchido</td>
-    <td>Preenchido</td>
-  </tr>
-  <tr>
-    <td><b>Pós-condição</b></td>
-    <td>O sistema retorna uma lista de professores.</td>
-    <td>Erro: Nenhum professor foi encontrado com os dados fornecidos.</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.5.3 - Roteiro de Teste
-
-Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
-   * Nome: Reginaldo Borba
-   * Registro Cbj: 1532
-   * CPF: 373.229.570-24
-   * E-mail: reginaldo.borba@gmail.com
-   * RG: 34.497.982-9
-   * Órgão Expedidor: SSP
-   * Data de Nascimento: 20/05/1976
-   * Telefone 1: (95) 2249-1294
-   * Telefone 2: (98) 3422-5862
-
-##### 1.5.3.1 - Cenário 01
-
-1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o professor tenha sido cadastrado previamente.
-3. Selecionar a opção "Pesquisar Professor"
-4. Após exibir a tela de busca de professor:
-    * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro Cbj" = ""
-    * Preencher o campo "Nome" = Reginaldo Borba
-    * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma lista de possíveis professores procurados.
-
-##### 1.6.3.2 - Cenário 02
-
-1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que o professor tenha sido cadastrado previamente.
-3. Selecionar a opção "Pesquisar Professor"
-4. Após exibir a tela de busca de professor:
-    * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro Cbj" = ""
-    * Preencher o campo "Nome" = Edevaldo Borda
-    * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma mensagem informando que não foram encontrados professores com os dados fornecidos.
-
-<br>
-
----
-
-<br>
-
-### 1.6 - E6: Atualizar Professor
-
-#### 1.6.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -921,7 +823,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 </tbody>
 </table>
 
-#### 1.6.2 - Tabela de Decisão
+#### 1.5.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -961,9 +863,9 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 </tbody>
 </table>
 
-#### 1.6.3 - Roteiro de Teste
+#### 1.5.3 - Roteiro de Teste
 
-##### 1.6.3.1 - Cenário 01
+##### 1.5.3.1 - Cenário 01
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos e número de registro do professor informado:
@@ -975,7 +877,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
-##### 1.6.3.2 - Cenário 02
+##### 1.5.3.2 - Cenário 02
 
 1. Assegurar que o professor esteja cadastrado.
 2. Executar o teste com dados do professor válidos e número de registro do professor faltando:
@@ -989,7 +891,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados do Professor.
 
-##### 1.6.3.3 - Cenário 03
+##### 1.5.3.3 - Cenário 03
 
 1. Assegurar que o professor esteja cadastrado.
 2. a)
@@ -1013,7 +915,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Clicar em "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O Sistema retorna para a tela de "Atualizar Professor".
 
-##### 1.6.3.4 - Cenário 04
+##### 1.5.3.4 - Cenário 04
 
 1. Assegurar que o professor esteja cadastrado.
 2. a)
@@ -1044,106 +946,9 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 <br>
 
+### 1.6 - E8: Buscar Professor
 
-### 1.7 - E9: Adicionar Entidade
-
-#### 1.7.1 - Tabela de Cenários
-
-<table>
-<thead>
-  <tr>
-    <th>Cenários</th>
-    <th colspan="2">Sequência de Fluxos</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Cenário 01</td>
-    <td>Fluxo principal</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Cenário 02</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 4.a</td>
-  </tr>
-  <tr>
-    <td>Cenário 03</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 4.b</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.7.2 - Tabela de Decisão
-
-<table>
-<thead>
-  <tr>
-    <th colspan="4">Tabela de Decisão</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><b>Cenário</b></td>
-    <td>01</td>
-    <td>02</td>
-    <td>03</td>
-  </tr>
-  <tr>
-    <td>Dados da Entidade</td>
-    <td>Válidos</td>
-    <td>Inválidos</td>
-    <td>Faltando</td>
-  </tr>
-  <tr>
-    <td><b>Pós-condição</b></td>
-    <td>Cadastrado</td>
-    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.</td>
-    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.7.3 - Roteiro de Teste
-
-<!--
-##### 1.7.3.1 - Cenário 01
-
-1. Executar o teste com dados da entidade válidos:
-    * Selecionar botão "Cadastrar Entidade"
-    * Verificar se os campos estão vazios
-    * Inserir os dados válidos de entidade
-    * Seleciona a opção “Confirmar Cadastro”
-2. Verificar se o sistema confirma o cadastro da Entidade.
-
-##### 1.7.3.2 - Cenário 02
-
-1. Executar o teste com dados da entidade inválidos:
-    * Selecionar botão "Cadastrar Entidade"
-    * Verificar se os campos estão vazios
-    * Inserir os dados inválidos de entidade
-    * Clicar no botão de "Confirmar cadastro"
-2. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
-
-##### 1.7.3.3 - Cenário 03
-
-1. Executar o teste com dados obrigatórios da entidade incompletos:
-    * Selecionar botão "Cadastrar Entidade"
-    * Verificar se os campos estão vazios
-    * Clicar no botão de "Confirmar cadastro"
-2. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
--->
-<br>
-
----
-
-<br>
-
-
-### 1.8 - E12: Buscar Entidade
-
-#### 1.8.1 - Tabela de Cenários
+#### 1.6.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -1166,7 +971,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 </tbody>
 </table>
 
-#### 1.8.2 - Tabela de Decisão
+#### 1.6.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -1181,48 +986,59 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
   </tr>
   <tr>
+    <td>Registro Cbj</td>
+    <td>Não preenchido</td>
+    <td>Não Preenchido</td>
+  </tr>
+  <tr>
     <td>Nome</td>
     <td>Preenchido</td>
     <td>Preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
-    <td>Retorna lista de possíveis entidades procuradas.</td>
-    <td>Erro: Nenhuma entidade foi encontrada com os dados fornecidos.</td>
+    <td>O sistema retorna uma lista de professores.</td>
+    <td>Erro: Nenhum professor foi encontrado com os dados fornecidos.</td>
   </tr>
 </tbody>
 </table>
 
-#### 1.8.3 - Roteiro de Teste
+#### 1.6.3 - Roteiro de Teste
 
-Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo está cadastrada
-   * Nome: Escola de Judô de SP
-   * CNPJ: 53.557.364/0001-33
-   * Fone 1: (88) 2236-7495
-   * Fone 2: (62) 2873-3737
+Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
+   * Nome: Reginaldo Borba
+   * Registro Cbj: 1532
+   * CPF: 373.229.570-24
+   * E-mail: reginaldo.borba@gmail.com
+   * RG: 34.497.982-9
+   * Órgão Expedidor: SSP
+   * Data de Nascimento: 20/05/1976
+   * Telefone 1: (95) 2249-1294
+   * Telefone 2: (98) 3422-5862
 
-##### 1.8.3.1 - Cenário 01
-
-1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que a entidade tenha sido cadastrada previamente.
-3. Selecionar a opção "Pesquisar Entidades"
-4. Após exibir a tela de busca de entidades:
-    * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" = Escola de Judô de SP
-    * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma lista de possíveis entidades procurados.
-
-##### 1.8.3.2 - Cenário 02
+##### 1.6.3.1 - Cenário 01
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Assegurar que a entidade tenha sido cadastrada previamente.
-3. Selecionar a opção "Pesquisar Entidades"
-4. Após exibir a tela de busca de entidades:
+2. Assegurar que o professor tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Professor"
+4. Após exibir a tela de busca de professor:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" = Academia de São Paulo
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = Reginaldo Borba
     * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma mensagem informando que não foram encontradas entidades com os dados fornecidos.
+5. Verificar se foi retornada uma lista de possíveis professores procurados.
 
+##### 1.6.3.2 - Cenário 02
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor tenha sido cadastrado previamente.
+3. Selecionar a opção "Pesquisar Professor"
+4. Após exibir a tela de busca de professor:
+    * Verificar se os campos estão vazios
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = Edevaldo Borda
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma mensagem informando que não foram encontrados professores com os dados fornecidos.
 
 <br>
 
@@ -1230,10 +1046,9 @@ Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo 
 
 <br>
 
+### 1.7 - E10: Atualizar Entidade
 
-### 1.9 - E10: Atualizar Entidade
-
-#### 1.9.1 - Tabela de Cenários
+#### 1.7.1 - Tabela de Cenários
 
 <table>
 <thead>
@@ -1266,7 +1081,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo 
 </tbody>
 </table>
 
-#### 1.9.2 - Tabela de Decisão
+#### 1.7.2 - Tabela de Decisão
 
 <table>
 <thead>
@@ -1306,10 +1121,10 @@ Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo 
 </tbody>
 </table>
 
-#### 1.9.3 - Roteiro de Teste
+#### 1.7.3 - Roteiro de Teste
 
 <!--
-##### 1.9.3.1 - Cenário 01
+##### 1.7.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com dados da entidade válidos e Número de registro da Entidade válido:
@@ -1320,7 +1135,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo 
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
 
-##### 1.9.3.2 - Cenário 02
+##### 1.7.3.2 - Cenário 02
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com dados da entidade válidos e Número de registro da Entidade faltante:
@@ -1336,7 +1151,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo 
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
 
-##### 1.9.3.3 - Cenário 03
+##### 1.7.3.3 - Cenário 03
 
 A)
 
@@ -1365,7 +1180,7 @@ B)
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna a tela de "Atualizar Entidade"
 
-##### 1.9.3.4 - Cenário 04
+##### 1.7.3.4 - Cenário 04
 
 A)
 
@@ -1393,3 +1208,186 @@ B)
     * Inserir novos dados da entidade válidos
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna a tela de "Atualizar Entidade" -->
+
+<br>
+
+---
+
+<br>
+
+### 1.8 - E9: Adicionar Entidade
+
+#### 1.8.1 - Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.8.2 - Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.</td>
+    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.8.3 - Roteiro de Teste
+
+<!--
+##### 1.8.3.1 - Cenário 01
+
+1. Executar o teste com dados da entidade válidos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Inserir os dados válidos de entidade
+    * Seleciona a opção “Confirmar Cadastro”
+2. Verificar se o sistema confirma o cadastro da Entidade.
+
+##### 1.8.3.2 - Cenário 02
+
+1. Executar o teste com dados da entidade inválidos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Inserir os dados inválidos de entidade
+    * Clicar no botão de "Confirmar cadastro"
+2. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+
+##### 1.8.3.3 - Cenário 03
+
+1. Executar o teste com dados obrigatórios da entidade incompletos:
+    * Selecionar botão "Cadastrar Entidade"
+    * Verificar se os campos estão vazios
+    * Clicar no botão de "Confirmar cadastro"
+2. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+-->
+<br>
+
+---
+
+<br>
+
+### 1.9 - E12: Buscar Entidade
+
+#### 1.9.1 - Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.9.2 - Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Preenchido</td>
+    <td>Preenchido</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Retorna lista de possíveis entidades procuradas.</td>
+    <td>Erro: Nenhuma entidade foi encontrada com os dados fornecidos.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.9.3 - Roteiro de Teste
+
+Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo está cadastrada
+   * Nome: Escola de Judô de SP
+   * CNPJ: 53.557.364/0001-33
+   * Fone 1: (88) 2236-7495
+   * Fone 2: (62) 2873-3737
+
+##### 1.9.3.1 - Cenário 01
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que a entidade tenha sido cadastrada previamente.
+3. Selecionar a opção "Pesquisar Entidades"
+4. Após exibir a tela de busca de entidades:
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Nome" = Escola de Judô de SP
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma lista de possíveis entidades procurados.
+
+##### 1.9.3.2 - Cenário 02
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que a entidade tenha sido cadastrada previamente.
+3. Selecionar a opção "Pesquisar Entidades"
+4. Após exibir a tela de busca de entidades:
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Nome" = Academia de São Paulo
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma mensagem informando que não foram encontradas entidades com os dados fornecidos.
