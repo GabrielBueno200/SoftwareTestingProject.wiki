@@ -325,7 +325,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
      * Preencher o campo "Registro Cbj" = 1123
      * Verificar se foram retornados os dados do aluno José da Silva
      * Atualizar o registro do aluno fornecendo os novos dados:
-         * Preencher o campo "Nome" = "$Joao 123"
+         * Preencher o campo "Nome" = $Joao 123
      * Selecionar a opção "Atualizar Dados"
 5. Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
 
@@ -770,7 +770,7 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
     * Manter vazio o campo "Registro CBJ" = ""
-    * Preencher o campo "Nome" = @L3andro S0uza
+    * Preencher o campo "Nome" = Leandro Souza
     * Preencher o campo "CPF" = ""
     * Preencher o campo "RG" = 12.405.733-0
     * Preencher o campo "Órgão Emissor" = SSP
