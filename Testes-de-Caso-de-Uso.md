@@ -1151,14 +1151,36 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Número de registro da Entidade</td>
     <td>Válido</td>
     <td>Não preenchido</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Não preenchido</td>
+    <td>Válido</td>
+    <td>Não preenchido</td>
+    <td>Válido</td>
   </tr>
   <tr>
-    <td>Dados da Entidade</td>
+    <td>Nome</td>
     <td>Válido</td>
     <td>Válido</td>
     <td>Inválido</td>
+    <td>Inválido</td>
+    <td>Não preenchido</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>CBJ</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Inválido</td>
+    <td>Não preenchido</td>
+    <td>Não preenchido</td>
+  </tr>
+  <tr>
+    <td>CPF</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Inválido</td>
+    <td>Não preenchido</td>
     <td>Não preenchido</td>
   </tr>
   <tr>
