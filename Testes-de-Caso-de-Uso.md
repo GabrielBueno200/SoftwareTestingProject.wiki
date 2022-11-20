@@ -1136,16 +1136,16 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <tr>
     <td>Número de registro da Entidade</td>
     <td>Válido</td>
-    <td>Faltante</td>
+    <td>Não preenchido</td>
     <td>Qualquer</td>
     <td>Qualquer</td>
   </tr>
   <tr>
     <td>Dados da Entidade</td>
-    <td>válido</td>
-    <td>válido</td>
+    <td>Válido</td>
+    <td>Válido</td>
     <td>Inválido</td>
-    <td>Faltante</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
