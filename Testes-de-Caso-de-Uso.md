@@ -1046,175 +1046,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 <br>
 
-### 1.7 - E10: Atualizar Entidade
-
-#### 1.7.1 - Tabela de Cenários
-
-<table>
-<thead>
-  <tr>
-    <th>Cenários</th>
-    <th colspan="2">Sequência de Fluxos</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Cenário 01</td>
-    <td>Fluxo principal</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Cenário 02</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 3.a</td>
-  </tr>
-  <tr>
-    <td>Cenário 03</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 6.a</td>
-  </tr>
-  <tr>
-    <td>Cenário 04</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 6.b</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.7.2 - Tabela de Decisão
-
-<table>
-<thead>
-  <tr>
-    <th colspan="3">Tabela de Decisão</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><b>Cenário</b></td>
-    <td>01</td>
-    <td>02</td>
-    <td>03</td>
-    <td>04</td>
-  </tr>
-  <tr>
-    <td>Número de registro da Entidade</td>
-    <td>Válido</td>
-    <td>Faltante</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
-  </tr>
-  <tr>
-    <td>Dados da Entidade</td>
-    <td>válido</td>
-    <td>válido</td>
-    <td>Inválido</td>
-    <td>Faltante</td>
-  </tr>
-  <tr>
-    <td><b>Pós-condição</b></td>
-    <td>Atualiza Entidade.</td>
-    <td>Atualiza Entidade.</td>
-    <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
-    <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
-  </tr>
-</tbody>
-</table>
-
-#### 1.7.3 - Roteiro de Teste
-
-<!--
-##### 1.7.3.1 - Cenário 01
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com dados da entidade válidos e Número de registro da Entidade válido:
-    * Seleciona a opção “Atualizar Entidade”
-    * Verificar se os campos estão vazios
-    * Inserir número de registro da Entidade válido
-    * Inserir novos dados da entidade válidos
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema confirma a atualização dos dados da Entidade.
-
-##### 1.7.3.2 - Cenário 02
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com dados da entidade válidos e Número de registro da Entidade faltante:
-    * Seleciona a opção “Atualizar Entidade”
-    * Verificar se os campos estão vazios
-    * Selecionar opção "Procurar Entidade"
-    * Verificar se os campos estão vazios
-    * Inserir dados válidos sobre a entidade
-    * Selecionar a opção "Buscar"
-    * Verificar se a entidade procurada consta na lista retornada pelo sistema
-    * Selecionar entidade procurada
-    * Inserir novos dados da entidade válidos
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema confirma a atualização dos dados da Entidade.
-
-##### 1.7.3.3 - Cenário 03
-
-A)
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com dados da entidade inválidos e Número de registro da Entidade válido:
-    * Seleciona a opção “Atualizar Entidade”
-    * Verificar se os campos estão vazios
-    * Inserir número de registro da Entidade válido
-    * Inserir novos dados da entidade inválidos
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna a tela de "Atualizar Entidade"
-
-B)
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com dados da entidade inválidos e Número de registro da Entidade faltante:
-    * Seleciona a opção “Atualizar Entidade”
-    * Verificar se os campos estão vazios
-    * Selecionar opção "Procurar Entidade"
-    * Verificar se os campos estão vazios
-    * Inserir dados válidos sobre a entidade
-    * Selecionar a opção "Buscar"
-    * Verificar se a entidade procurada consta na lista retornada pelo sistema
-    * Selecionar entidade procurada
-    * Inserir novos dados da entidade válidos
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna a tela de "Atualizar Entidade"
-
-##### 1.7.3.4 - Cenário 04
-
-A)
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com dados da entidade faltante e Número de registro da Entidade válido:
-    * Seleciona a opção “Atualizar Entidade”
-    * Verificar se os campos estão vazios
-    * Inserir número de registro da Entidade válido
-    * Não preencher dados obrigatórios sobre a entidade
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna a tela de "Atualizar Entidade"
-
-B)
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com dados da entidade faltante e Número de registro da Entidade faltante:
-    * Seleciona a opção “Atualizar Entidade”
-    * Verificar se os campos estão vazios
-    * Selecionar opção "Procurar Entidade"
-    * Verificar se os campos estão vazios
-    * Não preencher dados obrigatórios sobre a entidade
-    * Selecionar a opção "Buscar"
-    * Verificar se a entidade procurada consta na lista retornada pelo sistema
-    * Selecionar entidade procurada
-    * Inserir novos dados da entidade válidos
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna a tela de "Atualizar Entidade" -->
-
-<br>
-
----
-
-<br>
-
 ### 1.8 - E9: Adicionar Entidade
 
 #### 1.8.1 - Tabela de Cenários
@@ -1309,6 +1140,161 @@ B)
 ---
 
 <br>
+
+### 1.7 - E9: Adicionar Entidade
+
+#### 1.7.1 - Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.7.2 - Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.</td>
+    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.7.3 - Roteiro de Teste
+
+
+<br>
+
+---
+
+<br>
+
+
+### 1.8 - E10: Atualizar Entidade
+
+#### 1.8.1 - Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.8.2 - Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>Número de registro da Entidade</td>
+    <td>Válido</td>
+    <td>Faltante</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>válido</td>
+    <td>válido</td>
+    <td>Inválido</td>
+    <td>Faltante</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualiza Entidade.</td>
+    <td>Atualiza Entidade.</td>
+    <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
+    <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
+  </tr>
+</tbody>
+</table>
+
+#### 1.8.3 - Roteiro de Teste
+
+
+<br>
+
+---
+
+<br>
+
 
 ### 1.9 - E12: Buscar Entidade
 
