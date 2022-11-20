@@ -1107,10 +1107,22 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <tr>
     <td>Cenário 03</td>
     <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
     <td>Fluxo alternativo 6.a</td>
   </tr>
   <tr>
     <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 05</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+  <tr>
+    <td>Cenário 06</td>
     <td>Fluxo principal</td>
     <td>Fluxo alternativo 6.b</td>
   </tr>
@@ -1132,6 +1144,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
     <td>03</td>
     <td>04</td>
+    <td>05</td>
+    <td>06</td>
   </tr>
   <tr>
     <td>Número de registro da Entidade</td>
