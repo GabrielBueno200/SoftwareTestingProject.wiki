@@ -1023,13 +1023,13 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Nome</td>
     <td>Válido</td>
     <td>Inválido</td>
-    <td>Faltando</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
     <td>CNPJ</td>
     <td>Válido</td>
     <td>Inválido</td>
-    <td>Faltando</td>
+    <td>Não preenchido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
@@ -1050,34 +1050,34 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 ##### 1.7.3.1 - Cenário 01
 
 1. Assegurar que a entidade não esteja cadastrada.
-2. Executar o teste com dados da entidade válidos:
-    * Selecionar botão "Cadastrar Entidade"
+2. Selecionar botão "Cadastrar Entidade"
+3. Após exibir a tela de cadastro de entidades:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "judo sp"
-    * Preencher o campo "CNPJ" da entidade = 13347016000117
-    * Seleciona a opção “Confirmar Cadastro”
-3. Verificar se o sistema confirma o cadastro da Entidade.
+    * Preencher o campo "Nome" da entidade = Escola de Judô de SP
+    * Preencher o campo "CNPJ" da entidade = 53.557.364/0001-33
+    * Seleciona a opção "Confirmar Cadastro"
+4. Verificar foi confirmado o cadastro da entidade.
 
 ##### 1.7.3.2 - Cenário 02
 
 1. Assegurar que a entidade não esteja cadastrada.
-2. Executar o teste com dados da entidade inválidos:
-    * Selecionar botão "Cadastrar Entidade"
+2. Selecionar botão "Cadastrar Entidade"
+3. Após exibir a tela de cadastro de entidades:
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "@#judo sp"
     * Preencher o campo "CNPJ" da entidade = 13347016000117-+/
     * Clicar no botão de "Confirmar cadastro"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
+4. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ##### 1.7.3.3 - Cenário 03
 
 1. Assegurar que a entidade não esteja cadastrada.
-2. Executar o teste com dados obrigatórios da entidade incompletos:
+2. Selecionar botão "Cadastrar Entidade"
+3. Após exibir a tela de cadastro de entidades:
     * Selecionar botão "Cadastrar Entidade"
     * Verificar se os campos estão vazios
     * Clicar no botão de "Confirmar cadastro"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br> O sistema retorna para a tela de "Cadastro de entidades".
-
+4. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 
 <br>
@@ -1229,8 +1229,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo está cadastrada
    * Nome: Escola de Judô de SP
    * CNPJ: 53.557.364/0001-33
-   * Fone 1: (88) 2236-7495
-   * Fone 2: (62) 2873-3737
+   * Telefone 1: (88) 2236-7495
+   * Telefone 2: (62) 2873-3737
 
 ##### 1.9.3.1 - Cenário 01
 
