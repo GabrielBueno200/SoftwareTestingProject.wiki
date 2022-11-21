@@ -1157,7 +1157,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo 
 ##### 1.8.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com número da entidade, nome, cnpj válidos:
+2. Executar o teste com nome e cnpj válidos:
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1171,7 +1171,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo 
 ##### 1.8.3.2 - Cenário 02
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome, cnpj da entidade inválidos:
+2. Executar o teste com nome e cnpj da entidade inválidos:
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1185,7 +1185,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo 
 ##### 1.8.3.3 - Cenário 03
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com Número de registro da Entidade válido e nome, cnpj inválidos :
+2. Executar o teste com nome e cnpj não preenchidos:
 * Seleciona a opção “Procurar Entidade”
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
