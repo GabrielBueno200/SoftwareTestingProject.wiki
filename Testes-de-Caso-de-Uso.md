@@ -140,7 +140,7 @@
     * Preencher o campo "Registro CBJ" = 1123
     * Preencher o campo "Nome" = Carlos Araújo
     * Preencher o campo "CPF" = 42040.500-70
-    * Preencher o campo "RG" = 50057.060-7
+    * Preencher o campo "RG" = 50.057.060-7
     * Preencher o campo "Órgão Emissor" = SSP
     * Preencher o campo "E-mail" = 123carlos.araujo@hotmail
     * Preencher o campo "Data de nascimento" = 05/03/1986
