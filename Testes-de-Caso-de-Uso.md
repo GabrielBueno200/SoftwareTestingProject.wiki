@@ -1166,16 +1166,20 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 #### 1.8.3 - Roteiro de Teste
 
+Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo está cadastrada:
+   * Nome: Judo sp
+   * CNPJ: 53557364000133
+
 ##### 1.8.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com número da entidade, nome, cnpj válidos:
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
-    * Preencher o campo "Número de registro da Entidade" da entidade = 12345678
-    * O Secretário seleciona a opção "Buscar"
-    * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = "Judo sp"
+    * O Secretário seleciona a opção "Buscar"
+    * seleciona a entidade a busca feita
+    * Preencher o campo "Nome" da entidade = "Judo rj"
     * Preencher o campo "CNPJ" da entidade = 53557364000133
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
