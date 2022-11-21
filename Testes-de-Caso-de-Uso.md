@@ -1166,16 +1166,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
   </tr>
   <tr>
-    <td>CBJ</td>
-    <td>Válido</td>
-    <td>Válido</td>
-    <td>Inválido</td>
-    <td>Inválido</td>
-    <td>Não preenchido</td>
-    <td>Não preenchido</td>
-  </tr>
-  <tr>
-    <td>CPF</td>
+    <td>CNPJ</td>
     <td>Válido</td>
     <td>Válido</td>
     <td>Inválido</td>
@@ -1200,22 +1191,21 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 ##### 1.8.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com número da entidade, nome, cpf e cbj válidos:
+2. Executar o teste com número da entidade, nome, cnpj válidos:
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Número de registro da Entidade" da entidade = 12345678
     * O Secretário seleciona a opção "Buscar"
     * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = "Judo sp"
-    * Preencher o campo "CBJ" da entidade = 1532
-    * Preencher o campo "CPF" da entidade = 86955983067
+    * Preencher o campo "CNPJ" da entidade = 53557364000133
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
 
 ##### 1.8.3.2 - Cenário 02
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome, cpf e cbj da entidade válidos:
+2. Executar o teste com nome, cnpj da entidade válidos:
     * Seleciona a opção “Procurar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1223,15 +1213,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção da lista referente a entidade pesquisada
     * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CBJ" da entidade = 1545
-    * Preencher o campo "CPF" da entidade = 86955983067
+    * Preencher o campo "CNPJ" da entidade = 53557364000133
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema confirma a atualização dos dados da Entidade.
 
 ##### 1.8.3.3 - Cenário 03
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome válido e cpf, cbj inválidos :
+2. Executar o teste com nome válido e cnpj inválido:
     * Seleciona a opção “Procurar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1239,15 +1228,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção da lista referente a entidade pesquisada
     * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CBJ" da entidade = 1545@#$
-    * Preencher o campo "CPF" da entidade = 86955983067#$%
+    * Preencher o campo "CNPJ" da entidade = 53557364000133@#$
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
 
 ##### 1.8.3.4 - Cenário 04
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com Número de registro da Entidade válido e nome, cpf e cbj inválidos :
+2. Executar o teste com Número de registro da Entidade válido e nome, cnpj inválidos :
 * Seleciona a opção “Procurar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1255,15 +1243,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção da lista referente a entidade pesquisada
     * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CBJ" da entidade = 1545@#$
-    * Preencher o campo "CPF" da entidade = 86955983067#$%
+    * Preencher o campo "CNPJ" da entidade = 53557364000133@#$
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
 
 ##### 1.8.3.5 - Cenário 05
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com Número de registro da Entidade, cpf e cbj não preenchidos e nome válido:
+2. Executar o teste com Número de registro da Entidade, cnpj não preenchidos e nome válido:
     * Seleciona a opção “Procurar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1271,15 +1258,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção da lista referente a entidade pesquisada
     * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = ""
-    * Preencher o campo "CBJ" da entidade = ""
-    * Preencher o campo "CPF" da entidade = ""
+    * Preencher o campo "CNPJ" da entidade = ""
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
 
 ##### 1.8.3.6 - Cenário 06
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com Número de registro da Entidade, cpf e cbj não preenchidos e nome válido:
+2. Executar o teste com Número de registro da Entidade e cnpj não preenchidos e nome válido:
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
@@ -1287,8 +1273,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar a opção da lista referente a entidade pesquisada
     * seleciona a opção referente a busca feita
     * Preencher o campo "Nome" da entidade = ""
-    * Preencher o campo "CBJ" da entidade = ""
-    * Preencher o campo "CPF" da entidade = ""
+    * Preencher o campo "CNPJ" da entidade = ""
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
 
