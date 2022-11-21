@@ -1102,18 +1102,13 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   <tr>
     <td>Cenário 02</td>
     <td>Fluxo principal</td>
-    <td>Fluxo alternativo 3.a</td>
+    <td>Fluxo alternativo 9.a</td>
   </tr>
   <tr>
     <td>Cenário 03</td>
     <td>Fluxo principal</td>
-    <td>Fluxo alternativo 6.a</td>
+    <td>Fluxo alternativo 9.b</td>
   </tr>
-  <tr>
-    <td>Cenário 04</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 6.b</td>
-   </tr>
 </tbody>
 </table>
 
@@ -1131,35 +1126,24 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>01</td>
     <td>02</td>
     <td>03</td>
-    <td>04</td>
-  </tr>
-  <tr>
-    <td>Número de registro da Entidade</td>
-    <td>Válido</td>
-    <td>Não preenchido</td>
-    <td>Válido</td>
-    <td>Válido</td>
   </tr>
   <tr>
     <td>Nome</td>
     <td>Válido</td>
-    <td>Válido</td>
-    <td>Válido</td>
+    <td>Inválido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>CNPJ</td>
     <td>Válido</td>
-    <td>Válido</td>
     <td>Inválido</td>
-    <td>Não preenchido</td>
+    <td>Inválido</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
     <td>Atualiza Entidade.</td>
-    <td>Atualiza Entidade.</td>
-    <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
-    <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
+    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
+    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
   </tr>
 </tbody>
 </table>
@@ -1187,43 +1171,27 @@ Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo 
 ##### 1.8.3.2 - Cenário 02
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome, cnpj da entidade válidos:
-    * Seleciona a opção “Procurar Entidade”
+2. Executar o teste com nome, cnpj da entidade inválidos:
+    * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
     * O Secretário seleciona a opção "Buscar"
-    * Selecionar a opção da lista referente a entidade pesquisada
-    * seleciona a opção referente a busca feita
-    * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CNPJ" da entidade = 53557364000133
+    * seleciona a entidade a busca feita
+    * Preencher o campo "Nome" da entidade = "Judo rj!@#"
+    * Preencher o campo "CNPJ" da entidade = 53557364000133!@#$
     * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema confirma a atualização dos dados da Entidade.
+3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
 
 ##### 1.8.3.3 - Cenário 03
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com Número de registro da Entidade válido e nome, cnpj inválidos :
 * Seleciona a opção “Procurar Entidade”
-    * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "Judo sp"
-    * O Secretário seleciona a opção "Buscar"
-    * Selecionar a opção da lista referente a entidade pesquisada
-    * seleciona a opção referente a busca feita
-    * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CNPJ" da entidade = 53557364000133@#$
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
-
-##### 1.8.3.4 - Cenário 04
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com Número de registro da Entidade e cnpj não preenchidos e nome válido:
     * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
     * O Secretário seleciona a opção "Buscar"
-    * Selecionar a opção da lista referente a entidade pesquisada
-    * seleciona a opção referente a busca feita
+    * seleciona a entidade a busca feita
     * Preencher o campo "Nome" da entidade = ""
     * Preencher o campo "CNPJ" da entidade = ""
     * Selecionar opção "Atualizar Dados"
