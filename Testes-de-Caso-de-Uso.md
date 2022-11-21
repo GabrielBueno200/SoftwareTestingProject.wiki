@@ -1107,12 +1107,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td></td>
   </tr>
   <tr>
-    <td>Cenário 03</td>
-    <td>Fluxo principal</td>
-    <td>Fluxo alternativo 3.a</td>
-    <td>Fluxo alternativo 6.a</td>
-  </tr>
-  <tr>
     <td>Cenário 04</td>
     <td>Fluxo principal</td>
     <td>Fluxo alternativo 6.a</td>
@@ -1148,22 +1142,16 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>02</td>
     <td>03</td>
     <td>04</td>
-    <td>05</td>
-    <td>06</td>
   </tr>
   <tr>
     <td>Número de registro da Entidade</td>
     <td>Válido</td>
     <td>Não preenchido</td>
-    <td>Não preenchido</td>
     <td>Válido</td>
-    <td>Não preenchido</td>
     <td>Válido</td>
   </tr>
   <tr>
     <td>Nome</td>
-    <td>Válido</td>
-    <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
@@ -1174,8 +1162,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Inválido</td>
-    <td>Inválido</td>
-    <td>Não preenchido</td>
     <td>Não preenchido</td>
   </tr>
   <tr>
@@ -1183,8 +1169,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Atualiza Entidade.</td>
     <td>Atualiza Entidade.</td>
     <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
-    <td>Erro: O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
-    <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
     <td>Erro: O sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos. <br>O sistema retorna à tela de "Atualizar Entidade".</td>
   </tr>
 </tbody>
@@ -1224,21 +1208,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 ##### 1.8.3.3 - Cenário 03
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome válido e cnpj inválido:
-    * Seleciona a opção “Procurar Entidade”
-    * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "Judo sp"
-    * O Secretário seleciona a opção "Buscar"
-    * Selecionar a opção da lista referente a entidade pesquisada
-    * seleciona a opção referente a busca feita
-    * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CNPJ" da entidade = 53557364000133@#$
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
-
-##### 1.8.3.4 - Cenário 04
-
-1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com Número de registro da Entidade válido e nome, cnpj inválidos :
 * Seleciona a opção “Procurar Entidade”
     * Verificar se os campos estão vazios
@@ -1251,22 +1220,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     * Selecionar opção "Atualizar Dados"
 3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
 
-##### 1.8.3.5 - Cenário 05
-
-1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com Número de registro da Entidade, cnpj não preenchidos e nome válido:
-    * Seleciona a opção “Procurar Entidade”
-    * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "Judo sp"
-    * O Secretário seleciona a opção "Buscar"
-    * Selecionar a opção da lista referente a entidade pesquisada
-    * seleciona a opção referente a busca feita
-    * Preencher o campo "Nome" da entidade = ""
-    * Preencher o campo "CNPJ" da entidade = ""
-    * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
-
-##### 1.8.3.6 - Cenário 06
+##### 1.8.3.4 - Cenário 04
 
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com Número de registro da Entidade e cnpj não preenchidos e nome válido:
