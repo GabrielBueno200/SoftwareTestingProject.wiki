@@ -837,21 +837,34 @@ Considerar nos roteiros de teste desse caso de uso que:
     <td>01</td>
     <td>02</td>
     <td>03</td>
-    <td>04</td>
   </tr>
   <tr>
     <td>Número de Registro do Professor</td>
-    <td>Informado</td>
+    <td>Válido</td>
     <td>Não informado</td>
-    <td>Qualquer</td>
-    <td>Qualquer</td>
+    <td>Válido</td>
+    <td>Válido</td>
   </tr>
   <tr>
-    <td>Dados do Professor</td>
+    <td>Nome</td>
     <td>Válido</td>
     <td>Válido</td>
     <td>Inválido</td>
-    <td>Faltando</td>
+    <td>Não informado</td>
+  </tr>
+  <tr>
+    <td>CBJ</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Não informado</td>
+  </tr>
+  <tr>
+    <td>CPF</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Não informado</td>
   </tr>
   <tr>
     <td><b>Pós-condição</b></td>
@@ -864,6 +877,23 @@ Considerar nos roteiros de teste desse caso de uso que:
 </table>
 
 #### 1.5.3 - Roteiro de Teste
+
+Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo está cadastrado:
+   * Nome: Bueno
+   * CPF: 10250347982
+   * CBJ: 1123
+
+##### 1.5.3.1 - Cenário 01
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Professor"
+4. Após exibir a tela de busca de professor:
+    * Verificar se os campos estão vazios
+    * Manter vazio o campo "Registro Cbj" = ""
+    * Preencher o campo "Nome" = Reginaldo Borba
+    * Selecionar a opção "Buscar"
+5. Verificar se foi retornada uma lista de possíveis professores procurados.
 
 
 
