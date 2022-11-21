@@ -1042,6 +1042,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 
 #### 1.7.3 - Roteiro de Teste
 
+Considerar que não existe nenhuma entidade cadastrada no sistema.
+
 ##### 1.7.3.1 - Cenário 01
 
 1. Assegurar que a entidade não esteja cadastrada.
