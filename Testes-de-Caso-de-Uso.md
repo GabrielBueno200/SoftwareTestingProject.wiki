@@ -1161,9 +1161,9 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
     <td>Válido</td>
     <td>Válido</td>
     <td>Válido</td>
-    <td>Inválido</td>
     <td>Válido</td>
-    <td>Não preenchido</td>
+    <td>Válido</td>
+    <td>Válido</td>
   </tr>
   <tr>
     <td>CBJ</td>
@@ -1265,6 +1265,22 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 1. Assegurar que a entidade esteja cadastrada.
 2. Executar o teste com Número de registro da Entidade, cpf e cbj não preenchidos e nome válido:
     * Seleciona a opção “Procurar Entidade”
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Nome" da entidade = "Judo sp"
+    * O Secretário seleciona a opção "Buscar"
+    * Selecionar a opção da lista referente a entidade pesquisada
+    * seleciona a opção referente a busca feita
+    * Preencher o campo "Nome" da entidade = ""
+    * Preencher o campo "CBJ" da entidade = ""
+    * Preencher o campo "CPF" da entidade = ""
+    * Selecionar opção "Atualizar Dados"
+3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
+
+##### 1.8.3.6 - Cenário 06
+
+1. Assegurar que a entidade esteja cadastrada.
+2. Executar o teste com Número de registro da Entidade, cpf e cbj não preenchidos e nome válido:
+    * Seleciona a opção “Atualizar Entidade”
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" da entidade = "Judo sp"
     * O Secretário seleciona a opção "Buscar"
