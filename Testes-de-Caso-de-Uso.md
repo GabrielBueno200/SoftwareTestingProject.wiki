@@ -839,7 +839,7 @@ Considerar nos roteiros de teste desse caso de uso que:
     <td>03</td>
   </tr>
   <tr>
-    <td>Registro CBJ</td>
+    <td>Registro Cbj</td>
     <td>Válido</td>
     <td>Não preenchido</td>
     <td>Válido</td>
@@ -890,7 +890,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Preencher o campo "Nome" = Jorge
     * Preencher o campo "CPF" = 390.503.479-82
     * Selecionar a opção “Atualizar Dados”
-5. Verificar se o sistema confirma a atualização dos dados do Professor.
+5. Verificar se foi retornada uma mensagem confirmando a atualização dos dados do professor.
 
 ##### 1.5.3.2 - Cenário 02
 
@@ -899,7 +899,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
 3. Selecionar a opção "Atualizar Professor"
 4. Após exibir a tela de Atualizar Professor utilizar Número de Registro do Professor válidos e nome, cpf e cbj inválidos:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Registro CBJ" = 10
+    * Preencher o campo "Registro Cbj" = 10
     * Selecionar a opção "Buscar"
     * Verificar se os campos foram preenchidos com os dados do professor Bueno
     * Preencher o campo "Nome" = Jorge!@#
@@ -914,13 +914,13 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
 3. Selecionar a opção "Atualizar Professor"
 4. Após exibir a tela de Atualizar Professor utilizar Número de Registro do Professor válidos e nome, cpf e cbj vazios:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Registro CBJ" = 10
+    * Preencher o campo "Registro Cbj" = 10
     * Selecionar a opção "Buscar"
     * Verificar se os campos foram preenchidos com os dados do professor Bueno
     * Manter vazio o campo "Nome" = ""
     * Manter vazio o campo "CPF" = ""
     * Selecionar a opção “Atualizar Dados”
-5. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
+5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 
 
