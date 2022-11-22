@@ -1168,12 +1168,12 @@ Considerar que não existe nenhuma entidade cadastrada no sistema.
   <tr>
     <td>Cenário 02</td>
     <td>Fluxo principal</td>
-    <td>Fluxo alternativo 9.a</td>
+    <td>Fluxo alternativo 10.a</td>
   </tr>
   <tr>
     <td>Cenário 03</td>
     <td>Fluxo principal</td>
-    <td>Fluxo alternativo 9.b</td>
+    <td>Fluxo alternativo 10.b</td>
   </tr>
 </tbody>
 </table>
