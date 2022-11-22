@@ -119,7 +119,7 @@
 2. Selecionar a opção "Cadastrar Aluno"
 3. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Registro CBJ" = 1123
+    * Preencher o campo "Registro Cbj" = 1123
     * Preencher o campo "Nome" = Carlos Araújo
     * Preencher o campo "CPF" = 421.400.500-70
     * Preencher o campo "RG" = 50.057.060-7
@@ -137,7 +137,7 @@
 2. Selecionar a opção "Cadastrar Aluno"
 3. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Registro CBJ" = 1123
+    * Preencher o campo "Registro Cbj" = 1123
     * Preencher o campo "Nome" = Carlos Araújo
     * Preencher o campo "CPF" = 42040.500-70
     * Preencher o campo "RG" = 50.057.060-7
@@ -156,7 +156,7 @@
 2. Selecionar a opção "Cadastrar Aluno"
 3. Após exibir a tela de cadastro de aluno:
     * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro CBJ" = ""
+    * Manter vazio o campo "Registro Cbj" = ""
     * Preencher o campo "Nome" = Carlos Araújo
     * Manter vazio o campo "CPF" = ""
     * Preencher o campo "RG" = 50057.060-7
@@ -481,7 +481,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
 3. Selecionar a opção "Pesquisar Aluno"
 4. Após exibir a tela de busca de aluno:
     * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro CBJ" = ""
+    * Manter vazio o campo "Registro Cbj" = ""
     * Preencher o campo "Nome" = Joaquim Mendes
     * Selecionar a opção "Buscar"
 5. Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
@@ -728,7 +728,7 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
-    * Preencher o campo "Registro CBJ" = 1583
+    * Preencher o campo "Registro Cbj" = 1583
     * Preencher o campo "Nome" = Leandro Souza
     * Preencher o campo "CPF" = 869.559.830-67
     * Preencher o campo "RG" = 12.405.733-0
@@ -748,7 +748,7 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
-    * Preencher o campo "Registro CBJ" = 1583
+    * Preencher o campo "Registro Cbj" = 1583
     * Preencher o campo "Nome" = @L3andro S0uza
     * Preencher o campo "CPF" = 869559.830-67a
     * Preencher o campo "RG" = 12405.7330
@@ -769,7 +769,7 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
-    * Manter vazio o campo "Registro CBJ" = ""
+    * Manter vazio o campo "Registro Cbj" = ""
     * Preencher o campo "Nome" = Leandro Souza
     * Preencher o campo "CPF" = ""
     * Preencher o campo "RG" = 12.405.733-0
@@ -872,7 +872,7 @@ Considerar nos roteiros de teste desse caso de uso que:
 #### 1.5.3 - Roteiro de Teste
 
 Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo está cadastrado:
-   * Registro CBJ: 10
+   * Registro Cbj: 10
    * Nome: Bueno
    * CPF: 102.503.479-82
    * CBJ: 1123
