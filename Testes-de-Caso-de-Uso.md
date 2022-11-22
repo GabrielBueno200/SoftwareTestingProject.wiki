@@ -881,7 +881,7 @@ Considerar nos roteiros de teste desse caso de uso que:
 Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo está cadastrado:
    * Número de Registro do Professor: 10
    * Nome: Bueno
-   * CPF: 10250347982
+   * CPF: 102.503.479-82
    * CBJ: 1123
 
 ##### 1.5.3.1 - Cenário 01
@@ -894,7 +894,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Preencher o campo "Nome" = "Bueno"
     * Selecionar a opção "Buscar"
     * Preencher o campo "Nome" = "Jorge"
-    * Preencher o campo "CPF" = 39050347982
+    * Preencher o campo "CPF" = 390.503.479-82
     * Preencher o campo "CBJ" = 3845
     * Selecionar a opção “Atualizar Dados”
 5. Verificar se o sistema confirma a atualização dos dados do Professor.
@@ -908,7 +908,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Verificar se os campos estão vazios
     * Preencher o campo "Número de Registro do Professor" = 10
     * Selecionar a opção "Buscar"
-    * Preencher o campo "Nome" = "Jorge!@#"
+    * Preencher o campo "Nome" = Jorge!@#
     * Preencher o campo "CPF" = 39050347982!@#$
     * Preencher o campo "CBJ" = 3845!@#$
     * Selecionar a opção “Atualizar Dados”
@@ -1217,52 +1217,58 @@ Considerar que não existe nenhuma entidade cadastrada no sistema.
 #### 1.8.3 - Roteiro de Teste
 
 Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo está cadastrada:
-   * Nome: Judo sp
-   * CNPJ: 53557364000133
+   * Nome: Escola de Judô de SP
+   * CNPJ: 53.557.364/0001-33
+   * Telefone 1: (88) 2236-7495
+   * Telefone 2: (62) 2873-3737
 
 ##### 1.8.3.1 - Cenário 01
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome e cnpj válidos:
-    * Seleciona a opção “Atualizar Entidade”
+2. Selecionar a opção “Atualizar Entidade”
+3. Após exibir a tela de busca da entidade a ser atualizada:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "Judo sp"
-    * O Secretário seleciona a opção "Buscar"
-    * seleciona a entidade a busca feita
-    * Preencher o campo "Nome" da entidade = "Judo rj"
-    * Preencher o campo "CNPJ" da entidade = 53557364000133
+    * Preencher o campo "Nome" = Escola de Judô de SP
+    * Verificar se a entidade consta consta na lista de possíveis entidades retornada
+    * Selecionar a entidade Escola de Judô de SP
+4. Após exibir a tela de atualização de entidades:
+    * Verificar se os campos foram preenchidos com os dados da entidade selecionada
+    * Preencher o campo "Nome" = Escola de Judô do RJ
+    * Preencher o campo "CNPJ" = 53.557.364/0001-33
     * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema confirma a atualização dos dados da Entidade.
+5. Verificar se foi retornada uma mensagem confirmando a atualização da entidade.
 
 ##### 1.8.3.2 - Cenário 02
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome e cnpj da entidade inválidos:
-    * Seleciona a opção “Atualizar Entidade”
+2. Selecionar a opção “Atualizar Entidade”
+3. Após exibir a tela de busca da entidade a ser atualizada:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "Judo sp"
-    * O Secretário seleciona a opção "Buscar"
-    * seleciona a entidade a busca feita
-    * Preencher o campo "Nome" da entidade = "Judo rj!@#"
-    * Preencher o campo "CNPJ" da entidade = 53557364000133!@#$
+    * Preencher o campo "Nome" = Escola de Judô de SP
+    * Verificar se a entidade consta consta na lista de possíveis entidades retornada
+    * Selecionar a entidade Escola de Judô de SP
+4. Após exibir a tela de atualização de entidades:
+    * Verificar se os campos foram preenchidos com os dados da entidade selecionada
+    * Preencher o campo "Nome" = "Judo rj!@#"
+    * Preencher o campo "CNPJ" = 53557364000133!@#$
     * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
+5. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ##### 1.8.3.3 - Cenário 03
 
 1. Assegurar que a entidade esteja cadastrada.
-2. Executar o teste com nome e cnpj não preenchidos:
-* Seleciona a opção “Procurar Entidade”
-    * Seleciona a opção “Atualizar Entidade”
+2. Selecionar a opção “Atualizar Entidade”
+3. Após exibir a tela de busca da entidade a ser atualizada:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" da entidade = "Judo sp"
-    * O Secretário seleciona a opção "Buscar"
-    * seleciona a entidade a busca feita
-    * Preencher o campo "Nome" da entidade = ""
-    * Preencher o campo "CNPJ" da entidade = ""
+    * Preencher o campo "Nome = Escola de Judô de SP
+    * Verificar se a entidade consta consta na lista de possíveis entidades retornada
+    * Selecionar a entidade Escola de Judô de SP
+4. Após exibir a tela de atualização de entidades:
+    * Verificar se os campos foram  preenchidos com os dados da entidade selecionada
+    * Deixar vazio o campo "Nome" = ""
+    * Deixar vazio o campo "CNPJ"  = ""
     * Selecionar opção "Atualizar Dados"
-3. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
-
+5. Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 <br>
 
