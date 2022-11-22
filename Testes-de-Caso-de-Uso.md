@@ -886,7 +886,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" = Bueno
     * Selecionar a opção "Buscar"
-    * Verificar se campos foram preenchidos com os dados do professor Bueno
+    * Verificar se os campos foram preenchidos com os dados do professor Bueno
     * Preencher o campo "Nome" = Jorge
     * Preencher o campo "CPF" = 390.503.479-82
     * Selecionar a opção “Atualizar Dados”
@@ -901,7 +901,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro CBJ" = 10
     * Selecionar a opção "Buscar"
-    * Verificar se campos foram preenchidos com os dados do professor Bueno
+    * Verificar se os campos foram preenchidos com os dados do professor Bueno
     * Preencher o campo "Nome" = Jorge!@#
     * Preencher o campo "CPF" = 39050347982!@#$
     * Selecionar a opção “Atualizar Dados”
@@ -916,7 +916,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro CBJ" = 10
     * Selecionar a opção "Buscar"
-    * Verificar se campos foram preenchidos com os dados do professor Bueno
+    * Verificar se os campos foram preenchidos com os dados do professor Bueno
     * Manter vazio o campo "Nome" = ""
     * Manter vazio o campo "CPF" = ""
     * Selecionar a opção “Atualizar Dados”
