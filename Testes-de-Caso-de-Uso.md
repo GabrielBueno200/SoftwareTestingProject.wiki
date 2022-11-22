@@ -813,12 +813,12 @@ Considerar nos roteiros de teste desse caso de uso que:
   <tr>
     <td>Cenário 03</td>
     <td>Fluxo principal</td>
-    <td>Fluxo alternativo 6.a</td>
+    <td>Fluxo alternativo 7.a</td>
   </tr>
   <tr>
     <td>Cenário 04</td>
     <td>Fluxo principal</td>
-    <td>Fluxo alternativo 6.b</td>
+    <td>Fluxo alternativo 7.b</td>
   </tr>
 </tbody>
 </table>
@@ -879,6 +879,7 @@ Considerar nos roteiros de teste desse caso de uso que:
 #### 1.5.3 - Roteiro de Teste
 
 Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo está cadastrado:
+   * Número de Registro do Professor: 10
    * Nome: Bueno
    * CPF: 10250347982
    * CBJ: 1123
@@ -888,12 +889,45 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor tenha sido cadastrado previamente.
 3. Selecionar a opção "Atualizar Professor"
-4. Após exibir a tela de busca de professor:
+4. Após exibir a tela de Atualizar Professor utilizar todos os dados válidos:
     * Verificar se os campos estão vazios
-    * Manter vazio o campo "Registro Cbj" = ""
-    * Preencher o campo "Nome" = Reginaldo Borba
+    * Preencher o campo "Nome" = "Bueno"
     * Selecionar a opção "Buscar"
-5. Verificar se foi retornada uma lista de possíveis professores procurados.
+    * Preencher o campo "Nome" = "Jorge"
+    * Preencher o campo "CPF" = 39050347982
+    * Preencher o campo "CBJ" = 3845
+    * Selecionar a opção “Atualizar Dados”
+5. Verificar se o sistema confirma a atualização dos dados do Professor.
+
+##### 1.5.3.2 - Cenário 02
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Professor"
+4. Após exibir a tela de Atualizar Professor utilizar Número de Registro do Professor válidos e nome, cpf e cbj inválidos:
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Número de Registro do Professor" = 10
+    * Selecionar a opção "Buscar"
+    * Preencher o campo "Nome" = "Jorge!@#"
+    * Preencher o campo "CPF" = 39050347982!@#$
+    * Preencher o campo "CBJ" = 3845!@#$
+    * Selecionar a opção “Atualizar Dados”
+5. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
+
+##### 1.5.3.3 - Cenário 03
+
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Assegurar que o professor tenha sido cadastrado previamente.
+3. Selecionar a opção "Atualizar Professor"
+4. Após exibir a tela de Atualizar Professor utilizar Número de Registro do Professor válidos e nome, cpf e cbj vazios:
+    * Verificar se os campos estão vazios
+    * Preencher o campo "Número de Registro do Professor" = 10
+    * Selecionar a opção "Buscar"
+    * Preencher o campo "Nome" = ""
+    * Preencher o campo "CPF" = ""
+    * Preencher o campo "CBJ" = ""
+    * Selecionar a opção “Atualizar Dados”
+5. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
 
 
 
