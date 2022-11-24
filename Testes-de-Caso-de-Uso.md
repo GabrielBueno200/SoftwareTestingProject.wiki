@@ -864,8 +864,8 @@ Considerar nos roteiros de teste desse caso de uso que:
     <td><b>Pós-condição</b></td>
     <td>Atualizado</td>
     <td>O secretário busca pelo professor.<br>Atualizado. <br></td>
-    <td>Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.</td>
-    <td>Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.</td>
+    <td>Erro: dados inválidos<br>Solicita que os dados inválidos sejam corrigidos</td>
+    <td>Erro: dados obrigatórios faltantes<br>Solicita que os dados obrigatórios sejam preenchidos.</td>
   </tr>
 </tbody>
 </table>
@@ -883,7 +883,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor tenha sido cadastrado previamente.
 3. Selecionar a opção "Atualizar Professor"
-4. Após exibir a tela de Atualizar Professor utilizar todos os dados válidos:
+4. Após exibir a tela de atualização de professores:
     * Verificar se os campos estão vazios
     * Preencher o campo "Nome" = Bueno
     * Selecionar a opção "Buscar"
@@ -898,7 +898,7 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor tenha sido cadastrado previamente.
 3. Selecionar a opção "Atualizar Professor"
-4. Após exibir a tela de Atualizar Professor utilizar Número de Registro do Professor válidos e nome, cpf e cbj inválidos:
+4. Após exibir a tela de atualização de professores:
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro Cbj" = 10
     * Selecionar a opção "Buscar"
@@ -906,14 +906,14 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
     * Preencher o campo "Nome" = Jorge!@#
     * Preencher o campo "CPF" = 39050347982!@#$
     * Selecionar a opção “Atualizar Dados”
-5. Verificar se o sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
+5. Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
 
 ##### 1.5.3.3 - Cenário 03
 
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Assegurar que o professor tenha sido cadastrado previamente.
 3. Selecionar a opção "Atualizar Professor"
-4. Após exibir a tela de Atualizar Professor utilizar Número de Registro do Professor válidos e nome, cpf e cbj vazios:
+4. Após exibir a tela de atualização de professores:
     * Verificar se os campos estão vazios
     * Preencher o campo "Registro Cbj" = 10
     * Selecionar a opção "Buscar"
