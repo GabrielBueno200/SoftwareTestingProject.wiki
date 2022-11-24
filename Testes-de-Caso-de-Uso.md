@@ -729,14 +729,14 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Confirmar a mensagem retornada selecionando a opção "Sim"
     * Selecionar a opção "Buscar Aluno"
-    * Após exibir a tela de busca de aluno:
+    * Após exibir a tela de busca do aluno a ser promovido a professor:
         * Verificar se os campos estão vazios
         * Preencher o campo "Nome" = Reginaldo Borba
         * Selecionar a opção "Buscar"
         * Verificar se o aluno Reginaldo Borba consta na lista de possíveis alunos retornada
         * Selecionar o aluno Reginaldo Borba
     * Após exibir a tela de cadastro de professor:
-        * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
+        * Verificar se os campos estão atualizados com os dados do aluno
         * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
         * Selecionar a opção "Confirmar Cadastro"
 4. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
