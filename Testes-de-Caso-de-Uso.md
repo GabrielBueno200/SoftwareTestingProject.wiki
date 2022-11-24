@@ -565,8 +565,8 @@ Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo est
   </tr>
   <tr>
     <td>Professor já possui registro como aluno</td>
-    <td>Sim</td>
     <td>Não</td>
+    <td>Sim</td>
     <td>Não</td>
     <td>Não</td>
     <!--<td>Não</td>
@@ -706,25 +706,6 @@ Considerar nos roteiros de teste desse caso de uso que:
 1. Assegurar que o sistema esteja iniciado na tela principal.
 2. Selecionar a opção "Cadastrar Professor"
 3. Após exibir a tela de cadastro de professor:
-    * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
-    * Confirmar a mensagem retornada selecionando a opção "Sim"
-    * Selecionar a opção "Pesquisar Aluno"
-    * Após exibir a tela de busca de aluno:
-        * Verificar se os campos estão vazios
-        * Preencher o campo "Nome" = Reginaldo Borba
-        * Selecionar a opção "Buscar"
-        * Verificar se o aluno Reginaldo Borba consta na lista de possíveis alunos retornada
-        * Selecionar o aluno Reginaldo Borba
-    * Após exibir a tela de cadastro de professor:
-        * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
-        * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
-        * Selecionar a opção "Confirmar Cadastro"
-4. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
-
-##### 1.4.3.2 - Cenário 02
-1. Assegurar que o sistema esteja iniciado na tela principal.
-2. Selecionar a opção "Cadastrar Professor"
-3. Após exibir a tela de cadastro de professor:
     * Verificar se os campos estão vazios
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Negar a mensagem retornada selecionando a opção "Não"
@@ -740,6 +721,26 @@ Considerar nos roteiros de teste desse caso de uso que:
     * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
     * Selecionar a opção "Confirmar cadastro"
 4. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+
+##### 1.4.3.2 - Cenário 02
+1. Assegurar que o sistema esteja iniciado na tela principal.
+2. Selecionar a opção "Cadastrar Professor"
+3. Após exibir a tela de cadastro de professor:
+    * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
+    * Confirmar a mensagem retornada selecionando a opção "Sim"
+    * Selecionar a opção "Pesquisar Aluno"
+    * Após exibir a tela de busca de aluno:
+        * Verificar se os campos estão vazios
+        * Preencher o campo "Nome" = Reginaldo Borba
+        * Selecionar a opção "Buscar"
+        * Verificar se o aluno Reginaldo Borba consta na lista de possíveis alunos retornada
+        * Selecionar o aluno Reginaldo Borba
+    * Após exibir a tela de cadastro de professor:
+        * Verificar se os campos estão atualizados com os dados do aluno a ser promovido a professor
+        * Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+        * Selecionar a opção "Confirmar Cadastro"
+4. Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+
 
 ##### 1.4.3.3 - Cenário 03
 1. Assegurar que o sistema esteja iniciado na tela principal.
