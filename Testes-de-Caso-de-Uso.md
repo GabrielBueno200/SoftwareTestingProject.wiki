@@ -876,7 +876,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo
    * Registro Cbj: 10
    * Nome: Bueno
    * CPF: 102.503.479-82
-   * CBJ: 1123
 
 ##### 1.5.3.1 - Cenário 01
 
