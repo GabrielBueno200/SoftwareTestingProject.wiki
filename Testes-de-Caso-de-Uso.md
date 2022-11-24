@@ -728,7 +728,7 @@ Considerar nos roteiros de teste desse caso de uso que:
 3. Após exibir a tela de cadastro de professor:
     * Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
     * Confirmar a mensagem retornada selecionando a opção "Sim"
-    * Selecionar a opção "Pesquisar Aluno"
+    * Selecionar a opção "Buscar Aluno"
     * Após exibir a tela de busca de aluno:
         * Verificar se os campos estão vazios
         * Preencher o campo "Nome" = Reginaldo Borba
