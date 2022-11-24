@@ -1349,6 +1349,6 @@ Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo 
 3. Selecionar a opção "Pesquisar Entidades"
 4. Após exibir a tela de busca de entidades:
     * Verificar se os campos estão vazios
-    * Preencher o campo "Nome" = Academia de São Paulo
+    * Preencher o campo "Nome" = Academia de Judô do Amazonas
     * Selecionar a opção "Buscar"
 5. Verificar se foi retornada uma mensagem informando que não foram encontradas entidades com os dados fornecidos.
